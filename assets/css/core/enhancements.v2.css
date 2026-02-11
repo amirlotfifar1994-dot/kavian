@@ -1,0 +1,333 @@
+/* ══════════════════════════════════════════════════════════════════════════════
+   🎨 KAVICO ENHANCEMENTS v2
+   Global Theme + UI Upgrade Layer (safe & scalable)
+   Generated: 2026-01-30
+   Load order: fonts-online.css → base.css → overrides.v60.css → enhancements.v2.css
+   Opt-in: <html data-enh="v2">
+   ══════════════════════════════════════════════════════════════════════════════ */
+
+/* SECTION 1: DESIGN TOKENS (namespaced to avoid collisions) */
+html[data-enh="v2"] {
+  /* Spacing (8pt) */
+  --kui-space-0: 0;
+  --kui-space-1: 4px;
+  --kui-space-2: 8px;
+  --kui-space-3: 12px;
+  --kui-space-4: 16px;
+  --kui-space-5: 24px;
+  --kui-space-6: 32px;
+  --kui-space-7: 48px;
+  --kui-space-8: 64px;
+  --kui-space-9: 96px;
+
+  /* Fluid type */
+  --kui-text-xs: clamp(0.7rem, 0.65rem + 0.25vw, 0.75rem);
+  --kui-text-sm: clamp(0.8rem, 0.75rem + 0.25vw, 0.875rem);
+  --kui-text-base: clamp(0.9rem, 0.85rem + 0.25vw, 1rem);
+  --kui-text-lg: clamp(1rem, 0.95rem + 0.35vw, 1.125rem);
+  --kui-text-xl: clamp(1.15rem, 1.05rem + 0.5vw, 1.25rem);
+  --kui-text-2xl: clamp(1.35rem, 1.15rem + 1vw, 1.5rem);
+  --kui-text-3xl: clamp(1.6rem, 1.3rem + 1.5vw, 1.875rem);
+  --kui-text-4xl: clamp(2rem, 1.5rem + 2.5vw, 2.5rem);
+  --kui-text-5xl: clamp(2.5rem, 1.8rem + 3.5vw, 3.5rem);
+
+  /* Radius */
+  --kui-radius-xs: 4px;
+  --kui-radius-sm: 8px;
+  --kui-radius-md: 12px;
+  --kui-radius-lg: 16px;
+  --kui-radius-xl: 20px;
+  --kui-radius-2xl: 28px;
+  --kui-radius-3xl: 36px;
+  --kui-radius-full: 9999px;
+
+  /* Shadows */
+  --kui-shadow-xs: 0 1px 2px rgba(0,0,0,0.04);
+  --kui-shadow-sm: 0 2px 4px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.03);
+  --kui-shadow-md: 0 4px 12px rgba(0,0,0,0.06), 0 2px 4px rgba(0,0,0,0.04);
+  --kui-shadow-lg: 0 12px 32px rgba(0,0,0,0.10), 0 4px 12px rgba(0,0,0,0.06);
+
+  /* Motion */
+  --kui-ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+  --kui-ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --kui-duration-fast: 150ms;
+  --kui-duration-normal: 250ms;
+
+  /* Glass */
+  --kui-glass-blur: 16px;
+  --kui-glass-saturation: 1.2;
+  --kui-glass-alpha: 0.72;
+}
+
+/* SECTION 2: COLOR SYSTEM (brand-aligned; do not override site tokens) */
+/* Default theme fallback to prevent flash before init-theme.js runs */
+html[data-enh="v2"] {
+  --kui-surface: rgba(255,255,255,0.86);
+  --kui-surface-2: rgba(255,255,255,0.72);
+  --kui-border: rgba(8,16,25,0.10);
+  --kui-text: rgba(8,16,25,0.92);
+  --kui-muted: rgba(8,16,25,0.66);
+
+  /* glow aligned to site accent (amber/gold) */
+  --kui-glow-accent: 0 0 26px rgba(245, 158, 11, 0.30);
+}
+
+html[data-enh="v2"][data-theme="dark"] {
+  --kui-surface: rgba(255,255,255,0.07);
+  --kui-surface-2: rgba(255,255,255,0.10);
+  --kui-border: rgba(255,255,255,0.12);
+  --kui-text: rgba(229,231,235,0.92);
+  --kui-muted: rgba(229,231,235,0.70);
+  --kui-glow-accent: 0 0 26px rgba(245, 158, 11, 0.22);
+}
+
+
+
+html[data-enh="v2"][data-theme="nebula"]{
+  --kui-surface: rgba(45, 25, 85, 0.38);
+  --kui-surface-2: rgba(37, 20, 66, 0.56);
+  --kui-border: rgba(167, 139, 250, 0.18);
+  --kui-text: var(--nebula-text-primary);
+  --kui-muted: var(--nebula-text-secondary);
+  --kui-glow-accent: 0 0 26px rgba(167, 139, 250, 0.38);
+}
+
+html[data-enh="v2"][data-theme="nebula"] .kui-glass,
+html[data-enh="v2"][data-theme="nebula"] .enh-glass{
+  background: rgba(12, 8, 26, 0.58);
+  border-color: rgba(167, 139, 250, 0.20);
+}
+
+/* SECTION 3: KEYFRAMES (used by opt-in utilities only) */
+@keyframes kui-fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-enh="v2"] .kui-anim,
+  html[data-enh="v2"] .kui-hover {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* SECTION 4: UTILITIES (opt-in classes)
+   Note: Core utilities are defined using shared selectors later
+   to support both .kui-* (v2) and .enh-* (v1) without duplication.
+*/
+
+/* SECTION 5: TYPOGRAPHY POLISH (safe, global but minimal) */
+html[data-enh="v2"][dir="rtl"] {
+  font-synthesis: none;
+}
+
+html[data-enh="v2"] h1,
+html[data-enh="v2"] h2,
+html[data-enh="v2"] h3 {
+  text-wrap: balance;
+}
+
+
+
+/* Backward-compatible aliases (v1 classes)
+   Refactor: avoid duplicating full rule bodies (per behbod audit).
+   We support both .kui-* (v2) and .enh-* (v1) with shared selectors.
+*/
+
+html[data-enh="v2"] :where(.kui-glass, .enh-glass){
+  background: rgba(255,255,255,var(--kui-glass-alpha));
+  border: 1px solid var(--kui-border);
+  box-shadow: var(--kui-shadow-md);
+  backdrop-filter: blur(var(--kui-glass-blur)) saturate(var(--kui-glass-saturation));
+  -webkit-backdrop-filter: blur(var(--kui-glass-blur)) saturate(var(--kui-glass-saturation));
+}
+html[data-enh="v2"][data-theme="dark"] :where(.kui-glass, .enh-glass){
+  background: rgba(15, 23, 42, 0.55);
+}
+
+html[data-enh="v2"] :where(.kui-hover, .enh-hover){
+  transition: transform var(--kui-duration-normal) var(--kui-ease-out),
+              box-shadow var(--kui-duration-normal) var(--kui-ease-out),
+              border-color var(--kui-duration-normal) var(--kui-ease-out);
+}
+html[data-enh="v2"] :where(.kui-hover, .enh-hover):hover{
+  transform: translateY(-2px);
+  box-shadow: var(--kui-shadow-lg);
+}
+
+html[data-enh="v2"] :where(.kui-glow, .enh-glow){ box-shadow: var(--kui-glow-accent); }
+
+html[data-enh="v2"] :where(.kui-focus, .enh-focus):focus-visible{
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: var(--kui-radius-md);
+}
+
+/* ========================================================================== */
+/* BLOG / RELATED SLIDERS (pro) - v1                                           */
+/* Uses existing design tokens. Works across dark/light/nebula themes.          */
+/* ========================================================================== */
+
+html[data-enh="v2"] .articlesCarousel,
+html[data-enh="v2"] .kavBlogSlider {
+  position: relative;
+}
+
+html[data-enh="v2"] .articlesViewport,
+html[data-enh="v2"] .kavBlogViewport {
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+html[data-enh="v2"] .articlesTrack,
+html[data-enh="v2"] .kavBlogTrack {
+  display: flex;
+  gap: 18px;
+  padding: 10px;
+  transform: translate3d(0,0,0);
+  transition: transform 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* card sizing (matches 3/2/1 layout used by JS) */
+html[data-enh="v2"] .articlesTrack > *,
+html[data-enh="v2"] .kavBlogTrack > * {
+  flex: 0 0 calc(100% - 0px);
+}
+@media (min-width: 680px){
+  html[data-enh="v2"] .articlesTrack > *,
+  html[data-enh="v2"] .kavBlogTrack > * { flex-basis: calc(50% - 10px); }
+}
+@media (min-width: 1020px){
+  html[data-enh="v2"] .articlesTrack > *,
+  html[data-enh="v2"] .kavBlogTrack > * { flex-basis: calc(33.333% - 12px); }
+}
+
+/* shared card polish */
+html[data-enh="v2"] .article-card,
+html[data-enh="v2"] .post-card {
+  position: relative;
+  background: var(--bg-surface-1);
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: transform 260ms var(--kui-ease-out),
+              box-shadow 260ms var(--kui-ease-out),
+              border-color 260ms var(--kui-ease-out);
+}
+
+html[data-enh="v2"] .article-card::before,
+html[data-enh="v2"] .post-card::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--brand-gold), rgba(108,92,231,0.85));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 320ms var(--kui-ease-out);
+  pointer-events: none;
+}
+
+html[data-enh="v2"] .article-card:hover,
+html[data-enh="v2"] .post-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-moderate);
+}
+html[data-enh="v2"] .article-card:hover::before,
+html[data-enh="v2"] .post-card:hover::before { transform: scaleX(1); }
+
+html[data-enh="v2"] .article-thumb img,
+html[data-enh="v2"] .post-card-media img {
+  transition: transform 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+html[data-enh="v2"] .article-card:hover .article-thumb img,
+html[data-enh="v2"] .post-card:hover .post-card-media img {
+  transform: scale(1.06);
+}
+
+html[data-enh="v2"] .article-body,
+html[data-enh="v2"] .post-card-content {
+  padding: 18px 18px 16px;
+}
+
+html[data-enh="v2"] .article-title,
+html[data-enh="v2"] .post-title {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.55;
+}
+
+html[data-enh="v2"] .article-excerpt,
+html[data-enh="v2"] .post-excerpt {
+  color: var(--text-secondary);
+  line-height: 1.9;
+}
+
+/* nav buttons */
+html[data-enh="v2"] .articlesNav,
+html[data-enh="v2"] .kavBlogNav {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-2);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(10px) saturate(1.15);
+  -webkit-backdrop-filter: blur(10px) saturate(1.15);
+  transition: transform 180ms var(--kui-ease-out),
+              box-shadow 180ms var(--kui-ease-out),
+              border-color 180ms var(--kui-ease-out);
+}
+
+html[data-enh="v2"] .articlesNav:hover,
+html[data-enh="v2"] .kavBlogNav:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-moderate);
+}
+
+html[data-enh="v2"] .articlesNav:focus-visible,
+html[data-enh="v2"] .kavBlogNav:focus-visible {
+  outline: 3px solid var(--state-focus-ring);
+  outline-offset: 2px;
+}
+
+/* dots */
+html[data-enh="v2"] .articlesDots,
+html[data-enh="v2"] .kavBlogDots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+html[data-enh="v2"] .articlesDot,
+html[data-enh="v2"] .kavBlogDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-moderate);
+  background: transparent;
+  opacity: 0.65;
+  transition: width 220ms var(--kui-ease-out),
+              opacity 220ms var(--kui-ease-out),
+              background 220ms var(--kui-ease-out);
+}
+
+html[data-enh="v2"] .articlesDot.is-active,
+html[data-enh="v2"] .kavBlogDot.is-active {
+  width: 22px;
+  opacity: 1;
+  background: var(--brand-gold);
+  border-color: transparent;
+}
+
+
+
+
+

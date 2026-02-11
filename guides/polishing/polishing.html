@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html data-enh="v2" data-root="../../" data-theme="dark" dir="rtl" lang="fa">
+<head><link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
+<meta charset="utf-8"/>
+
+<script>
+/* Early theme/lang apply to prevent FOUC and keep toggles consistent across subpages */
+(function(){
+  try{
+    var html=document.documentElement;
+    var root=(html.getAttribute('data-root')||'').trim();
+    function normTheme(t){t=String(t||'').toLowerCase(); return (t==='nebula'||t==='light'||t==='dark')?t:'dark';}
+    function normLang(l){l=String(l||'').toLowerCase(); return (l.indexOf('en')===0)?'en':'fa';}
+    var qs=location.search||'';
+    var qTheme=(qs.match(/[?&]theme=([^&]+)/i)||[])[1];
+    var qLang=(qs.match(/[?&]lang=([^&]+)/i)||[])[1];
+    var t=qTheme?decodeURIComponent(qTheme):null;
+    var l=qLang?decodeURIComponent(qLang):null;
+    try{
+      if(!t) t=localStorage.getItem('kavico:theme')||localStorage.getItem('theme');
+      if(!l) l=localStorage.getItem('kavico:lang')||localStorage.getItem('lang');
+    }catch(_e){}
+    t=normTheme(t||html.getAttribute('data-theme')||'dark');
+    l=normLang(l||html.getAttribute('lang')||'fa');
+    html.setAttribute('data-theme', t);
+    html.setAttribute('lang', l);
+    html.setAttribute('dir', (l==='fa')?'rtl':'ltr');
+
+    function ensureLink(id, href){
+      if(!href) return;
+      if(document.getElementById(id)) return;
+      var ln=document.createElement('link');
+      ln.rel='stylesheet';
+      ln.id=id;
+      ln.href=href;
+      (document.head||html).appendChild(ln);
+    }
+    if(t==='nebula'){
+      ensureLink('kavico-theme-nebula', root+'assets/css/themes/theme-nebula.css?v=255');
+      ensureLink('kavico-theme-nebula-bridge', root+'assets/css/themes/theme-nebula-bridge.v1.css?v=255');
+    }
+    if(l==='fa'){
+      ensureLink('kavico-rtl', root+'assets/css/core/rtl.v1.css?v=255');
+    }
+    // Theme-color for mobile UI
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(!meta){ meta=document.createElement('meta'); meta.name='theme-color'; (document.head||html).appendChild(meta); }
+    meta.content=(t==='light')?'#fbfaf8':(t==='nebula'?'#070a1a':'#0b0f18');
+  }catch(e){}
+})();
+</script>
+<meta content="width=device-width, initial-scale=1, maximum-scale=5" name="viewport"/>
+<title>راهنمای جامع پرداخت‌کاری و پولیش</title>
+<meta content="راهنمای کامل پرداخت‌کاری: انتخاب فینیش (آیینه‌ای/ساتن/مات)، مراحل استاندارد و کنترل کیفیت قبل از پوشش." name="description"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/><meta content="مجموعه پوشش‌دهی کاویان" name="application-name"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/>
+<meta content="PVD, پی وی دی, کوتینگ PVD, لایه نشانی, چینی بهداشتی, ظروف چینی, طلاکاری صنعتی, پوشش طلایی, رزگلد, دودی, نقره‌ای, کاویان, تهران, شهریار, اندیشه, کوتینگ چینی, طلاکاری روشویی, کوتینگ توالت فرنگی, پوشش دهی فلزات, TiN, CrN, یراق آلات, شیرآلات" name="keywords"/>
+<meta content="مجموعه پوشش‌دهی کاویان" name="author"/>
+<meta content="Persian" name="language"/>
+<meta content="راهنمای جامع پرداخت‌کاری و پولیش" property="og:title"/>
+<meta content="راهنمای کامل پرداخت‌کاری: انتخاب فینیش (آیینه‌ای/ساتن/مات)، مراحل استاندارد و کنترل کیفیت قبل از پوشش." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://kavico.ir/guides/polishing/" property="og:url"/>
+<meta content="fa_IR" property="og:locale"/>
+<meta content="مجموعه پوشش‌دهی کاویان" property="og:site_name"/>
+<meta content="https://kavico.ir/og-image.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="مجموعه پوشش‌دهی کاویان - لایه‌نشانی PVD" property="og:image:alt"/>
+<!-- Twitter Card -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="راهنمای جامع پرداخت‌کاری و پولیش" name="twitter:title"/>
+<meta content="راهنمای کامل پرداخت‌کاری: انتخاب فینیش (آیینه‌ای/ساتن/مات)، مراحل استاندارد و کنترل کیفیت قبل از پوشش." name="twitter:description"/>
+<meta content="https://kavico.ir/twitter-image.jpg" name="twitter:image"/>
+<!-- Additional Meta -->
+<meta content="#070b14" name="theme-color"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="مجموعه پوشش‌دهی کاویان" name="apple-mobile-web-app-title"/>
+<meta content="telephone=yes" name="format-detection"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<link href="https://kavico.ir/guides/polishing/" rel="canonical"/>
+<link href="https://kavico.ir/guides/polishing/" hreflang="fa-IR" rel="alternate"/>
+<link href="https://kavico.ir/guides/polishing/" hreflang="x-default" rel="alternate"/><link href="https://kavico.ir" rel="shortlink"/>
+<!-- Favicons -->
+<link href="../../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="../../site.webmanifest?v=255" rel="manifest"/>
+<!-- Schema.org Structured Data -->
+<link as="image" href="../../assets/img/logo.svg" rel="preload" type="image/svg+xml"/>
+<meta content="https://kavico.ir/blog/pvd-door-handles-luxury-finish/" name="twitter:url"/><meta content="strict-origin-when-cross-origin" name="referrer"/><meta content="dark light" name="color-scheme"/><meta content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-f+4L8wocguEaSpYS+8cv1dtB/rFYL85WTa/XA+7pOUA=' 'sha256-fOhpq1902bvFRyEBxrdNRQr1ECDRx67DhxZVFdh6e2o='; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self'; media-src 'self'; frame-src 'self' https:; manifest-src 'self';" http-equiv="Content-Security-Policy"/><script src="../../assets/js/boot.js?v=255"></script><meta content="nosniff" http-equiv="X-Content-Type-Options"/>
+<meta content="geolocation=(), microphone=(), camera=()" http-equiv="Permissions-Policy"/><meta content="en_US" property="og:locale:alternate"/>
+<meta content="2026-01-01" property="article:published_time"/><meta content="2026-01-01" property="article:modified_time"/>
+<script defer="" src="../../assets/js/kavico-utils.js?v=255"></script>
+<script defer="" src="../../assets/js/init-theme.js?v=255"></script>
+<script defer="" src="../../assets/js/theme-images.js?v=255"></script>
+<script defer="defer" src="../../assets/js/i18n.embed.v1.js?v=255"></script><script defer="" src="../../assets/js/app.min.js?v=255"></script><script defer="" src="../../assets/js/nav-mobile-fix.v6.js?v=255"></script><script defer="True" src="../../assets/js/schema-sync.v117.js?v=255"></script>
+<script defer="" src="../../assets/js/app.features.js?v=255"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://kavico.ir/#website","url":"https://kavico.ir/","name":"مجموعه پوشش‌دهی کاویان","alternateName":["Kavian Coating Group","Kavian"],"inLanguage":["fa-IR","en"],"potentialAction":{"@type":"SearchAction","target":"https://kavico.ir/blog/?q={search_term_string}","query-input":"required name=search_term_string"},"description":"پوشش PVD صنعتی و دکوراتیو (Decorative) و سخت‌کاری (Hard) برای صنایع مختلف","publisher":{"@id":"https://kavico.ir/#organization"},"hasPart":[]},{"@type":"IndustrialCompany","@id":"https://kavico.ir/#organization","name":"مجموعه پوشش‌دهی کاویان","alternateName":["Kavian Coating Group","Kavian"],"url":"https://kavico.ir/","logo":{"@type":"ImageObject","url":"https://kavico.ir/logo.png","width":512,"height":512},"telephone":"+989125460799","email":"kaviancoating@gmail.com","address":{"@type":"PostalAddress","addressCountry":"IR","streetAddress":"اندیشه، بلوار ولایت، خیابان اطلس شرقی، پلاک ۶۴۹","addressLocality":"اندیشه","addressRegion":"تهران"},"geo":{"@type":"GeoCoordinates","latitude":"35.692132","longitude":"50.997906"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Saturday","https://schema.org/Sunday","https://schema.org/Monday","https://schema.org/Tuesday","https://schema.org/Wednesday"],"opens":"07:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Thursday"],"opens":"07:00","closes":"13:00"}],"areaServed":["IR",{"@type":"City","name":"تهران"},{"@type":"City","name":"کرج"}],"priceRange":"$$","sameAs":["https://instagram.com/kavico.ir","https://wa.me/989125460799"],"contactPoint":[{"@type":"ContactPoint","telephone":"+989125460799","contactType":"sales","availableLanguage":["fa","en"],"areaServed":"IR"}]},{"@type":"LocalBusiness","@id":"https://kavico.ir/#organizationbusiness","name":"مجموعه پوشش‌دهی کاویان","alternateName":["Kavian Coating Group","Kavian"],"url":"https://kavico.ir/","telephone":"+989125460799","email":"kaviancoating@gmail.com","address":{"@type":"PostalAddress","addressCountry":"IR","streetAddress":"اندیشه، بلوار ولایت، خیابان اطلس شرقی، پلاک ۶۴۹","addressLocality":"اندیشه","addressRegion":"تهران"},"geo":{"@type":"GeoCoordinates","latitude":35.692132,"longitude":50.997906},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Saturday","https://schema.org/Sunday","https://schema.org/Monday","https://schema.org/Tuesday","https://schema.org/Wednesday"],"opens":"07:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Thursday"],"opens":"07:00","closes":"13:00"}],"areaServed":["IR",{"@type":"City","name":"تهران"},{"@type":"City","name":"کرج"}],"priceRange":"$$","parentOrganization":{"@id":"https://kavico.ir/#organization"},"logo":{"@type":"ImageObject","url":"https://kavico.ir/logo.png","width":512,"height":512},"sameAs":["https://instagram.com/kavico.ir","https://wa.me/989125460799"],"contactPoint":[{"@type":"ContactPoint","telephone":"+989125460799","contactType":"sales","availableLanguage":["fa","en"],"areaServed":"IR"}],"image":["https://kavico.ir/og-image.jpg"],"hasMap":"https://www.google.com/maps/search/?api=1&query=35.692132,50.997906"},{"@type":"WebPage","@id":"https://kavico.ir/guides/polishing/#webpage","url":"https://kavico.ir/guides/polishing/","name":"راهنمای جامع پرداخت‌کاری و پولیش","description":"راهنمای کامل پرداخت‌کاری: انتخاب فینیش (آیینه‌ای/ساتن/مات)، مراحل استاندارد و کنترل کیفیت قبل از پوشش.","isPartOf":{"@id":"https://kavico.ir/#website"},"about":{"@id":"https://kavico.ir/#organization"},"inLanguage":"fa-IR","breadcrumb":{"@id":"https://kavico.ir/guides/polishing/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://kavico.ir/og-image.jpg"},"mainEntity":{"@id":"https://kavico.ir/guides/polishing/#howto"},"dateModified":"2026-01-27","datePublished":"2026-01-27"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://kavico.ir/"},{"@type":"ListItem","position":2,"name":"مقالات","item":"https://kavico.ir/blog/"},{"@type":"ListItem","position":3,"name":"مراقبت و نگهداری از قطعات PVD دکوراتیو (شیرآلات، یراق و دکور)","item":"https://kavico.ir/blog/pvd-door-handles-luxury-finish/"}],"@id":"https://kavico.ir/guides/polishing/#breadcrumb"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"برای استعلام قیمت چه اطلاعاتی لازم است؟","acceptedAnswer":{"@type":"Answer","text":"ابعاد، جنس، رنگ/فینیش، تعداد و شرایط کاری (سایش/رطوبت/شوینده) را ارسال کنید تا برآورد دقیق‌تر ارائه شود."}},{"@type":"Question","name":"زمان انجام سفارش چقدر است؟","acceptedAnswer":{"@type":"Answer","text":"زمان به جنس، تیراژ و صف تولید وابسته است. برای برنامه‌ریزی دقیق، اطلاعات پروژه را ارسال کنید."}},{"@type":"Question","name":"چطور دوام و کیفیت پوشش را ارزیابی می‌کنید؟","acceptedAnswer":{"@type":"Answer","text":"بسته به پروژه از تست‌های چسبندگی، سایش و بررسی ظاهری استفاده می‌شود و در صورت نیاز تست‌های محیطی/خوردگی هم انجام می‌گردد. نمونه‌سازی قبل از تولید سری پیشنهاد می‌شود."}},{"@type":"Question","name":"آیا برای پروژه‌های لوکس هم امکان نمونه‌سازی رنگ وجود دارد؟","acceptedAnswer":{"@type":"Answer","text":"بله. برای رنگ‌های طلایی/رزگلد/دودی/هفت‌رنگ، نمونه مرجع رنگ تهیه می‌شود تا در سری‌کاری اختلاف کمتر شود."}},{"@type":"Question","name":"چه چیزی روی قیمت اثر می‌گذارد؟","acceptedAnswer":{"@type":"Answer","text":"ابعاد/سطح، جنس، رنگ و فینیش، تیراژ، نیاز به زیرسازی و محافظ نهایی از عوامل اصلی هستند."}},{"@type":"Question","name":"زمان تحویل معمولاً چقدر است؟","acceptedAnswer":{"@type":"Answer","text":"به تیراژ و مسیر زیرسازی بستگی دارد. برای زمان دقیق، نمونه و مشخصات پروژه لازم است."}}],"@id":"https://kavico.ir/guides/polishing/#faq","mainEntityOfPage":{"@id":"https://kavico.ir/guides/polishing/#webpage"}},{"@type":"BlogPosting","@id":"https://kavico.ir/blog/pvd-door-handles-luxury-finish/#blogposting","headline":"مراقبت و نگهداری از قطعات PVD دکوراتیو","description":"روش‌های درست تمیزکاری و نگهداری PVD برای حفظ جلای سطح.","mainEntityOfPage":{"@id":"https://kavico.ir/guides/polishing/#webpage"},"author":{"@id":"https://kavico.ir/#organization"},"publisher":{"@id":"https://kavico.ir/#organization"},"inLanguage":["fa","en"],"datePublished":"2026-01-01","dateModified":"2026-01-27","url":"https://kavico.ir/blog/pvd-door-handles-luxury-finish/","image":"https://kavico.ir/assets/img/blog-pvd-care.jpg"},{"@type":"HowTo","@id":"https://kavico.ir/guides/polishing/#howto","mainEntityOfPage":{"@id":"https://kavico.ir/guides/polishing/#webpage"},"name":"راهنمای جامع پرداخت‌کاری و پولیش","description":"راهنمای کامل پرداخت‌کاری: انتخاب فینیش (آیینه‌ای/ساتن/مات)، مراحل استاندارد و کنترل کیفیت قبل از پوشش.","step":[{"@type":"HowToStep","position":1,"name":"پرداخت‌کاری چیست و چرا قبل از پوشش مهم است؟","text":"پرداخت‌کاری یعنی آماده‌سازی سطح برای رسیدن به فینیش مشخص (آیینه‌ای، ساتن یا مات). کیفیت این مرحله مستقیماً کیفیت پوشش نهایی را تعیین می‌کند."},{"@type":"HowToStep","position":2,"name":"آیینه‌ای یا ساتن؟ انتخاب فینیش درست","text":"آیینه‌ای فوق‌العاده لوکس است ولی ریزخط‌ها را بیشتر نشان می‌دهد. ساتن لوکس است و در استفاده روزمره forgivingتر است."},{"@type":"HowToStep","position":3,"name":"مراحل استاندارد پرداخت‌کاری","text":"به‌طور معمول پرداخت شامل سایش مرحله‌ای، پولیش، شست‌وشو و کنترل نهایی است. حذف مرحله‌ها معمولاً با ریسک افت کیفیت همراه است."},{"@type":"HowToStep","position":4,"name":"کنترل کیفیت پرداخت‌کاری","text":"یکنواختی خط‌ها، نبود موج (orange peel) و نبود لک چربی، سه معیار ساده اما حیاتی هستند."},{"@type":"HowToStep","position":5,"name":"پرداخت‌کاری روی برنج و آلیاژهای نرم","text":"برنج سریع‌تر خط می‌افتد و حساس‌تر است. انتخاب نمد و خمیر مناسب و فشار کنترل‌شده برای جلوگیری از موج‌دار شدن ضروری است."},{"@type":"HowToStep","position":6,"name":"چطور پرداخت‌کاری را برای PVD بهینه کنیم؟","text":"برای PVD، هدف فقط براقیت نیست، یکنواختی سطح است. حتی اختلاف‌های جزئی، بعد از پوشش بیشتر دیده می‌شوند."}],"author":{"@id":"https://kavico.ir/#organization"},"publisher":{"@id":"https://kavico.ir/#organization"},"url":"https://kavico.ir/guides/polishing/","inLanguage":"fa-IR","dateModified":"2026-01-27","datePublished":"2026-01-27"}]}</script>
+<link href="../../assets/css/fonts/fonts-online.css?v=255" rel="stylesheet"/><link href="../../assets/css/core/design-tokens.v2.css?v=255" rel="stylesheet"/><link href="../../assets/css/fonts/fonts-local.css?v=255" rel="stylesheet"/><link href="../../assets/css/core/base.css?v=255" rel="stylesheet"/><link href="../../assets/css/core/enhancements.v2.css?v=255" rel="stylesheet"/><link href="../../assets/css/core/overrides.v60.css?v=255" rel="stylesheet"/></head>
+<body class="light-theme page-article page-blog-article ui-polish" data-page="article">
+<a class="skip-link" data-i18n="skip_to_content" href="#main">پرش به محتوا</a>
+<header class="header" id="header">
+<div class="container">
+<div class="header-content"><div class="header-brand"><a aria-label="مجموعه پوشش‌دهی کاویان" class="logo" data-i18n-aria="t163" href="../../"><img alt="مجموعه پوشش‌دهی کاویان" class="logo-img" data-i18n-alt="t163" decoding="sync" fetchpriority="high" height="40" loading="eager" src="../../assets/img/logo.svg" width="40"/><span class="brand-name logo-text logo-short" data-i18n="t566">کاویان</span></a><div class="header-actions">
+<button aria-label="تغییر تم" class="theme-toggle" id="themeToggle" type="button">
+<svg class="theme-icon dark" viewbox="0 0 24 24">
+<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+</svg>
+<svg class="theme-icon light" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</button><button aria-label="Language" class="lang-toggle" id="langToggle" type="button">EN</button>
+<!-- contact link moved to menu --></div></div>
+<div class="header-menu">
+<button aria-controls="navMenu" aria-expanded="false" aria-label="باز کردن منو" class="menu-btn" id="menuBtn" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+<nav aria-label="منوی اصلی" class="nav" id="nav" role="navigation"><div id="navMenu">
+<a href="../../"><span data-i18n="t003">خانه</span></a>
+<a class="nav-shop" href="../../shop/"><span aria-hidden="true" class="shop-icon">🛍️</span><span data-i18n="t_shop_nav">فروشگاه</span></a>
+<details class="nav-dd">
+<summary><span data-i18n="t004">خدمات</span><span aria-hidden="true" class="nav-caret">▾</span></summary>
+<div class="nav-dd-menu">
+<a href="../../services/"><span data-i18n="t506">همه خدمات</span></a>
+<a href="../../services/pvd-coating/"><span data-i18n="pvdTitle">پوشش PVD</span></a>
+<a href="../../services/nickel-chrome-plating/"><span data-i18n="nickelChromeTitle">آبکاری نیکل کروم</span></a>
+<a href="../../services/polishing/"><span data-i18n="polishingTitle">پرداخت‌کاری</span></a>
+</div>
+</details>
+<details class="nav-dd">
+<summary><span data-i18n="t505">منابع</span><span aria-hidden="true" class="nav-caret">▾</span></summary>
+<div class="nav-dd-menu">
+<a href="../../blog/"><span data-i18n="t192">مقالات</span></a>
+<a href="../../portfolio/"><span data-i18n="t005">نمونه کارها</span></a>
+<a href="../../faq/"><span data-i18n="t006">سوالات متداول</span></a>
+<a href="../../process/"><span data-i18n="t191">فرآیند کار</span></a>
+<a href="../../quality/"><span data-i18n="t014">کنترل کیفیت</span></a>
+<a href="../../guide/"><span data-i18n="t194">راهنمای انتخاب پوشش</span></a>
+</div>
+</details>
+<a href="../../about/"><span data-i18n="t025">درباره ما</span></a>
+<a href="../../contact/"><span data-i18n="t146"><span data-i18n="t146">تماس با ما</span></span></a>
+</div></nav>
+<div aria-hidden="true" class="nav-backdrop"></div></div>
+</div>
+</header>
+<nav aria-label="Breadcrumb" class="breadcrumbs"><div class="container"><div class="bc-wrap"><a class="bc-link" href="../../"><span data-i18n="crumb_home">خانه</span></a><span class="bc-sep">/</span><a class="bc-link" href="../../blog/"><span data-i18n="crumb_blog">مقالات</span></a><span class="bc-sep">/</span><a class="bc-link" href="../../blog/pvd-door-handles-luxury-finish/"><span data-i18n="t_blog_pvd_care_index_html_h1">مراقبت و نگهداری از قطعات PVD دکوراتیو (شیرآلات، یراق و دکور)</span></a></div></div></nav>
+<main id="main">
+<section class="section fade-in">
+<div class="container">
+<div class="article">
+<header class="article-header">
+<h1 class="article-title" data-i18n="guides_polishing_h1">راهنمای جامع پرداخت‌کاری و پولیش</h1><div class="card article-toc" data-toc="article"><div class="toc-title" data-i18n="toc_title">فهرست مطالب</div><ul class="toc-list" data-toc-list=""></ul></div>
+<p class="article-lead"><span data-i18n="guides_polishing_lead">پرداخت‌کاری خوب یعنی پوشش نهایی خوب. این راهنما فرق فینیش‌ها و استاندارد کار تمیز را روشن می‌کند.</span></p>
+<div class="article-hero zoom-wrap">
+<picture>
+<source srcset="../../assets/img/blog-sample-pvd.webp" type="image/webp"/>
+<img alt="مجموعه پوشش‌دهی کاویان" class="k-img" data-i18n-alt="alt_brand" decoding="async" fetchpriority="high" height="630" loading="lazy" src="../../assets/img/blog-sample-pvd.jpg" width="1200"/>
+</picture>
+</div>
+</header>
+<div class="article-body">
+<h2 id="section-1"><span data-i18n="guides_polishing_h2_1">پرداخت‌کاری چیست و چرا قبل از پوشش مهم است؟</span></h2>
+<p><span data-i18n="guides_polishing_p_1_1">پرداخت‌کاری یعنی آماده‌سازی سطح برای رسیدن به فینیش مشخص (آیینه‌ای، ساتن یا مات). کیفیت این مرحله مستقیماً کیفیت پوشش نهایی را تعیین می‌کند.</span></p>
+<p><span data-i18n="guides_polishing_p_1_2">چه برای PVD و چه برای آبکاری، سطح بد یعنی نتیجه بد. پوشش نقص را نمی‌پوشاند، آن را واضح‌تر می‌کند.</span></p>
+<h2 id="section-2"><span data-i18n="guides_polishing_h2_2">آیینه‌ای یا ساتن؟ انتخاب فینیش درست</span></h2>
+<p><span data-i18n="guides_polishing_p_2_1">آیینه‌ای فوق‌العاده لوکس است ولی ریزخط‌ها را بیشتر نشان می‌دهد. ساتن لوکس است و در استفاده روزمره forgivingتر است.</span></p>
+<ul>
+<li><span data-i18n="guides_polishing_li_2_1">آیینه‌ای: مناسب محصولات لوکس و نمایشگاهی</span></li>
+<li><span data-i18n="guides_polishing_li_2_2">ساتن: مناسب دستگیره، یراق و شیرآلات پرتردد</span></li>
+<li><span data-i18n="guides_polishing_li_2_3">مات: مناسب ظاهر صنعتی و ضدبازتاب</span></li>
+</ul>
+<h2 id="section-3"><span data-i18n="guides_polishing_h2_3">مراحل استاندارد پرداخت‌کاری</span></h2>
+<p><span data-i18n="guides_polishing_p_3_1">به‌طور معمول پرداخت شامل سایش مرحله‌ای، پولیش، شست‌وشو و کنترل نهایی است. حذف مرحله‌ها معمولاً با ریسک افت کیفیت همراه است.</span></p>
+<ul>
+<li><span data-i18n="guides_polishing_li_3_1">سایش مرحله‌ای: از زبری بالا به پایین</span></li>
+<li><span data-i18n="guides_polishing_li_3_2">پولیش: رسیدن به براقیت یا یکنواختی ساتن</span></li>
+<li><span data-i18n="guides_polishing_li_3_3">شست‌وشو: حذف کامل خمیر پولیش و چربی</span></li>
+</ul>
+<h2 id="section-4"><span data-i18n="guides_polishing_h2_4">کنترل کیفیت پرداخت‌کاری</span></h2>
+<p><span data-i18n="guides_polishing_p_4_1">یکنواختی خط‌ها، نبود موج (orange peel) و نبود لک چربی، سه معیار ساده اما حیاتی هستند.</span></p>
+<h2 id="section-5"><span data-i18n="guides_polishing_h2_5">پرداخت‌کاری روی برنج و آلیاژهای نرم</span></h2>
+<p><span data-i18n="guides_polishing_p_5_1">برنج سریع‌تر خط می‌افتد و حساس‌تر است. انتخاب نمد و خمیر مناسب و فشار کنترل‌شده برای جلوگیری از موج‌دار شدن ضروری است.</span></p>
+<h2 id="section-6"><span data-i18n="guides_polishing_h2_6">چطور پرداخت‌کاری را برای PVD بهینه کنیم؟</span></h2>
+<p><span data-i18n="guides_polishing_p_6_1">برای PVD، هدف فقط براقیت نیست، یکنواختی سطح است. حتی اختلاف‌های جزئی، بعد از پوشش بیشتر دیده می‌شوند.</span></p>
+<p><span data-i18n="guides_polishing_p_6_2">بهترین کار این است که قبل از تولید سری، یک نمونه با فینیش تاییدشده نهایی کنید.</span></p>
+<h2 id="related"><span data-i18n="guides_polishing_related_title">مقالات مرتبط</span></h2>
+<div class="posts-grid related-posts-grid" data-related-for="polishing"></div></div></div></div></section>
+<section class="section fade-in" id="relblock_pvd-door-handles-luxury-finish">
+<div class="container">
+<div class="cards">
+<div class="card">
+<h3><span data-i18n="t_rel_pvd-door-handles-luxury-finish_title">لینک‌های مرتبط</span></h3>
+<p><span data-i18n="t_rel_pvd-door-handles-luxury-finish_desc">برای ادامه مطالعه یا ثبت سفارش، از لینک‌های زیر استفاده کنید.</span></p>
+<div class="related-links-grid"><a class="related-link-card" href="../../contact/"><div class="related-link-title"><span data-i18n="t_rel_pvd-door-handles-luxury-finish_chip_1">خدمات پوشش PVD</span></div><div class="related-link-btn"><span data-i18n="t_related_link_cta">مشاهده</span></div></a><a class="related-link-card" href="../../tehran/pvd-coating/"><div class="related-link-title"><span data-i18n="t_rel_pvd-door-handles-luxury-finish_chip_2">پوشش PVD در تهران</span></div><div class="related-link-btn"><span data-i18n="t_related_link_cta">مشاهده</span></div></a><a class="related-link-card" href="../../karaj/pvd-coating/"><div class="related-link-title"><span data-i18n="t_rel_pvd-door-handles-luxury-finish_chip_3">پوشش PVD در کرج</span></div><div class="related-link-btn"><span data-i18n="t_related_link_cta">مشاهده</span></div></a></div>
+</div>
+</div>
+</div>
+</section>
+<section class="section section--faq" id="inline-faq"><div class="container"><h2 class="section-title" data-i18n="t006"></h2><div class="faq-hero-items" data-faq-source="1"><div class="faq-item" data-cat="inline"><button class="faq-q" type="button"><span data-i18n="faq_guides_q1">برای استعلام قیمت چه اطلاعاتی لازم است؟</span><span>▼</span></button><div class="faq-a"><span data-i18n="faq_guides_a1">ابعاد، جنس، رنگ/فینیش، تعداد و شرایط کاری (سایش/رطوبت/شوینده) را ارسال کنید تا برآورد دقیق‌تر ارائه شود.</span></div></div><div class="faq-item" data-cat="inline"><button class="faq-q" type="button"><span data-i18n="faq_guides_q2">زمان انجام سفارش چقدر است؟</span><span>▼</span></button><div class="faq-a"><span data-i18n="faq_guides_a2">زمان به جنس، تیراژ و صف تولید وابسته است. برای برنامه‌ریزی دقیق، اطلاعات پروژه را ارسال کنید.</span></div></div><div class="faq-item" data-cat="inline"><button class="faq-q" type="button"><span data-i18n="faq_guides_q3">چطور دوام و کیفیت پوشش را ارزیابی می‌کنید؟</span><span>▼</span></button><div class="faq-a"><span data-i18n="faq_guides_a3">بسته به پروژه از تست‌های چسبندگی، سایش و بررسی ظاهری استفاده می‌شود و در صورت نیاز تست‌های محیطی/خوردگی هم انجام می‌گردد. نمونه‌سازی قبل از تولید سری پیشنهاد می‌شود.</span></div></div><div class="faq-item" data-cat="inline"><button class="faq-q" type="button"><span data-i18n="faq_guides_q4">آیا برای پروژه‌های لوکس هم امکان نمونه‌سازی رنگ وجود دارد؟</span><span>▼</span></button><div class="faq-a"><span data-i18n="faq_guides_a4">بله. برای رنگ‌های طلایی/رزگلد/دودی/هفت‌رنگ، نمونه مرجع رنگ تهیه می‌شود تا در سری‌کاری اختلاف کمتر شود.</span></div></div><div class="faq-item" data-cat="inline"><button class="faq-q" type="button"><span data-i18n="faq_guides_q5">چه چیزی روی قیمت اثر می‌گذارد؟</span><span>▼</span></button><div class="faq-a"><span data-i18n="faq_guides_a5">ابعاد/سطح، جنس، رنگ و فینیش، تیراژ، نیاز به زیرسازی و محافظ نهایی از عوامل اصلی هستند.</span></div></div><div class="faq-item" data-cat="inline"><button class="faq-q" type="button"><span data-i18n="faq_guides_q6">زمان تحویل معمولاً چقدر است؟</span><span>▼</span></button><div class="faq-a"><span data-i18n="faq_guides_a6">به تیراژ و مسیر زیرسازی بستگی دارد. برای زمان دقیق، نمونه و مشخصات پروژه لازم است.</span></div></div></div></div></section></main>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<a aria-label="مجموعه پوشش‌دهی کاویان" class="logo footer-logo" data-i18n-aria="t600" href="../../"><img alt="مجموعه پوشش‌دهی کاویان" class="logo-img" data-i18n-alt="t163" decoding="async" fetchpriority="low" height="44" loading="lazy" src="../../assets/img/logo.svg" width="44"/><span class="logo-text" data-i18n="t600">مجموعه پوشش‌دهی کاویان</span></a>
+<p class="muted-paragraph"><span data-i18n="t140">
+                        ارائه‌دهنده خدمات لایه‌نشانی PVD با کیفیت بالا و تنوع رنگی فراوان برای صنایع مختلف
+                    </span></p>
+<div class="social-row">
+<a aria-label="Instagram" class="social-icon" href="https://instagram.com/kavico.ir" rel="noopener noreferrer" target="_blank">📷</a>
+<a aria-label="WhatsApp" class="social-icon" href="https://wa.me/989125460799" rel="noopener noreferrer" target="_blank">💬</a>
+<a aria-label="Call" class="social-icon" href="tel:09125460799">📞</a>
+</div>
+</div>
+<div>
+<h4 class="footer-title"><span data-i18n="t141">دسترسی سریع</span></h4>
+<div class="footer-links">
+<a class="link-muted" href="../../services/"><span data-i18n="t142">خدمات ما</span></a><a href="../../compare/"><span data-i18n="footer_compare">مقایسه‌ها</span></a>
+<a class="link-muted" href="../../portfolio/"><span data-i18n="t143">نمونه کارها</span></a>
+<a class="link-muted" href="../../about/"><span data-i18n="t144">درباره ما</span></a>
+<a class="link-muted" href="../../faq/"><span data-i18n="t145">سوالات متداول</span></a><a href="../../tools/"><span data-i18n="footer_tools">ابزارها</span></a>
+<a class="link-muted" href="../../contact/"><span data-i18n="t146"><span data-i18n="t146">تماس با ما</span></span></a>
+<a href="../../hub/"><span data-i18n="footer_hub">مرکز دانش</span></a></div>
+</div>
+<div>
+<h4 class="footer-title"><span data-i18n="t147"><span data-i18n="t146">تماس با ما</span></span></h4>
+<div class="footer-contact">
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t148">📱 موبایل:</span></div>
+<a class="footer-contact-link" href="tel:09125460799">
+<span><span data-i18n="t149">۰۹۱۲۵۴۶۰۷۹۹</span></span>
+</a>
+</div>
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t150">☎️ تلفن ثابت:</span></div>
+<div class="footer-phones footer-indent stack-sm">
+<a class="link-smooth" href="tel:02165121432">
+<span><span data-i18n="t153">۰۲۱-۶۵۱۲۱۴۳۲</span></span>
+</a>
+</div>
+</div>
+<div class="footer-row-start"><span>✉️</span><a class="link-smooth" href="mailto:kaviancoating@gmail.com"><span data-i18n="t398">kaviancoating@gmail.com</span></a></div>
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t502">⏰ ساعات کاری:</span></div>
+<div class="footer-hours">
+<span data-i18n="t503">شنبه تا چهارشنبه: ۷ تا ۱۷</span>
+<span data-i18n="t504">پنجشنبه: ۷ تا ۱۳</span>
+</div>
+</div>
+<div class="footer-row-start">
+<span>📍</span>
+<span class="lh-18"><span data-i18n="t154">تهران، شهریار، اندیشه، بلوار ولایت، خیابان اطلس شرقی، پلاک ۶۴۹</span></span>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="muted"><span data-i18n="t155">
+                    © ۱۴۰۴ مجموعه پوشش‌دهی کاویان. تمامی حقوق محفوظ است.
+                </span></div>
+<div class="muted"><span data-i18n="t156">
+                    طراحی و توسعه توسط </span><a class="footer-devlink" href="https://github.com/amirlotfifar1994-dot/" rel="noopener noreferrer" target="_blank"><span data-i18n="t157">امیر لطفی‌فر</span></a>
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>

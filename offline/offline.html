@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html data-enh="v2" data-root="../" data-theme="dark" dir="rtl" lang="fa">
+<head><link href="../site.webmanifest?v=254" rel="manifest"/><link href="https://cdn.jsdelivr.net" rel="preconnect"/>
+<link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
+<meta charset="utf-8"/>
+<meta content="nosniff" http-equiv="X-Content-Type-Options"/>
+<meta content="geolocation=(), microphone=(), camera=()" http-equiv="Permissions-Policy"/>
+<meta content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-Km/E8SU88BTibqUvKP2TLtAGkCB7u/cxTJSrU+g4pS0=' 'sha256-hTks2xgGKcx13s1ziWqnmakoJ0sAMApNrEeNJH1HvCE=' 'sha256-0+D2KIkOcejpmRGP/9KF24FKBte7Q12Oc6iqsZ4k9uQ='; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self'; media-src 'self'; frame-src 'self' https:; manifest-src 'self';" http-equiv="Content-Security-Policy"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta name="theme-color" content="#070b14"/>
+<meta content="noindex, nofollow" name="robots"/>
+<meta content="شما آفلاین هستید. برای ادامه، اتصال اینترنت را بررسی کنید یا دوباره تلاش کنید." name="description"/>
+<meta content="fa_IR" property="og:locale"/>
+<meta content="website" property="og:type"/>
+<meta content="آفلاین | Kavico" property="og:title"/>
+<meta content="شما آفلاین هستید. برای ادامه، اتصال اینترنت را بررسی کنید یا دوباره تلاش کنید." property="og:description"/>
+<meta content="https://kavico.ir/offline/" property="og:url"/>
+<meta content="https://kavico.ir/assets/img/services.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="آفلاین | Kavico" name="twitter:title"/>
+<meta content="شما آفلاین هستید. برای ادامه، اتصال اینترنت را بررسی کنید یا دوباره تلاش کنید." name="twitter:description"/>
+<meta content="https://kavico.ir/assets/img/services.jpg" name="twitter:image"/>
+<meta content="https://kavico.ir/offline/" name="twitter:url"/>
+<title>آفلاین | Kavico</title>
+<link href="https://kavico.ir/offline/" rel="canonical"/>
+<style>
+    .offline-wrap{min-height:100vh;display:grid;place-items:center;padding:2rem}
+    .offline-card{max-width:720px;width:100%;border-radius:20px;padding:1.25rem 1.25rem 1.5rem;background:rgba(255,255,255,.06);backdrop-filter:blur(10px)}
+    html[data-theme="dark"] .offline-card{background:rgba(0,0,0,.04)}
+    .offline-title{font-size:1.35rem;margin:0 0 .5rem}
+    .offline-desc{opacity:.9;line-height:1.9;margin:0 0 1rem}
+    .offline-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+    .btnx{display:inline-flex;align-items:center;justify-content:center;padding:.7rem 1rem;border-radius:999px;text-decoration:none;border:1px solid rgba(255,255,255,.18)}
+    html[data-theme="dark"] .btnx{border-color:rgba(0,0,0,.12)}
+  </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"آفلاین | Kavico","url":"https://kavico.ir/offline/"}</script>
+<link href="../assets/css/fonts/fonts-online.css?v=254" rel="stylesheet"/><link href="../assets/css/core/design-tokens.v2.css?v=254" rel="stylesheet"/><link href="../assets/css/fonts/fonts-local.css?v=254" rel="stylesheet"/><link href="../assets/css/core/base.css?v=254" rel="stylesheet"/><link href="../assets/css/core/enhancements.v2.css?v=254" rel="stylesheet"/><link href="../assets/css/core/overrides.v60.css?v=254" rel="stylesheet"/></head>
+<body>
+<a class="skip-link" href="#main">پرش به محتوا</a>
+<main class="offline-wrap" id="main">
+<section class="offline-card">
+<h1 class="offline-title">شما آفلاین هستید</h1>
+<p class="offline-desc">
+        اتصال اینترنت برقرار نیست یا شبکه ضعیف است. لطفاً اتصال را بررسی کنید و دوباره تلاش کنید.
+        <br/>
+<span dir="ltr" style="opacity:.85">You’re offline. Check your connection and try again.</span>
+</p>
+<div class="offline-actions">
+<a class="btnx" href="./">تلاش مجدد (Retry)</a>
+<a class="btnx" href="../shop/">رفتن به فروشگاه</a>
+<a class="btnx" href="../contact/">تماس با ما</a>
+</div>
+</section>
+</main>
+<script>
+    // Keep theme consistent with cached preference if available
+    try{
+      const t=localStorage.getItem('theme');
+      if(t) document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.lang = (localStorage.getItem('lang')==='en') ? 'en' : 'fa';
+      document.documentElement.dir  = (document.documentElement.lang==='en') ? 'ltr' : 'rtl';
+      if(document.documentElement.lang==='en'){
+        document.title='Offline | Kavico';
+        document.querySelector('.offline-title').textContent='You are offline';
+        document.querySelector('.offline-actions a:nth-child(1)').textContent='Retry';
+        document.querySelector('.offline-actions a:nth-child(2)').textContent='Go to Shop';
+        document.querySelector('.offline-actions a:nth-child(3)').textContent='Contact';
+      }
+    }catch(e){}
+  </script>
+</body>
+</html>

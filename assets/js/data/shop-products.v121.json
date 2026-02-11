@@ -1,0 +1,1340 @@
+[
+  {
+    "id": "aso-square",
+    "slug": "aso-square",
+    "name_fa": "آسو مربع",
+    "name_en": "Aso Square",
+    "description_fa": "گالری تصاویر آسو مربع (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Aso Square.",
+    "images": [
+      "images/product/aso-square/main.webp",
+      "images/product/aso-square/pvd/gold.webp",
+      "images/product/aso-square/pvd/rosegold.webp",
+      "images/product/aso-square/pvd/silver.webp",
+      "images/product/aso-square/pvd/smoke.webp",
+      "images/product/aso-square/matte-embossed/black-emb.webp",
+      "images/product/aso-square/matte-embossed/white-emb.webp",
+      "images/product/aso-square/matte-classic/black-mat.webp",
+      "images/product/aso-square/matte-classic/white-mat.webp"
+    ],
+    "category": "accessory",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "square",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "accessory",
+      "type": "accessory",
+      "collection": "Aso",
+      "installation": "unknown",
+      "subcategory": "accessory"
+    },
+    "tags_fa": [
+      "اکسسوری",
+      "مربع",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Accessory",
+      "PVD",
+      "Square"
+    ],
+    "attributes": {
+      "shape": "square",
+      "has_tap_hole": false,
+      "installation": "unknown",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "aso-triangle",
+    "slug": "aso-triangle",
+    "name_fa": "آسو مثلث",
+    "name_en": "Aso Triangle",
+    "description_fa": "گالری تصاویر آسو مثلث (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Aso Triangle.",
+    "images": [
+      "images/product/aso-triangle/main.webp",
+      "images/product/aso-triangle/pvd/gold.webp",
+      "images/product/aso-triangle/pvd/rosegold.webp",
+      "images/product/aso-triangle/pvd/silver.webp",
+      "images/product/aso-triangle/pvd/smoke.webp",
+      "images/product/aso-triangle/matte-embossed/black-emb.webp",
+      "images/product/aso-triangle/matte-embossed/white-emb.webp",
+      "images/product/aso-triangle/matte-classic/black-mat.webp",
+      "images/product/aso-triangle/matte-classic/white-mat.webp"
+    ],
+    "category": "accessory",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "triangle",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "accessory",
+      "type": "accessory",
+      "collection": "Aso",
+      "installation": "unknown",
+      "subcategory": "accessory"
+    },
+    "tags_fa": [
+      "اکسسوری",
+      "مثلث",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Accessory",
+      "PVD",
+      "Triangle"
+    ],
+    "attributes": {
+      "shape": "triangle",
+      "has_tap_hole": false,
+      "installation": "unknown",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "boat",
+    "slug": "boat",
+    "name_fa": "قایق",
+    "name_en": "Boat",
+    "description_fa": "گالری تصاویر قایق (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Boat.",
+    "images": [
+      "images/product/boat/main.webp",
+      "images/product/boat/pvd/gold.webp",
+      "images/product/boat/pvd/rosegold.webp",
+      "images/product/boat/pvd/silver.webp",
+      "images/product/boat/pvd/smoke.webp",
+      "images/product/boat/matte-embossed/black-emb.webp",
+      "images/product/boat/matte-embossed/white-emb.webp",
+      "images/product/boat/matte-classic/black-mat.webp",
+      "images/product/boat/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "boat",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "boat"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "قایق",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Boat",
+      "Countertop",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "boat",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "circle-gsf-36",
+    "slug": "circle-gsf-36",
+    "name_fa": "دایره GSF 36",
+    "name_en": "Circle Gsf 36",
+    "description_fa": "گالری تصاویر دایره GSF 36 (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Circle Gsf 36.",
+    "images": [
+      "images/product/circle-gsf-36/main.webp",
+      "images/product/circle-gsf-36/pvd/gold.webp",
+      "images/product/circle-gsf-36/pvd/rosegold.webp",
+      "images/product/circle-gsf-36/pvd/silver.webp",
+      "images/product/circle-gsf-36/pvd/smoke.webp",
+      "images/product/circle-gsf-36/matte-embossed/black-emb.webp",
+      "images/product/circle-gsf-36/matte-embossed/white-emb.webp",
+      "images/product/circle-gsf-36/matte-classic/black-mat.webp",
+      "images/product/circle-gsf-36/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "round",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "round"
+    },
+    "tags_fa": [
+      "دایره",
+      "روشویی",
+      "روکار",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "PVD",
+      "Round"
+    ],
+    "attributes": {
+      "shape": "round",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "circle-gsf-40",
+    "slug": "circle-gsf-40",
+    "name_fa": "دایره GSF 40",
+    "name_en": "Circle Gsf 40",
+    "description_fa": "گالری تصاویر دایره GSF 40 (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Circle Gsf 40.",
+    "images": [
+      "images/product/circle-gsf-40/main.webp",
+      "images/product/circle-gsf-40/pvd/gold.webp",
+      "images/product/circle-gsf-40/pvd/rosegold.webp",
+      "images/product/circle-gsf-40/pvd/silver.webp",
+      "images/product/circle-gsf-40/pvd/smoke.webp",
+      "images/product/circle-gsf-40/matte-embossed/black-emb.webp",
+      "images/product/circle-gsf-40/matte-embossed/white-emb.webp",
+      "images/product/circle-gsf-40/matte-classic/black-mat.webp",
+      "images/product/circle-gsf-40/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "round",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "round"
+    },
+    "tags_fa": [
+      "دایره",
+      "روشویی",
+      "روکار",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "PVD",
+      "Round"
+    ],
+    "attributes": {
+      "shape": "round",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "circle-with-tap",
+    "slug": "circle-with-tap",
+    "name_fa": "دایره شیردار",
+    "name_en": "Circle With Tap",
+    "description_fa": "گالری تصاویر دایره شیردار (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Circle With Tap.",
+    "images": [
+      "images/product/circle-with-tap/main.webp",
+      "images/product/circle-with-tap/pvd/gold.webp",
+      "images/product/circle-with-tap/pvd/rosegold.webp",
+      "images/product/circle-with-tap/pvd/silver.webp",
+      "images/product/circle-with-tap/pvd/smoke.webp",
+      "images/product/circle-with-tap/matte-embossed/black-emb.webp",
+      "images/product/circle-with-tap/matte-embossed/white-emb.webp",
+      "images/product/circle-with-tap/matte-classic/black-mat.webp",
+      "images/product/circle-with-tap/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "round_tap",
+    "has_tap_hole": true,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "round_tap"
+    },
+    "tags_fa": [
+      "دایره شیردار",
+      "روشویی",
+      "روکار",
+      "شیردار",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "PVD",
+      "Round (Tap hole)",
+      "Tap hole"
+    ],
+    "attributes": {
+      "shape": "round_tap",
+      "has_tap_hole": true,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "dkm-50",
+    "slug": "dkm-50",
+    "name_fa": "DKM 50",
+    "name_en": "Dkm 50",
+    "description_fa": "گالری تصاویر DKM 50 (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Dkm 50.",
+    "images": [
+      "images/product/dkm-50/main.webp",
+      "images/product/dkm-50/pvd/gold.webp",
+      "images/product/dkm-50/pvd/rosegold.webp",
+      "images/product/dkm-50/pvd/silver.webp",
+      "images/product/dkm-50/pvd/smoke.webp",
+      "images/product/dkm-50/matte-embossed/black-emb.webp",
+      "images/product/dkm-50/matte-embossed/white-emb.webp",
+      "images/product/dkm-50/matte-classic/black-mat.webp",
+      "images/product/dkm-50/matte-classic/white-mat.webp"
+    ],
+    "category": "accessory",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "accessory",
+      "type": "accessory",
+      "collection": "DKM",
+      "installation": "unknown",
+      "subcategory": "accessory"
+    },
+    "tags_fa": [
+      "اکسسوری",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Accessory",
+      "Other",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "unknown",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "gatria-floor-toilet",
+    "slug": "gatria-floor-toilet",
+    "name_fa": "گاتریا توالت زمینی",
+    "name_en": "Gatria Floor Toilet",
+    "description_fa": "گالری تصاویر گاتریا توالت زمینی (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Gatria Floor Toilet.",
+    "images": [
+      "images/product/gatria-floor-toilet/main.webp",
+      "images/product/gatria-floor-toilet/pvd/gold.webp",
+      "images/product/gatria-floor-toilet/pvd/rosegold.webp",
+      "images/product/gatria-floor-toilet/pvd/silver.webp",
+      "images/product/gatria-floor-toilet/pvd/smoke.webp",
+      "images/product/gatria-floor-toilet/matte-embossed/black-emb.webp",
+      "images/product/gatria-floor-toilet/matte-embossed/white-emb.webp",
+      "images/product/gatria-floor-toilet/matte-classic/black-mat.webp",
+      "images/product/gatria-floor-toilet/matte-classic/white-mat.webp"
+    ],
+    "category": "toilet",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "toilet",
+      "type": "toilet",
+      "collection": "Gatria",
+      "installation": "floor",
+      "subcategory": "floor"
+    },
+    "tags_fa": [
+      "توالت فرنگی",
+      "زمینی",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Floor-standing",
+      "Other",
+      "PVD",
+      "Toilet"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "floor",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "gatria-saturn-jupiter",
+    "slug": "gatria-saturn-jupiter",
+    "name_fa": "گاتریا ساترون ژوپیتر",
+    "name_en": "Gatria Saturn Jupiter",
+    "description_fa": "گالری تصاویر گاتریا ساترون ژوپیتر (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Gatria Saturn Jupiter.",
+    "images": [
+      "images/product/gatria-saturn-jupiter/main.webp",
+      "images/product/gatria-saturn-jupiter/pvd/gold.webp",
+      "images/product/gatria-saturn-jupiter/pvd/rosegold.webp",
+      "images/product/gatria-saturn-jupiter/pvd/silver.webp",
+      "images/product/gatria-saturn-jupiter/pvd/smoke.webp",
+      "images/product/gatria-saturn-jupiter/matte-embossed/black-emb.webp",
+      "images/product/gatria-saturn-jupiter/matte-embossed/white-emb.webp",
+      "images/product/gatria-saturn-jupiter/matte-classic/black-mat.webp",
+      "images/product/gatria-saturn-jupiter/matte-classic/white-mat.webp"
+    ],
+    "category": "toilet",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "toilet",
+      "type": "toilet",
+      "collection": "Gatria",
+      "installation": "unknown",
+      "subcategory": "toilet_other"
+    },
+    "tags_fa": [
+      "توالت فرنگی",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Other",
+      "PVD",
+      "Toilet"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "unknown",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "gatria-wall-hung",
+    "slug": "gatria-wall-hung",
+    "name_fa": "گاتریا والهنگ",
+    "name_en": "Gatria Wall Hung",
+    "description_fa": "گالری تصاویر گاتریا والهنگ (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Gatria Wall Hung.",
+    "images": [
+      "images/product/gatria-wall-hung/main.webp",
+      "images/product/gatria-wall-hung/pvd/gold.webp",
+      "images/product/gatria-wall-hung/pvd/rosegold.webp",
+      "images/product/gatria-wall-hung/pvd/silver.webp",
+      "images/product/gatria-wall-hung/pvd/smoke.webp",
+      "images/product/gatria-wall-hung/matte-embossed/black-emb.webp",
+      "images/product/gatria-wall-hung/matte-embossed/white-emb.webp",
+      "images/product/gatria-wall-hung/matte-classic/black-mat.webp",
+      "images/product/gatria-wall-hung/matte-classic/white-mat.webp"
+    ],
+    "category": "toilet",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "toilet",
+      "type": "toilet",
+      "collection": "Gatria",
+      "installation": "wall_hung",
+      "subcategory": "wall_hung"
+    },
+    "tags_fa": [
+      "توالت فرنگی",
+      "سایر",
+      "والهنگ",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Other",
+      "PVD",
+      "Toilet",
+      "Wall-hung"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "wall_hung",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "maya",
+    "slug": "maya",
+    "name_fa": "مایا",
+    "name_en": "Maya",
+    "description_fa": "گالری تصاویر مایا (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Maya.",
+    "images": [
+      "images/product/maya/main.webp",
+      "images/product/maya/pvd/gold.webp",
+      "images/product/maya/pvd/rosegold.webp",
+      "images/product/maya/pvd/silver.webp",
+      "images/product/maya/pvd/smoke.webp",
+      "images/product/maya/matte-embossed/black-emb.webp",
+      "images/product/maya/matte-embossed/white-emb.webp",
+      "images/product/maya/matte-classic/black-mat.webp",
+      "images/product/maya/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "mg-50",
+    "slug": "mg-50",
+    "name_fa": "MG 50",
+    "name_en": "Mg 50",
+    "description_fa": "گالری تصاویر MG 50 (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Mg 50.",
+    "images": [
+      "images/product/mg-50/main.webp",
+      "images/product/mg-50/pvd/gold.webp",
+      "images/product/mg-50/pvd/rosegold.webp",
+      "images/product/mg-50/pvd/silver.webp",
+      "images/product/mg-50/pvd/smoke.webp",
+      "images/product/mg-50/matte-embossed/black-emb.webp",
+      "images/product/mg-50/matte-embossed/white-emb.webp",
+      "images/product/mg-50/matte-classic/black-mat.webp",
+      "images/product/mg-50/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "mg-60",
+    "slug": "mg-60",
+    "name_fa": "MG 60",
+    "name_en": "Mg 60",
+    "description_fa": "گالری تصاویر MG 60 (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Mg 60.",
+    "images": [
+      "images/product/mg-60/main.webp",
+      "images/product/mg-60/pvd/gold.webp",
+      "images/product/mg-60/pvd/rosegold.webp",
+      "images/product/mg-60/pvd/silver.webp",
+      "images/product/mg-60/pvd/smoke.webp",
+      "images/product/mg-60/matte-embossed/black-emb.webp",
+      "images/product/mg-60/matte-embossed/white-emb.webp",
+      "images/product/mg-60/matte-classic/black-mat.webp",
+      "images/product/mg-60/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "mg-70",
+    "slug": "mg-70",
+    "name_fa": "MG 70",
+    "name_en": "Mg 70",
+    "description_fa": "گالری تصاویر MG 70 (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Mg 70.",
+    "images": [
+      "images/product/mg-70/main.webp",
+      "images/product/mg-70/pvd/gold.webp",
+      "images/product/mg-70/pvd/rosegold.webp",
+      "images/product/mg-70/pvd/silver.webp",
+      "images/product/mg-70/pvd/smoke.webp",
+      "images/product/mg-70/matte-embossed/black-emb.webp",
+      "images/product/mg-70/matte-embossed/white-emb.webp",
+      "images/product/mg-70/matte-classic/black-mat.webp",
+      "images/product/mg-70/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "mitra",
+    "slug": "mitra",
+    "name_fa": "میترا",
+    "name_en": "Mitra",
+    "description_fa": "گالری تصاویر میترا (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Mitra.",
+    "images": [
+      "images/product/mitra/main.webp",
+      "images/product/mitra/pvd/gold.webp",
+      "images/product/mitra/pvd/rosegold.webp",
+      "images/product/mitra/pvd/silver.webp",
+      "images/product/mitra/pvd/smoke.webp",
+      "images/product/mitra/matte-embossed/black-emb.webp",
+      "images/product/mitra/matte-embossed/white-emb.webp",
+      "images/product/mitra/matte-classic/black-mat.webp",
+      "images/product/mitra/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "oval-gsf",
+    "slug": "oval-gsf",
+    "name_fa": "بیضی GSF",
+    "name_en": "Oval Gsf",
+    "description_fa": "گالری تصاویر بیضی GSF (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Oval Gsf.",
+    "images": [
+      "images/product/oval-gsf/main.webp",
+      "images/product/oval-gsf/pvd/gold.webp",
+      "images/product/oval-gsf/pvd/rosegold.webp",
+      "images/product/oval-gsf/pvd/silver.webp",
+      "images/product/oval-gsf/pvd/smoke.webp",
+      "images/product/oval-gsf/matte-embossed/black-emb.webp",
+      "images/product/oval-gsf/matte-embossed/white-emb.webp",
+      "images/product/oval-gsf/matte-classic/black-mat.webp",
+      "images/product/oval-gsf/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "oval-with-tap",
+    "slug": "oval-with-tap",
+    "name_fa": "بیضی شیردار",
+    "name_en": "Oval With Tap",
+    "description_fa": "گالری تصاویر بیضی شیردار (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Oval With Tap.",
+    "images": [
+      "images/product/oval-with-tap/main.webp",
+      "images/product/oval-with-tap/pvd/gold.webp",
+      "images/product/oval-with-tap/pvd/rosegold.webp",
+      "images/product/oval-with-tap/pvd/silver.webp",
+      "images/product/oval-with-tap/pvd/smoke.webp",
+      "images/product/oval-with-tap/matte-embossed/black-emb.webp",
+      "images/product/oval-with-tap/matte-embossed/white-emb.webp",
+      "images/product/oval-with-tap/matte-classic/black-mat.webp",
+      "images/product/oval-with-tap/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": true,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "شیردار",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD",
+      "Tap hole"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": true,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "rectangular-gsf",
+    "slug": "rectangular-gsf",
+    "name_fa": "مستطیل GSF",
+    "name_en": "Rectangular Gsf",
+    "description_fa": "گالری تصاویر مستطیل GSF (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Rectangular Gsf.",
+    "images": [
+      "images/product/rectangular-gsf/main.webp",
+      "images/product/rectangular-gsf/pvd/gold.webp",
+      "images/product/rectangular-gsf/pvd/rosegold.webp",
+      "images/product/rectangular-gsf/pvd/silver.webp",
+      "images/product/rectangular-gsf/pvd/smoke.webp",
+      "images/product/rectangular-gsf/matte-embossed/black-emb.webp",
+      "images/product/rectangular-gsf/matte-embossed/white-emb.webp",
+      "images/product/rectangular-gsf/matte-classic/black-mat.webp",
+      "images/product/rectangular-gsf/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "rectangular-with-tap",
+    "slug": "rectangular-with-tap",
+    "name_fa": "مستطیل شیردار",
+    "name_en": "Rectangular With Tap",
+    "description_fa": "گالری تصاویر مستطیل شیردار (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Rectangular With Tap.",
+    "images": [
+      "images/product/rectangular-with-tap/main.webp",
+      "images/product/rectangular-with-tap/pvd/gold.webp",
+      "images/product/rectangular-with-tap/pvd/rosegold.webp",
+      "images/product/rectangular-with-tap/pvd/silver.webp",
+      "images/product/rectangular-with-tap/pvd/smoke.webp",
+      "images/product/rectangular-with-tap/matte-embossed/black-emb.webp",
+      "images/product/rectangular-with-tap/matte-embossed/white-emb.webp",
+      "images/product/rectangular-with-tap/matte-classic/black-mat.webp",
+      "images/product/rectangular-with-tap/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": true,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "شیردار",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD",
+      "Tap hole"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": true,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "rg",
+    "slug": "rg",
+    "name_fa": "RG",
+    "name_en": "Rg",
+    "description_fa": "گالری تصاویر RG (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Rg.",
+    "images": [
+      "images/product/rg/main.webp",
+      "images/product/rg/pvd/gold.webp",
+      "images/product/rg/pvd/rosegold.webp",
+      "images/product/rg/pvd/silver.webp",
+      "images/product/rg/pvd/smoke.webp",
+      "images/product/rg/matte-embossed/black-emb.webp",
+      "images/product/rg/matte-embossed/white-emb.webp",
+      "images/product/rg/matte-classic/black-mat.webp",
+      "images/product/rg/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "other",
+    "has_tap_hole": false,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "basin_other"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "سایر",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "Other",
+      "PVD"
+    ],
+    "attributes": {
+      "shape": "other",
+      "has_tap_hole": false,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "square-no-tap",
+    "slug": "square-no-tap",
+    "name_fa": "مربع بدون شیر",
+    "name_en": "Square No Tap",
+    "description_fa": "گالری تصاویر مربع بدون شیر (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Square No Tap.",
+    "images": [
+      "images/product/square-no-tap/main.webp",
+      "images/product/square-no-tap/pvd/gold.webp",
+      "images/product/square-no-tap/pvd/rosegold.webp",
+      "images/product/square-no-tap/pvd/silver.webp",
+      "images/product/square-no-tap/pvd/smoke.webp",
+      "images/product/square-no-tap/matte-embossed/black-emb.webp",
+      "images/product/square-no-tap/matte-embossed/white-emb.webp",
+      "images/product/square-no-tap/matte-classic/black-mat.webp",
+      "images/product/square-no-tap/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "square",
+    "has_tap_hole": true,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "square"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "شیردار",
+      "مربع",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "PVD",
+      "Square",
+      "Tap hole"
+    ],
+    "attributes": {
+      "shape": "square",
+      "has_tap_hole": true,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "square-with-tap",
+    "slug": "square-with-tap",
+    "name_fa": "مربع شیردار",
+    "name_en": "Square With Tap",
+    "description_fa": "گالری تصاویر مربع شیردار (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Square With Tap.",
+    "images": [
+      "images/product/square-with-tap/main.webp",
+      "images/product/square-with-tap/pvd/gold.webp",
+      "images/product/square-with-tap/pvd/rosegold.webp",
+      "images/product/square-with-tap/pvd/silver.webp",
+      "images/product/square-with-tap/pvd/smoke.webp",
+      "images/product/square-with-tap/matte-embossed/black-emb.webp",
+      "images/product/square-with-tap/matte-embossed/white-emb.webp",
+      "images/product/square-with-tap/matte-classic/black-mat.webp",
+      "images/product/square-with-tap/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "square",
+    "has_tap_hole": true,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "square"
+    },
+    "tags_fa": [
+      "روشویی",
+      "روکار",
+      "شیردار",
+      "مربع",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "PVD",
+      "Square",
+      "Tap hole"
+    ],
+    "attributes": {
+      "shape": "square",
+      "has_tap_hole": true,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  },
+  {
+    "id": "venus-circle-with-tap",
+    "slug": "venus-circle-with-tap",
+    "name_fa": "دایره ونوس شیردار",
+    "name_en": "Venus Circle With Tap",
+    "description_fa": "گالری تصاویر دایره ونوس شیردار (PVD کلاسیک، مات برجسته، مات کلاسیک).",
+    "description_en": "Kavian product gallery and overview: Venus Circle With Tap.",
+    "images": [
+      "images/product/venus-circle-with-tap/main.webp",
+      "images/product/venus-circle-with-tap/pvd/gold.webp",
+      "images/product/venus-circle-with-tap/pvd/rosegold.webp",
+      "images/product/venus-circle-with-tap/pvd/silver.webp",
+      "images/product/venus-circle-with-tap/pvd/smoke.webp",
+      "images/product/venus-circle-with-tap/matte-embossed/black-emb.webp",
+      "images/product/venus-circle-with-tap/matte-embossed/white-emb.webp",
+      "images/product/venus-circle-with-tap/matte-classic/black-mat.webp",
+      "images/product/venus-circle-with-tap/matte-classic/white-mat.webp"
+    ],
+    "category": "basin",
+    "finishes": [
+      "gold",
+      "rosegold",
+      "silver",
+      "smoke"
+    ],
+    "shape": "round_tap",
+    "has_tap_hole": true,
+    "taxonomy": {
+      "category": "basin",
+      "type": "basin",
+      "collection": "",
+      "installation": "countertop",
+      "subcategory": "round_tap"
+    },
+    "tags_fa": [
+      "دایره شیردار",
+      "روشویی",
+      "روکار",
+      "شیردار",
+      "پی‌وی‌دی (PVD)"
+    ],
+    "tags_en": [
+      "Basin",
+      "Countertop",
+      "PVD",
+      "Round (Tap hole)",
+      "Tap hole"
+    ],
+    "attributes": {
+      "shape": "round_tap",
+      "has_tap_hole": true,
+      "installation": "countertop",
+      "finishes": [
+        "gold",
+        "rosegold",
+        "silver",
+        "smoke"
+      ]
+    }
+  }
+]

@@ -1,0 +1,133 @@
+/* =====================================================================
+   KAVICO - Shop Hero Slider (ProSlider) Bridge (v2 - Fullscreen Cinematic)
+   ===================================================================== */
+
+.page-shop .shop-hero-pro{
+  position: relative;
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+  margin-top: calc(var(--header-h, 72px) * -1);
+  margin-bottom: 0;
+}
+
+/* Fullscreen, edge-to-edge */
+.page-shop .shop-hero-pro .pro-slider{
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+  overflow: hidden;
+  border: none;
+  box-shadow: none;
+  background: #000;
+}
+
+.page-shop .shop-hero-pro .pro-slider__viewport{
+  aspect-ratio: auto;
+  height: 100vh;
+  min-height: 560px;
+}
+
+/* Keep images cinematic */
+.page-shop .shop-hero-pro .pro-slider__image{
+  transform: scale(1.02);
+  filter: saturate(1.05) contrast(1.03);
+}
+
+.page-shop .shop-hero-heading{
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  display: flex;
+  align-items: flex-start;
+}
+
+.page-shop .shop-hero-heading .container{
+  padding-top: calc(var(--header-h, 72px) + clamp(1.2rem, 3vh, 2.2rem));
+}
+
+.page-shop .shop-hero-title{
+  margin: 0 0 .35rem;
+  font-size: clamp(1.9rem, 3.8vw, 3.1rem);
+  letter-spacing: -0.02em;
+  text-shadow: 0 16px 42px rgba(0,0,0,.6);
+}
+
+.page-shop .shop-hero-lead{
+  margin: 0;
+  opacity: .92;
+  max-width: min(62ch, 92%);
+  text-shadow: 0 14px 32px rgba(0,0,0,.55);
+}
+
+/* Slide content */
+.page-shop .shop-hero-pro .pro-slider__content{
+  padding: clamp(1rem, 2.5vw, 1.75rem);
+  max-width: min(760px, 92%);
+}
+
+.page-shop .shop-hero-pro .pro-slider__kicker{
+  display: inline-flex;
+  gap: .5rem;
+  align-items: center;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  font-size: .8rem;
+  opacity: .9;
+}
+
+.page-shop .shop-hero-pro .pro-slider__title{
+  letter-spacing: -0.02em;
+  font-weight: 900;
+  line-height: 1.08;
+  margin: .45rem 0 .45rem;
+  font-size: clamp(1.4rem, 3.2vw, 2.4rem);
+  text-shadow: 0 16px 42px rgba(0,0,0,.65);
+}
+
+.page-shop .shop-hero-pro .pro-slider__caption{
+  opacity: .92;
+  max-width: min(70ch, 100%);
+  text-shadow: 0 14px 32px rgba(0,0,0,.55);
+}
+
+.page-shop .shop-hero-pro .pro-slider__actions{
+  margin-top: .9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+
+.page-shop .shop-hero-pro .pro-slider__actions .btn{
+  border-radius: 14px;
+}
+
+.page-shop .shop-hero-pro .pro-slider__progress{ opacity: .75; }
+
+/* Put nav controls above everything and make them easier to hit */
+.page-shop .shop-hero-pro .pro-slider__nav{
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,.28);
+  border: 1px solid rgba(255,255,255,.14);
+}
+
+/* Mobile: reduce text size a touch */
+@media (max-width: 640px){
+  .page-shop .shop-hero-heading .container{ padding-top: calc(var(--header-h, 72px) + 1.1rem); }
+  .page-shop .shop-hero-pro .pro-slider__viewport{ min-height: 520px; }
+  .page-shop .shop-hero-pro .pro-slider__content{ padding: 1rem; }
+}
+
+/* Nebula: increase cosmic depth for hero */
+[data-theme="nebula"] .page-shop .shop-hero-pro .pro-slider{
+  box-shadow: 0 26px 86px rgba(0,0,0,0.65), 0 0 46px rgba(167,139,250,0.12);
+}
+
+[data-theme="nebula"] .page-shop .shop-hero-pro .pro-slider__overlay{
+  background: linear-gradient(to top, rgba(10,1,24,0.78), rgba(10,1,24,0.12));
+}

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html data-enh="v2" data-root="../../../" data-theme="dark" dir="rtl" lang="fa">
+<head><link href="../../../site.webmanifest?v=255" rel="manifest"/><link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
+<meta charset="utf-8"/>
+
+<script>
+/* Early theme/lang apply to prevent FOUC and keep toggles consistent across subpages */
+(function(){
+  try{
+    var html=document.documentElement;
+    var root=(html.getAttribute('data-root')||'').trim();
+    function normTheme(t){t=String(t||'').toLowerCase(); return (t==='nebula'||t==='light'||t==='dark')?t:'dark';}
+    function normLang(l){l=String(l||'').toLowerCase(); return (l.indexOf('en')===0)?'en':'fa';}
+    var qs=location.search||'';
+    var qTheme=(qs.match(/[?&]theme=([^&]+)/i)||[])[1];
+    var qLang=(qs.match(/[?&]lang=([^&]+)/i)||[])[1];
+    var t=qTheme?decodeURIComponent(qTheme):null;
+    var l=qLang?decodeURIComponent(qLang):null;
+    try{
+      if(!t) t=localStorage.getItem('kavico:theme')||localStorage.getItem('theme');
+      if(!l) l=localStorage.getItem('kavico:lang')||localStorage.getItem('lang');
+    }catch(_e){}
+    t=normTheme(t||html.getAttribute('data-theme')||'dark');
+    l=normLang(l||html.getAttribute('lang')||'fa');
+    html.setAttribute('data-theme', t);
+    html.setAttribute('lang', l);
+    html.setAttribute('dir', (l==='fa')?'rtl':'ltr');
+
+    function ensureLink(id, href){
+      if(!href) return;
+      if(document.getElementById(id)) return;
+      var ln=document.createElement('link');
+      ln.rel='stylesheet';
+      ln.id=id;
+      ln.href=href;
+      (document.head||html).appendChild(ln);
+    }
+    if(t==='nebula'){
+      ensureLink('kavico-theme-nebula', root+'assets/css/themes/theme-nebula.css?v=255');
+      ensureLink('kavico-theme-nebula-bridge', root+'assets/css/themes/theme-nebula-bridge.v1.css?v=255');
+    }
+    if(l==='fa'){
+      ensureLink('kavico-rtl', root+'assets/css/core/rtl.v1.css?v=255');
+    }
+    // Theme-color for mobile UI
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(!meta){ meta=document.createElement('meta'); meta.name='theme-color'; (document.head||html).appendChild(meta); }
+    meta.content=(t==='light')?'#fbfaf8':(t==='nebula'?'#070a1a':'#0b0f18');
+  }catch(e){}
+})();
+</script>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<meta content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-8XcYSxhNEMdvAxKEC4nC9Iy26o79VNw7yr6dL+b2Jrg=' 'sha256-qDNNvNu2bUGhlubCcmLfI1IvzwiQJ1L2j1jN/7FySp8=' 'sha256-fOhpq1902bvFRyEBxrdNRQr1ECDRx67DhxZVFdh6e2o=' 'sha256-Qulsi/61UtzgvATLhB5g3K9QZZEoE8S0aGas07OWNYM='; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self'; media-src 'self'; frame-src 'self' https:; manifest-src 'self';" http-equiv="Content-Security-Policy"/><script src="../../../assets/js/boot.js?v=255"></script>
+<meta content="nosniff" http-equiv="X-Content-Type-Options"/>
+<meta content="geolocation=(), microphone=(), camera=()" http-equiv="Permissions-Policy"/><meta content="en_US" property="og:locale:alternate"/>
+<meta content="width=device-width, initial-scale=1, maximum-scale=5" name="viewport"/>
+<meta name="theme-color" content="#070b14"/>
+<title>دایره GSF 36 | فروشگاه کاویان</title>
+<meta content="گالری تصاویر دایره GSF 36 (PVD کلاسیک، مات برجسته، مات کلاسیک)." name="description"/>
+<meta content="fa_IR" property="og:locale"/>
+<meta content="product" property="og:type"/>
+<meta content="دایره GSF 36 | فروشگاه کاویان" property="og:title"/>
+<meta content="گالری تصاویر دایره GSF 36 (PVD کلاسیک، مات برجسته، مات کلاسیک)." property="og:description"/>
+<meta content="https://kavico.ir/shop/product/circle-gsf-36/" property="og:url"/>
+<meta content="https://kavico.ir/assets/img/shop-hero-1.webp" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="دایره GSF 36 | فروشگاه کاویان" name="twitter:title"/>
+<meta content="گالری تصاویر دایره GSF 36 (PVD کلاسیک، مات برجسته، مات کلاسیک)." name="twitter:description"/>
+<meta content="https://kavico.ir/assets/img/shop-hero-1.webp" name="twitter:image"/>
+<meta content="https://kavico.ir/shop/product/circle-gsf-36/" name="twitter:url"/>
+<link href="https://kavico.ir/shop/product/circle-gsf-36/" rel="canonical"/>
+<link href="https://kavico.ir/shop/product/circle-gsf-36/" hreflang="fa-IR" rel="alternate"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"دایره GSF 36","url":"https://kavico.ir/shop/product/circle-gsf-36/","description":"گالری تصاویر دایره GSF 36 (PVD کلاسیک، مات برجسته، مات کلاسیک)."}</script>
+<link href="../../../assets/css/fonts/fonts-online.css?v=255" rel="stylesheet"/><link href="../../../assets/css/core/design-tokens.v2.css?v=255" rel="stylesheet"/><link href="../../../assets/css/fonts/fonts-local.css?v=255" rel="stylesheet"/><link href="../../../assets/css/core/base.css?v=255" rel="stylesheet"/><link href="../../../assets/css/core/enhancements.v2.css?v=255" rel="stylesheet"/><link href="../../../assets/css/core/overrides.v60.css?v=255" rel="stylesheet"/><link href="../../../assets/css/pages/shop-modern.v1.css?v=255" rel="stylesheet"/><link href="../../../assets/css/components/shop-hero-slider-pro.v1.css?v=255" rel="stylesheet"/><link href="../../../assets/css/components/product-slider-pro.v1.css?v=255" rel="stylesheet"/></head>
+<body class="page-shop page-product">
+<a class="skip-link" href="#main">پرش به محتوا</a>
+<header class="header" id="header">
+<div class="container">
+<div class="header-content"><div class="header-brand"><a aria-label="مجموعه پوشش‌دهی کاویان" class="logo" data-i18n-aria="t163" href="./"><img alt="مجموعه پوشش‌دهی کاویان" class="logo-img" data-i18n-alt="t163" decoding="sync" fetchpriority="high" height="40" loading="eager" src="../../../assets/img/logo.svg" width="40"/><span class="brand-name logo-text logo-short" data-i18n="t566">کاویان</span></a><div class="header-actions">
+<button aria-label="تغییر تم" class="theme-toggle" id="themeToggle" type="button">
+<svg class="theme-icon dark" viewbox="0 0 24 24">
+<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+</svg>
+<svg class="theme-icon light" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</button><button aria-label="Language" class="lang-toggle" id="langToggle" type="button">EN</button>
+<!-- contact link moved to menu --></div></div>
+<div class="header-menu">
+<button aria-controls="navMenu" aria-expanded="false" aria-label="باز کردن منو" class="menu-btn" id="menuBtn" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+<nav aria-label="منوی اصلی" class="nav" id="nav" role="navigation"><div id="navMenu">
+<a href="../../../"><span data-i18n="t003">خانه</span></a>
+<a href="../../../shop/"><span data-i18n="t_shop_nav">فروشگاه</span></a>
+<details class="nav-dd">
+<summary><span data-i18n="t004">خدمات</span><span aria-hidden="true" class="nav-caret">▾</span></summary>
+<div class="nav-dd-menu">
+<a href="../../../services/"><span data-i18n="t506">همه خدمات</span></a>
+<a href="../../../services/pvd-coating/"><span data-i18n="pvdTitle">پوشش PVD</span></a>
+<a href="../../../services/nickel-chrome-plating/"><span data-i18n="nickelChromeTitle">آبکاری نیکل کروم</span></a>
+<a href="../../../services/polishing/"><span data-i18n="polishingTitle">پرداخت‌کاری</span></a>
+<a href="../../../services/decorative-pvd/"><span data-i18n="t_services_chip_decor">PVD دکوراتیو و لوکس</span></a>
+<a href="../../../services/pvd-faucets/"><span data-i18n="t_services_chip_faucets">PVD شیرآلات و یراق</span></a>
+</div>
+</details>
+<details class="nav-dd">
+<summary><span data-i18n="t505">منابع</span><span aria-hidden="true" class="nav-caret">▾</span></summary>
+<div class="nav-dd-menu">
+<a href="../../../blog/"><span data-i18n="t192">مقالات</span></a>
+<a href="../../../portfolio/"><span data-i18n="t005">نمونه کارها</span></a>
+<a href="../../../faq/"><span data-i18n="t006">سوالات متداول</span></a>
+<a href="../../../process/"><span data-i18n="t191">فرآیند کار</span></a>
+<a href="../../../quality/"><span data-i18n="t014">کنترل کیفیت</span></a>
+<a href="../../../guide/"><span data-i18n="t194">راهنمای انتخاب پوشش</span></a>
+</div>
+</details>
+<a href="../../../about/"><span data-i18n="t025">درباره ما</span></a>
+<a href="../../../contact/"><span data-i18n="t146">تماس با ما</span></a>
+</div></nav>
+<div aria-hidden="true" class="nav-backdrop"></div></div>
+</div>
+</header>
+<main class="container section" id="main">
+<nav aria-label="Breadcrumb" class="breadcrumbs">
+<a data-i18n="t003" href="../../../">خانه</a>
+<span aria-hidden="true">›</span>
+<a data-i18n="t_shop_nav" href="../../">فروشگاه</a>
+<span aria-hidden="true">›</span>
+<span>دایره GSF 36</span>
+</nav>
+<div class="product-grid">
+<section>
+<div class="product-media">
+<img alt="دایره GSF 36" decoding="async" height="630" id="productMain" loading="eager" src="../../../assets/images/shop/circle-gsf-36/main.webp" width="1200"/>
+</div>
+<div class="thumb-row" id="thumbRow">
+<div class="thumb" data-src="../../../assets/images/shop/circle-gsf-36/main.webp"><img alt="دایره GSF 36" decoding="async" height="136" loading="lazy" src="../../../assets/images/shop/circle-gsf-36/main.webp" width="184"/></div><div class="thumb" data-src="../../../assets/images/shop/circle-gsf-36/pvd/gold.webp"><img alt="دایره GSF 36" decoding="async" height="136" loading="lazy" src="../../../assets/images/shop/circle-gsf-36/pvd/gold.webp" width="184"/></div><div class="thumb" data-src="../../../assets/images/shop/circle-gsf-36/pvd/rosegold.webp"><img alt="دایره GSF 36" decoding="async" height="136" loading="lazy" src="../../../assets/images/shop/circle-gsf-36/pvd/rosegold.webp" width="184"/></div><div class="thumb" data-src="../../../assets/images/shop/circle-gsf-36/pvd/silver.webp"><img alt="دایره GSF 36" decoding="async" height="136" loading="lazy" src="../../../assets/images/shop/circle-gsf-36/pvd/silver.webp" width="184"/></div><div class="thumb" data-src="../../../assets/images/shop/circle-gsf-36/pvd/smoke.webp"><img alt="دایره GSF 36" decoding="async" height="136" loading="lazy" src="../../../assets/images/shop/circle-gsf-36/pvd/smoke.webp" width="184"/></div><div class="thumb" data-src="../../../assets/images/shop/circle-gsf-36/matte-embossed/black-emb.webp"><img alt="دایره GSF 36" decoding="async" height="136" loading="lazy" src="../../../assets/images/shop/circle-gsf-36/matte-embossed/black-emb.webp" width="184"/></div><div class="thumb" data-src="../../../assets/images/shop/circle-gsf-36/matte-embossed/white-emb.webp"><img alt="دایره GSF 36" decoding="async" height="136" loading="lazy" src="../../../assets/images/shop/circle-gsf-36/matte-embossed/white-emb.webp" width="184"/></div><div class="thumb" data-src="../../../assets/images/shop/circle-gsf-36/matte-classic/black-mat.webp"><img alt="دایره GSF 36" decoding="async" height="136" loading="lazy" src="../../../assets/images/shop/circle-gsf-36/matte-classic/black-mat.webp" width="184"/></div><div class="thumb" data-src="../../../assets/images/shop/circle-gsf-36/matte-classic/white-mat.webp"><img alt="دایره GSF 36" decoding="async" height="136" loading="lazy" src="../../../assets/images/shop/circle-gsf-36/matte-classic/white-mat.webp" width="184"/></div>
+</div>
+</section>
+<aside class="card">
+<div class="card-body">
+<h1 style="margin-top:0">دایره GSF 36</h1>
+<p class="lead">گالری تصاویر دایره GSF 36 (PVD کلاسیک، مات برجسته، مات کلاسیک).</p>
+<h3 class="product-h3" data-i18n="shop_specs" style="margin-top:1rem">مشخصات</h3>
+<div id="productSpecs"></div>
+<div class="btn-row" style="margin-top:1rem">
+<a class="btn btn-ghost" href="../../cart/">
+<span data-i18n="shop_cart">سبد استعلام</span>
+<span class="shop-cart-badge" hidden="">0</span>
+</a>
+<button class="btn" data-name="دایره GSF 36" data-slug="circle-gsf-36" id="addToCartBtn" type="button">
+<span data-i18n="shop_add_quote">افزودن به سبد استعلام</span>
+</button>
+</div>
+<hr style="margin:1rem 0;opacity:.25"/>
+<div class="muted">
+<span data-i18n="shop_note_quote">قیمت‌ها به‌صورت استعلام ارائه می‌شوند. پس از ارسال سبد، تیم کاویان با شما تماس می‌گیرد.</span>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<section class="container section product-related" id="relatedGrid"></section>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<a aria-label="مجموعه پوشش‌دهی کاویان" class="logo footer-logo" data-i18n-aria="t600" href="./"><img alt="مجموعه پوشش‌دهی کاویان" class="logo-img" data-i18n-alt="t163" decoding="async" fetchpriority="low" height="44" loading="lazy" src="../../../assets/img/logo.svg" width="44"/><span class="logo-text" data-i18n="t600">مجموعه پوشش‌دهی کاویان</span></a>
+<p class="muted-paragraph"><span data-i18n="t140">
+                        ارائه‌دهنده خدمات لایه‌نشانی PVD با کیفیت بالا و تنوع رنگی فراوان برای صنایع مختلف
+                    </span></p>
+<div class="social-row">
+<a aria-label="Instagram" class="social-icon" href="https://instagram.com/kavico.ir" rel="noopener noreferrer" target="_blank">📷</a>
+<a aria-label="WhatsApp" class="social-icon" href="https://wa.me/989125460799" rel="noopener noreferrer" target="_blank">💬</a>
+<a aria-label="Call" class="social-icon" href="tel:09125460799">📞</a>
+</div>
+</div>
+<div>
+<h4 class="footer-title"><span data-i18n="t141">دسترسی سریع</span></h4>
+<div class="footer-links">
+<a class="link-muted" href="../../../services/"><span data-i18n="t142">خدمات ما</span></a><a href="../../../compare/"><span data-i18n="footer_compare">مقایسه‌ها</span></a>
+<a class="link-muted" href="../../../portfolio/"><span data-i18n="t143">نمونه کارها</span></a>
+<a class="link-muted" href="../../../about/"><span data-i18n="t144">درباره ما</span></a>
+<a class="link-muted" href="../../../faq/"><span data-i18n="t145">سوالات متداول</span></a><a href="../../../tools/"><span data-i18n="footer_tools">ابزارها</span></a>
+<a class="link-muted" href="../../../contact/"><span data-i18n="t146">تماس با ما</span></a>
+<a href="../../../hub/"><span data-i18n="footer_hub">مرکز دانش</span></a></div>
+</div>
+<div>
+<h4 class="footer-title"><span data-i18n="t147">تماس با ما</span></h4>
+<div class="footer-contact">
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t148">📱 موبایل:</span></div>
+<a class="footer-contact-link" href="tel:09125460799">
+<span><span data-i18n="t149">۰۹۱۲۵۴۶۰۷۹۹</span></span>
+</a>
+</div>
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t150">☎️ تلفن ثابت:</span></div>
+<div class="footer-phones footer-indent stack-sm">
+<a class="link-smooth" href="tel:02165121432">
+<span><span data-i18n="t153">۰۲۱-۶۵۱۲۱۴۳۲</span></span>
+</a>
+</div>
+</div>
+<div class="footer-row-start"><span>✉️</span><a class="link-smooth" href="mailto:kaviancoating@gmail.com"><span data-i18n="t398">kaviancoating@gmail.com</span></a></div>
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t502">⏰ ساعات کاری:</span></div>
+<div class="footer-hours">
+<span data-i18n="t503">شنبه تا چهارشنبه: ۷ تا ۱۷</span>
+<span data-i18n="t504">پنجشنبه: ۷ تا ۱۳</span>
+</div>
+</div>
+<div class="footer-row-start">
+<span>📍</span>
+<span class="lh-18"><span data-i18n="t154">تهران، شهریار، اندیشه، بلوار ولایت، خیابان اطلس شرقی، پلاک ۶۴۹</span></span>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="muted"><span data-i18n="t155">
+                    © ۱۴۰۴ مجموعه پوشش‌دهی کاویان. تمامی حقوق محفوظ است.
+                </span></div>
+<div class="muted"><span data-i18n="t156">
+                    طراحی و توسعه توسط </span><a class="footer-devlink" href="https://github.com/amirlotfifar1994-dot/" rel="noopener noreferrer" target="_blank"><span data-i18n="t157">امیر لطفی‌فر</span></a>
+</div>
+</div>
+</div>
+</footer>
+<script defer="" src="../../../assets/js/kavico-utils.js?v=255"></script>
+<script defer="" src="../../../assets/js/init-theme.js?v=255"></script>
+<script defer="" src="../../../assets/js/schema-sync.v117.js?v=255"></script>
+<script defer="" src="../../../assets/js/theme-images.js?v=255"></script>
+<script defer="defer" src="../../../assets/js/i18n.embed.v1.js?v=255"></script><script defer="" src="../../../assets/js/app.min.js?v=255"></script><script defer="" src="../../../assets/js/nav-mobile-fix.v6.js?v=255"></script>
+<script defer="" src="../../../assets/js/app.features.js?v=255"></script>
+<script defer="" src="../../../assets/js/shop.v121.js?v=255"></script>
+<script defer="" src="../../../assets/js/shop-render.v123.js?v=255"></script>
+<script defer="" src="../../../assets/js/schema-shop.v121.js?v=255"></script>
+<script defer="" src="../../../assets/js/product-enhance.v122.js?v=255"></script>
+<script defer="" src="../../../assets/js/slider-pro.v1.js?v=255"></script>
+<script defer="" src="../../../assets/js/product-media-slider.v1.js?v=255"></script>
+<script defer="" src="../../../assets/js/product-page-inline.js?v=255"></script></body>
+</html>

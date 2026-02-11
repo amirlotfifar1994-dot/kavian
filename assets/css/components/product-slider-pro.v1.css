@@ -1,0 +1,46 @@
+/* =====================================================================
+   KAVICO - Product Media Slider (ProSlider) Bridge (v1)
+   ===================================================================== */
+
+.page-product .product-media{ position: relative; }
+
+.page-product .product-media .pro-slider{
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle, rgba(255,255,255,.14));
+  box-shadow: var(--shadow-md, 0 12px 40px rgba(0,0,0,.35));
+}
+
+.page-product .product-media .pro-slider__image{
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.page-product .product-media .pro-slider__nav{
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+}
+
+/* Keep old elements for JS logic, but hide visually when slider is active */
+.page-product .product-media[data-has-slider="1"] #productMain{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.page-product .product-media[data-has-slider="1"] + .thumb-row,
+.page-product #thumbRow[data-hidden="1"]{
+  display: none !important;
+}
+
+@media (max-width: 640px){
+  .page-product .product-media .pro-slider__image{ aspect-ratio: 4 / 3; }
+}
+
+[data-theme="nebula"] .page-product .product-media .pro-slider{
+  border-color: rgba(167, 139, 250, 0.22);
+  box-shadow: 0 16px 52px rgba(0,0,0,0.55), 0 0 28px rgba(167,139,250,0.10);
+}

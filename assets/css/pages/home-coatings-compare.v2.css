@@ -1,0 +1,315 @@
+/* home-coatings-compare.v2.css - A/B coatings compare (home only) */
+/* Version: 2.1 | Updated: 2026-01-30 */
+
+.page-home #coatingsCompare{
+  max-width: var(--home-max, 1100px);
+  margin-inline: auto;
+}
+
+.page-home .compareHeader{
+  display:flex;
+  align-items:flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.page-home .compareHeader p{
+  margin: 6px 0 0;
+  color: var(--text-secondary);
+  line-height: 1.85;
+  max-width: 62ch;
+}
+
+.page-home .comparePickers{
+  display:flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  /* inherit current theme text color (legacy or tokens) */
+  color: var(--text, var(--text-primary));
+}
+
+.page-home .comparePickers label{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--cmp-border-strong);
+  background: var(--bg-surface-glass, var(--card-bg, rgba(255,255,255,0.06)));
+  box-shadow: var(--shadow-xs);
+  color: inherit;
+}
+
+.page-home .comparePickers select{
+  background: transparent;
+  background-color: var(--bg-surface-glass, var(--card-bg, rgba(255,255,255,0.06)));
+  border: 0;
+  color: inherit;
+  font: inherit;
+  outline: none;
+  -webkit-text-fill-color: currentColor;
+}
+
+.page-home .comparePickers select:focus-visible{
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent, var(--color-primary, #3b82f6)) 22%, transparent);
+  border-radius: 12px;
+}
+
+.page-home .comparePickers select option{
+  background: var(--bg, var(--bg-page, #fff));
+  color: var(--text, var(--text-primary, #111));
+}
+
+.page-home .compareGrid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(12px, 2vw, 18px);
+  margin-top: 16px;
+}
+
+@media (max-width: 920px){
+  .page-home .compareGrid{ grid-template-columns: 1fr; }
+}
+
+.page-home .compareCard{
+  border-radius: 22px;
+  border: 1px solid var(--cmp-border-strong);
+  background: var(--bg-surface-2);
+  overflow:hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.page-home .compareCard__top{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 16px 12px;
+}
+
+.page-home .compareCard__title{
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, system-ui));
+  line-height: 1.35;
+  color: var(--text, var(--text-primary));
+}
+
+.page-home .compareBadge{
+  display:inline-flex;
+  align-items:center;
+  gap: 8px;
+  border-radius: 999px;
+  padding: 6px 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-1);
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.page-home .comparePreview{
+  height: 200px;
+  border-top: 1px solid var(--cmp-border);
+  border-bottom: 1px solid var(--cmp-border);
+  position: relative;
+  background: var(--bg-surface-1);
+  isolation: isolate;
+}
+
+/* Image layer */
+.page-home .comparePreview::before{
+  content:"";
+  position:absolute;
+  inset: 0;
+  background-image: var(--coat-image, none);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: saturate(1.08) contrast(1.03);
+  transform: translateZ(0);
+  opacity: .98;
+}
+
+/* Finish/gradient overlay */
+.page-home .comparePreview::after{
+  content:"";
+  position:absolute;
+  inset: 0;
+  background:
+    radial-gradient(60% 80% at 30% 30%, rgba(255,255,255,.18), rgba(255,255,255,0) 60%),
+    radial-gradient(60% 80% at 70% 60%, rgba(0,0,0,.18), rgba(0,0,0,0) 60%),
+    linear-gradient(180deg, rgba(255,255,255,.08), rgba(0,0,0,.14)),
+    var(--coat-gradient, linear-gradient(135deg, #777, #bbb));
+  pointer-events:none;
+  mix-blend-mode: overlay;
+  opacity: .95;
+}
+
+.page-home .compareCard__body{
+  padding: 14px 16px 16px;
+}
+
+.page-home .compareCard__body p{
+  margin: 0 0 10px;
+  color: var(--text-secondary);
+  line-height: 1.85;
+}
+
+.page-home .compareMeta{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.page-home .comparePill{
+  border-radius: 999px;
+  padding: 7px 10px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-1);
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.page-home .compareTableWrap{
+  --cmp-border: color-mix(in srgb, var(--text, var(--text-primary)) 10%, transparent);
+  --cmp-border-strong: color-mix(in srgb, var(--text, var(--text-primary)) 14%, transparent);
+
+  margin-top: 18px;
+  border-radius: 22px;
+  border: 1px solid var(--cmp-border-strong);
+  overflow:hidden;
+  background: var(--bg-surface-2);
+  box-shadow: var(--shadow-xs);
+}
+
+.page-home .compareTable{
+  width: 100%;
+  border-collapse: collapse;
+  background: transparent;
+  background-color: var(--bg-surface-glass, var(--card-bg, rgba(255,255,255,0.06)));
+}
+
+.page-home .compareTable th,
+.page-home .compareTable td{
+  padding: 12px 12px;
+  border-bottom: 1px solid var(--cmp-border);
+  vertical-align: top;
+}
+
+.page-home .compareTable th{
+  text-align: start;
+  font-weight: 800;
+  color: var(--text, var(--text-primary));
+  width: 28%;
+}
+
+.page-home .compareTable td{
+  color: var(--text-secondary);
+}
+
+.page-home .compareTable tr:last-child th,
+.page-home .compareTable tr:last-child td{
+  border-bottom: 0;
+}
+
+.page-home .is-diff{
+  outline: 1px solid color-mix(in srgb, var(--border-emphasis) 70%, var(--color-primary) 18%);
+  outline-offset: -2px;
+  background: color-mix(in srgb, var(--color-primary) 6%, transparent);
+}
+
+.page-home .compareFooter{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items:center;
+  margin-top: 16px;
+}
+
+
+/* pro-table v1 - upgraded compare table visuals + motion */
+.page-home .compareTableWrap{
+  position: relative;
+  isolation: isolate;
+}
+.page-home .compareTable thead th{
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background:
+    linear-gradient(180deg,
+      color-mix(in srgb, var(--bg-surface-2) 92%, var(--color-primary) 8%),
+      var(--bg-surface-2));
+  backdrop-filter: blur(10px);
+}
+.page-home .compareTable thead th{
+  border-bottom: 1px solid var(--cmp-border-strong);
+}
+.page-home .compareTable tbody tr{
+  transition: background 220ms ease, transform 220ms ease;
+}
+.page-home .compareTable tbody tr:hover{
+  background: color-mix(in srgb, var(--color-primary) 4%, transparent);
+}
+.page-home .compareTable th{
+  color: var(--text, var(--text-primary));
+}
+.page-home .compareTable td{
+  position: relative;
+}
+.page-home .compareTable td .cmp-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:6px 10px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--border-moderate) 75%, transparent);
+  background: color-mix(in srgb, var(--bg-surface-2) 86%, transparent);
+  box-shadow: var(--shadow-xs);
+  font-weight: 700;
+  color: var(--text, var(--text-primary));
+}
+.page-home .compareTable td .cmp-pill .dot{
+  width:10px; height:10px;
+  border-radius:999px;
+  background: var(--pill-color, var(--color-primary));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--pill-color, var(--color-primary)) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--pill-color, var(--color-primary)) 55%, transparent);
+}
+.page-home .compareTableWrap.is-ready{
+  animation: cmpFadeUp 520ms ease both;
+}
+@keyframes cmpFadeUp{
+  from{opacity:0; transform: translateY(10px);}
+  to{opacity:1; transform: translateY(0);}
+}
+/* diff cells: pulse highlight */
+.page-home .is-diff{
+  animation: cmpPulse 900ms ease 1;
+}
+@keyframes cmpPulse{
+  0%{ box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-primary) 28%, transparent); }
+  55%{ box-shadow: 0 0 0 10px color-mix(in srgb, var(--color-primary) 10%, transparent); }
+  100%{ box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-primary) 0%, transparent); }
+}
+@media (prefers-reduced-motion: reduce){
+  .page-home .compareTableWrap.is-ready,
+  .page-home .is-diff{ animation: none !important; }
+  .page-home .compareTable tbody tr{ transition: none !important; }
+}
+
+/* Nebula: keep coating colors vivid (overlay blend can wash out on nebula surfaces) */
+html[data-theme="nebula"] .page-home .comparePreview::after{
+  mix-blend-mode: normal;
+  opacity: 1;
+}
+html[data-theme="nebula"] .page-home .comparePreview::before{
+  filter: saturate(1.18) contrast(1.08);
+}
+
+/* Nebula: make coating dots readable (no !important, just stronger mix) */
+html[data-theme="nebula"] .page-home .compareTable td .cmp-pill .dot{
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--pill-color, var(--color-primary)) 22%, transparent);
+  border: 1px solid color-mix(in srgb, var(--pill-color, var(--color-primary)) 78%, transparent);
+}

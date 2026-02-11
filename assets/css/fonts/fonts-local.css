@@ -1,0 +1,187 @@
+/* Local webfonts generated from provided font.zip */
+/* Prefer woff2, fallback to woff, then ttf */
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-Thin.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-Thin.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-Thin.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-ExtraLight.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-ExtraLight.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-ExtraLight.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-Light.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-Light.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-Light.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-Regular.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-Regular.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-Medium.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-Medium.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-SemiBold.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-SemiBold.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-Bold.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-Bold.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-ExtraBold.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-ExtraBold.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-ExtraBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-Black.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-Black.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-Black.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn FD';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-FD-Thin.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Thin.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Thin.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn FD';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-FD-ExtraLight.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-ExtraLight.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-ExtraLight.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn FD';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-FD-Light.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Light.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Light.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn FD';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-FD-Regular.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Regular.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn FD';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-FD-Medium.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Medium.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn FD';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-FD-SemiBold.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-SemiBold.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn FD';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-FD-Bold.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Bold.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn FD';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-FD-ExtraBold.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-ExtraBold.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-ExtraBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Vazirmatn FD';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('../../fonts/vazirmatn/Vazirmatn-FD-Black.woff2') format('woff2'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Black.woff') format('woff'),
+       url('../../fonts/vazirmatn/Vazirmatn-FD-Black.ttf') format('truetype');
+}
+
+:root{
+  --font-sans:'Vazirmatn',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,'Noto Sans','Segoe UI Emoji','Segoe UI Symbol',sans-serif;
+  --font-sans-fd:'Vazirmatn FD','Vazirmatn',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,'Noto Sans',sans-serif;
+}

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html data-enh="v2" data-root="../../" data-theme="dark" dir="rtl" lang="fa">
+<head><link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
+<meta charset="utf-8"/>
+<script>
+/* Early theme/lang apply to prevent FOUC and keep toggles consistent across subpages */
+(function(){
+  try{
+    var html=document.documentElement;
+    var root=(html.getAttribute('data-root')||'').trim();
+    function normTheme(t){t=String(t||'').toLowerCase(); return (t==='nebula'||t==='light'||t==='dark')?t:'dark';}
+    function normLang(l){l=String(l||'').toLowerCase(); return (l.indexOf('en')===0)?'en':'fa';}
+    var qs=location.search||'';
+    var qTheme=(qs.match(/[?&]theme=([^&]+)/i)||[])[1];
+    var qLang=(qs.match(/[?&]lang=([^&]+)/i)||[])[1];
+    var t=qTheme?decodeURIComponent(qTheme):null;
+    var l=qLang?decodeURIComponent(qLang):null;
+    try{
+      if(!t) t=localStorage.getItem('kavico:theme')||localStorage.getItem('theme');
+      if(!l) l=localStorage.getItem('kavico:lang')||localStorage.getItem('lang');
+    }catch(_e){}
+    t=normTheme(t||html.getAttribute('data-theme')||'dark');
+    l=normLang(l||html.getAttribute('lang')||'fa');
+    html.setAttribute('data-theme', t);
+    html.setAttribute('lang', l);
+    html.setAttribute('dir', (l==='fa')?'rtl':'ltr');
+
+    function ensureLink(id, href){
+      if(!href) return;
+      if(document.getElementById(id)) return;
+      var ln=document.createElement('link');
+      ln.rel='stylesheet';
+      ln.id=id;
+      ln.href=href;
+      (document.head||html).appendChild(ln);
+    }
+    if(t==='nebula'){
+      ensureLink('kavico-theme-nebula', root+'assets/css/themes/theme-nebula.css?v=255');
+      ensureLink('kavico-theme-nebula-bridge', root+'assets/css/themes/theme-nebula-bridge.v1.css?v=255');
+    }
+    if(l==='fa'){
+      ensureLink('kavico-rtl', root+'assets/css/core/rtl.v1.css?v=255');
+    }
+    // Theme-color for mobile UI
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(!meta){ meta=document.createElement('meta'); meta.name='theme-color'; (document.head||html).appendChild(meta); }
+    meta.content=(t==='light')?'#fbfaf8':(t==='nebula'?'#070a1a':'#0b0f18');
+  }catch(e){}
+})();
+</script>
+<meta content="width=device-width, initial-scale=1, maximum-scale=5" name="viewport"/>
+<title data-i18n="t_title_blog_pvd_coating_index">آبکاری سنتی نیکل-کروم | کاویان</title>
+<meta content="نیکل-کروم هنوز در بسیاری کاربردها محبوب است. این مقاله تفاوت‌های کلیدی آن با PVD را از نظر ظاهر، دوام و شرایط استفاده توضیح می‌دهد." name="description"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<meta content="مجموعه پوشش‌دهی کاویان" name="application-name"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/>
+<meta content="PVD, پی وی دی, کوتینگ PVD, لایه نشانی, چینی بهداشتی, ظروف چینی, طلاکاری صنعتی, پوشش طلایی, رزگلد, دودی, نقره‌ای, کاویان, تهران, شهریار, اندیشه, کوتینگ چینی, طلاکاری روشویی, کوتینگ توالت فرنگی, پوشش دهی فلزات, TiN, CrN, یراق آلات, شیرآلات" name="keywords"/>
+<meta content="مجموعه پوشش‌دهی کاویان" name="author"/>
+<meta content="Persian" name="language"/>
+<meta content="آبکاری سنتی نیکل-کروم | کاویان" property="og:title"/>
+<meta content="نیکل-کروم هنوز در بسیاری کاربردها محبوب است. این مقاله تفاوت‌های کلیدی آن با PVD را از نظر ظاهر، دوام و شرایط استفاده توضیح می‌دهد." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://kavico.ir/blog/traditional-plating-nickel-chrome/" property="og:url"/>
+<meta content="fa_IR" property="og:locale"/>
+<meta content="مجموعه پوشش‌دهی کاویان" property="og:site_name"/>
+<meta content="https://kavico.ir/assets/img/blog-nickel-chrome.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="مجموعه پوشش‌دهی کاویان - لایه‌نشانی PVD" property="og:image:alt"/>
+<!-- Twitter Card -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="آبکاری سنتی نیکل-کروم | کاویان" name="twitter:title"/>
+<meta content="نیکل-کروم هنوز در بسیاری کاربردها محبوب است. این مقاله تفاوت‌های کلیدی آن با PVD را از نظر ظاهر، دوام و شرایط استفاده توضیح می‌دهد." name="twitter:description"/>
+<meta content="https://kavico.ir/assets/img/blog-nickel-chrome.jpg" name="twitter:image"/>
+<!-- Additional Meta -->
+<meta content="#070b14" name="theme-color"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="مجموعه پوشش‌دهی کاویان" name="apple-mobile-web-app-title"/>
+<meta content="telephone=yes" name="format-detection"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<link href="https://kavico.ir/blog/traditional-plating-nickel-chrome/" rel="canonical"/>
+<link href="https://kavico.ir/blog/traditional-plating-nickel-chrome/" hreflang="fa-IR" rel="alternate"/>
+<link href="https://kavico.ir/blog/traditional-plating-nickel-chrome/" hreflang="x-default" rel="alternate"/><link href="https://kavico.ir" rel="shortlink"/>
+<!-- Favicons -->
+<link href="../../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="../../site.webmanifest?v=255" rel="manifest"/>
+<!-- Schema.org Structured Data -->
+<link as="image" href="../../assets/img/logo.svg" rel="preload" type="image/svg+xml"/>
+<meta content="https://kavico.ir/blog/traditional-plating-nickel-chrome/" name="twitter:url"/><meta content="strict-origin-when-cross-origin" name="referrer"/><meta content="dark light" name="color-scheme"/><meta content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-J8nMILI16k1j0YFyglKK9VNqJ8NkOJvonwhbSp9y3zE=' 'sha256-fOhpq1902bvFRyEBxrdNRQr1ECDRx67DhxZVFdh6e2o='; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self'; media-src 'self'; frame-src 'self' https:; manifest-src 'self';" http-equiv="Content-Security-Policy"/><script src="../../assets/js/boot.js?v=255"></script><meta content="nosniff" http-equiv="X-Content-Type-Options"/>
+<meta content="geolocation=(), microphone=(), camera=()" http-equiv="Permissions-Policy"/><meta content="en_US" property="og:locale:alternate"/>
+<meta content="2026-01-02" property="article:published_time"/><meta content="2026-01-02" property="article:modified_time"/>
+<script defer="" src="../../assets/js/kavico-utils.js?v=255"></script>
+<script defer="" src="../../assets/js/init-theme.js?v=255"></script>
+<script defer="" src="../../assets/js/theme-images.js?v=255"></script>
+<script defer="defer" src="../../assets/js/i18n.embed.v1.js?v=255"></script><script defer="" src="../../assets/js/app.min.js?v=255"></script><script defer="" src="../../assets/js/nav-mobile-fix.v6.js?v=255"></script><script defer="True" src="../../assets/js/schema-sync.v117.js?v=255"></script>
+<script defer="" src="../../assets/js/app.features.js?v=255"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://kavico.ir/#website", "url": "https://kavico.ir/", "name": "کاویان", "description": "پوشش PVD صنعتی و دکوراتیو (Decorative) و سخت‌کاری (Hard) برای صنایع مختلف", "publisher": {"@id": "https://kavico.ir/#organization"}, "inLanguage": ["fa-IR", "en"], "alternateName": ["Kavian Coating Group", "Kavian"], "hasPart": []}, {"@type": "LocalBusiness", "@id": "https://kavico.ir/#organization", "name": "مجموعه پوشش‌دهی کاویان", "alternateName": ["Kavian Coating Group", "Kavian"], "url": "https://kavico.ir/", "telephone": "+989125460799", "email": "kaviancoating@gmail.com", "address": {"@type": "PostalAddress", "addressCountry": "IR", "streetAddress": "اندیشه، بلوار ولایت، خیابان اطلس شرقی، پلاک ۶۴۹", "addressLocality": "اندیشه", "addressRegion": "تهران"}, "geo": {"@type": "GeoCoordinates", "latitude": 35.692132, "longitude": 50.997906}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["https://schema.org/Saturday", "https://schema.org/Sunday", "https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday"], "opens": "07:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["https://schema.org/Thursday"], "opens": "07:00", "closes": "13:00"}], "areaServed": ["IR", {"@type": "City", "name": "تهران"}, {"@type": "City", "name": "کرج"}], "priceRange": "$$", "parentOrganization": {"@id": "https://kavico.ir/#organization"}, "logo": {"@type": "ImageObject", "url": "https://kavico.ir/logo.png", "width": 512, "height": 512}, "sameAs": ["https://instagram.com/kavico.ir", "https://wa.me/989125460799"], "contactPoint": [{"@type": "ContactPoint", "telephone": "+989125460799", "contactType": "sales", "availableLanguage": ["fa", "en"], "areaServed": "IR"}], "image": ["https://kavico.ir/og-image.jpg"], "hasMap": "https://www.google.com/maps/search/?api=1&query=35.692132,50.997906"}, {"@type": "WebPage", "@id": "https://kavico.ir/blog/traditional-plating-nickel-chrome/#webpage", "url": "https://kavico.ir/blog/traditional-plating-nickel-chrome/", "name": "آبکاری سنتی نیکل-کروم | کاویان", "description": "PVD Coating (Physical Vapor Deposition) روشی برای ایجاد لایه‌های نازک و یکنواخت روی سطح قطعات است که هم ظاهر لوکس (طلایی، رزگلد، دودی و …) و هم مقاومت مناسب در برابر سایش/خوردگی را—بسته به سیستم انتخابی و آماده‌سازی—فراهم می‌کند. در مجموعه پوشش‌دهی کاویان (تهران)، این خدمات برای قطعات صنعتی، یراق‌آلات ساختمانی و پروژه‌های تزئینی ارائه می‌شود.", "inLanguage": "fa-IR", "isPartOf": {"@id": "https://kavico.ir/#website"}, "about": {"@id": "https://kavico.ir/#organization"}, "breadcrumb": {"@id": "https://kavico.ir/blog/traditional-plating-nickel-chrome/#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://kavico.ir/og-image.jpg"}, "dateModified": "2026-01-27", "datePublished": "2026-01-27"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "خانه", "item": "https://kavico.ir/"}, {"@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://kavico.ir/blog/"}, {"@type": "ListItem", "position": 3, "name": "آبکاری سنتی نیکل-کروم: ظاهر، دوام و نکات مقایسه با PVD", "item": "https://kavico.ir/blog/traditional-plating-nickel-chrome/"}], "@id": "https://kavico.ir/blog/traditional-plating-nickel-chrome/#breadcrumb"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "آیا PVD جای نیکل-کروم را می‌گیرد؟", "acceptedAnswer": {"@type": "Answer", "text": "در همه موارد نه. انتخاب به ظاهر، کاربری، هزینه و الزامات پروژه بستگی دارد."}}, {"@type": "Question", "name": "برای شیرآلات لوکس کدام بهتر است؟", "acceptedAnswer": {"@type": "Answer", "text": "برای رنگ‌های خاص و افکت‌های لوکس، PVD بسیار محبوب است؛ برای کروم کلاسیک، نیکل-کروم رایج است."}}, {"@type": "Question", "name": "آیا آبکاری همیشه ضدزنگ‌تر است؟", "acceptedAnswer": {"@type": "Answer", "text": "نه لزوماً. دوام به زیرسازی، کنترل فرآیند و شرایط محیطی وابسته است. در پروژه‌های حساس، تست نمونه پیشنهاد می‌شود."}}, {"@type": "Question", "name": "برای قطعات تزئینی در فضای داخلی کدام بهتر است؟", "acceptedAnswer": {"@type": "Answer", "text": "اگر رنگ‌های لوکس و افکت متالیک می‌خواهید، PVD معمولاً مناسب‌تر است. برای کروم کلاسیک، آبکاری گزینه رایج است."}}, {"@type": "Question", "name": "آیا نیکل‌کروم همیشه براق است؟", "acceptedAnswer": {"@type": "Answer", "text": "نه؛ با کنترل زیرسازی و لایه‌ها می‌توان ظاهرهای متفاوت ایجاد کرد، ولی براق‌بودن رایج‌تر است."}}, {"@type": "Question", "name": "آیا نمونه‌سازی لازم است؟", "acceptedAnswer": {"@type": "Answer", "text": "برای پروژه‌های لوکس یا تیراژ، نمونه‌سازی باعث کاهش ریسک اختلاف رنگ و عیب می‌شود."}}, {"@type": "Question", "name": "کروم تزئینی با کروم سخت چه تفاوتی دارد؟", "acceptedAnswer": {"@type": "Answer", "text": "کروم تزئینی معمولاً نازک‌تر و برای ظاهر و مقاومت خوردگی است؛ کروم سخت ضخیم‌تر و برای سایش/اصطکاک و کاربردهای صنعتی استفاده می‌شود."}}, {"@type": "Question", "name": "چه زمانی آبکاری بهتر از PVD است؟", "acceptedAnswer": {"@type": "Answer", "text": "برای قطعاتی که نیاز به ضخامت بالاتر، پر کردن خلل‌وفرج، یا خواص عملکردی خاص دارند (مثل برخی قطعات صنعتی)، آبکاری می‌تواند مناسب‌تر باشد. برای فینیش‌های لوکس با ضخامت کم، PVD مزیت دارد."}}], "@id": "https://kavico.ir/blog/traditional-plating-nickel-chrome/#faq", "mainEntityOfPage": {"@id": "https://kavico.ir/blog/traditional-plating-nickel-chrome/#webpage"}}, {"@type": "BlogPosting", "@id": "https://kavico.ir/blog/traditional-plating-nickel-chrome/#blogposting", "mainEntityOfPage": {"@id": "https://kavico.ir/blog/traditional-plating-nickel-chrome/#webpage"}, "headline": "آبکاری سنتی نیکل-کروم | کاویان", "description": "نیکل-کروم هنوز در بسیاری کاربردها محبوب است. این مقاله تفاوت‌های کلیدی آن با PVD را از نظر ظاهر، دوام و شرایط استفاده توضیح می‌دهد.", "image": {"@id": "https://kavico.ir/blog/traditional-plating-nickel-chrome/#primaryimage"}, "author": {"@type": "Organization", "@id": "https://kavico.ir/#organization"}, "publisher": {"@type": "Organization", "@id": "https://kavico.ir/#organization"}, "url": "https://kavico.ir/blog/traditional-plating-nickel-chrome/", "inLanguage": "fa-IR", "datePublished": "2026-01-02", "dateModified": "2026-01-27", "wordCount": 647, "timeRequired": "PT4M", "keywords": "traditional plating nickel chrome", "isPartOf": {"@id": "https://kavico.ir/blog/#blog"}, "articleSection": "Blog", "about": [{"@type": "Thing", "name": "traditional plating nickel chrome"}]}, {"@id": "https://kavico.ir/blog/traditional-plating-nickel-chrome/#primaryimage", "@type": "ImageObject", "url": "https://kavico.ir/assets/img/blog-nickel-chrome.jpg", "width": 1200, "height": 630, "caption": "آبکاری سنتی نیکل-کروم | کاویان"}]}</script>
+<link href="../../assets/css/fonts/fonts-online.css?v=255" rel="stylesheet"/><link href="../../assets/css/core/design-tokens.v2.css?v=255" rel="stylesheet"/><link href="../../assets/css/fonts/fonts-local.css?v=255" rel="stylesheet"/><link href="../../assets/css/core/base.css?v=255" rel="stylesheet"/><link href="../../assets/css/core/enhancements.v2.css?v=255" rel="stylesheet"/><link href="../../assets/css/core/overrides.v60.css?v=255" rel="stylesheet"/><link href="../../assets/css/pages/pricing-pro.v1.css?v=255" rel="stylesheet"/></head>
+<body class="light-theme page-article page-blog-article ui-polish" data-page="article">
+<a class="skip-link" data-i18n="skip_to_content" href="#main">پرش به محتوا</a>
+<header class="header" id="header">
+<div class="container">
+<div class="header-content"><div class="header-brand"><a aria-label="مجموعه پوشش‌دهی کاویان" class="logo" data-i18n-aria="t163" href="../../"><img alt="مجموعه پوشش‌دهی کاویان" class="logo-img" data-i18n-alt="t163" decoding="sync" fetchpriority="high" height="40" loading="eager" src="../../assets/img/logo.svg" width="40"/><span class="brand-name logo-text logo-short" data-i18n="t566">کاویان</span></a><div class="header-actions">
+<button aria-label="تغییر تم" class="theme-toggle" id="themeToggle" type="button">
+<svg class="theme-icon dark" viewbox="0 0 24 24">
+<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+</svg>
+<svg class="theme-icon light" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</button><button aria-label="Language" class="lang-toggle" id="langToggle" type="button">EN</button>
+<!-- contact link moved to menu --></div></div>
+<div class="header-menu">
+<button aria-controls="navMenu" aria-expanded="false" aria-label="باز کردن منو" class="menu-btn" id="menuBtn" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+<nav aria-label="منوی اصلی" class="nav" id="nav" role="navigation"><div id="navMenu">
+<a href="../../"><span data-i18n="t003">خانه</span></a>
+<a class="nav-shop" href="../../shop/"><span aria-hidden="true" class="shop-icon">🛍️</span><span data-i18n="t_shop_nav">فروشگاه</span></a>
+<details class="nav-dd">
+<summary><span data-i18n="t004">خدمات</span><span aria-hidden="true" class="nav-caret">▾</span></summary>
+<div class="nav-dd-menu">
+<a href="../../services/"><span data-i18n="t506">همه خدمات</span></a>
+<a href="../../services/pvd-coating/"><span data-i18n="pvdTitle">پوشش PVD</span></a>
+<a href="../../services/nickel-chrome-plating/"><span data-i18n="nickelChromeTitle">آبکاری نیکل کروم</span></a>
+<a href="../../services/polishing/"><span data-i18n="polishingTitle">پرداخت‌کاری</span></a>
+<a href="../../services/decorative-pvd/"><span data-i18n="t_services_chip_decor">PVD دکوراتیو و لوکس</span></a>
+<a href="../../services/pvd-faucets/"><span data-i18n="t_services_chip_faucets">PVD شیرآلات و یراق</span></a>
+</div>
+</details>
+<details class="nav-dd">
+<summary><span data-i18n="t505">منابع</span><span aria-hidden="true" class="nav-caret">▾</span></summary>
+<div class="nav-dd-menu">
+<a href="../../blog/"><span data-i18n="t192">مقالات</span></a>
+<a href="../../portfolio/"><span data-i18n="t005">نمونه کارها</span></a>
+<a href="../../faq/"><span data-i18n="t006">سوالات متداول</span></a>
+<a href="../../process/"><span data-i18n="t191">فرآیند کار</span></a>
+<a href="../../quality/"><span data-i18n="t014">کنترل کیفیت</span></a>
+<a href="../../guide/"><span data-i18n="t194">راهنمای انتخاب پوشش</span></a>
+</div>
+</details>
+<a href="../../about/"><span data-i18n="t025">درباره ما</span></a>
+<a href="../../contact/"><span data-i18n="t146">تماس با ما</span></a>
+</div></nav>
+<div aria-hidden="true" class="nav-backdrop"></div></div>
+</div>
+</header>
+<nav aria-label="Breadcrumb" class="breadcrumbs"><div class="container"><div class="bc-wrap"><a class="bc-link" href="../../"><span data-i18n="crumb_home">خانه</span></a><span class="bc-sep">/</span><a class="bc-link" href="../../blog/"><span data-i18n="crumb_blog">مقالات</span></a><span class="bc-sep">/</span><a class="bc-link" href="../../blog/traditional-plating-nickel-chrome/"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_h1">آبکاری سنتی نیکل-کروم: ظاهر، دوام و نکات مقایسه با PVD</span></a></div></div></nav>
+<main id="main">
+<section class="section fade-in">
+<div class="container">
+<div class="article">
+<header class="article-header">
+<h1 class="article-title" data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_h1">آبکاری سنتی نیکل-کروم: ظاهر، دوام و نکات مقایسه با PVD</h1><div class="article-meta"><span class="meta-item"><span data-i18n="t_published_label">تاریخ انتشار:</span> <time datetime="2026-01-02">2026-01-02</time></span> <span class="meta-item"><span data-i18n="t_updated_label">آخرین بروزرسانی:</span> <time datetime="2026-01-02">2026-01-02</time></span> </div>
+<p class="article-lead"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_lead">نیکل-کروم هنوز در بسیاری کاربردها محبوب است. این مقاله تفاوت‌های کلیدی آن با PVD را از نظر ظاهر، دوام و شرایط استفاده توضیح می‌دهد.</span></p><div class="v58-related"><div class="v58-related-title"><span data-i18n="v58_related_title">مسیر پیشنهادی مطالعه:</span></div><ul class="v58-related-list"><li><a class="v58-chip" href="../../hub/"><span data-i18n="v58_related_hub">مرکز دانش</span></a></li><li><a class="v58-chip" href="../../guides/nickel-chrome-plating/"><span data-i18n="ux_pillar_nickel">آبکاری نیکل کروم</span></a></li><li><a class="v58-chip" href="../../services/nickel-chrome-plating/"><span data-i18n="v58_related_service_nickel">خدمات آبکاری نیکل کروم</span></a></li><li><a class="v58-chip" href="../../compare/"><span data-i18n="v58_related_compare">مقایسه</span></a></li></ul></div><div class="card article-tldr"><div class="tldr-title" data-i18n="t_tldr_title">خلاصه سریع</div><ul class="tldr-list"><li><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_tldr_1">این مقاله مراحل آبکاری نیکل–کروم و کاربردها را به‌صورت عملی جمع‌بندی می‌کند.</span></li><li><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_tldr_2">علت عیوب رایج (پوسته‌شدن/حباب/خوردگی) و روش‌های پیشگیری را مرور می‌کند.</span></li><li><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_tldr_3">برای اجرای استاندارد، راهنمای نیکل–کروم و خدمات مرتبط را ببینید.</span></li></ul></div><nav aria-label="Table of contents" class="card article-toc"><div class="toc-title"><span data-i18n="t_toc_title">فهرست مطالب</span></div><ol class="toc-list"><li class="toc-item h2"><a href="#section-1">جمع‌بندی سریع</a></li><li class="toc-item h2"><a href="#section-2">نیکل-کروم چیست؟</a></li><li class="toc-item h2"><a href="#section-3">مزایا و محدودیت‌ها</a></li><li class="toc-item h2"><a href="#section-4">مقایسه سریع با PVD</a></li><li class="toc-item h2"><a href="#section-5">چه زمانی کدام را انتخاب کنیم؟</a></li><li class="toc-item h2"><a href="#section-6">سوالات متداول</a></li><li class="toc-item h2"><a href="#سوالات-متداول">سوالات متداول</a></li><li class="toc-item h2"><a href="#section-7">آبکاری نیکل-کروم چه زمانی انتخاب خوبی است؟</a></li><li class="toc-item h3"><a href="#برای-انتخاب-پوشش-و-رنگ-مشاوره-میخواهید؟">برای انتخاب پوشش و رنگ مشاوره می‌خواهید؟</a></li><li class="toc-item h2"><a href="#section-8">چطور بین آبکاری و PVD انتخاب کنیم؟</a></li><li class="toc-item h2"><a href="#section-9">مقالات مرتبط</a></li><li class="toc-item h3"><a href="#آمادهسازی-سطح-قبل-از-پوششدهی-pvd-و-سرامیک">آماده‌سازی سطح قبل از پوشش‌دهی (PVD و سرامیک)</a></li><li class="toc-item h3"><a href="#کنترل-کیفیت-پوششها-ضخامت،-چسبندگی-و-مقاومت-خوردگی">کنترل کیفیت پوشش‌ها: ضخامت، چسبندگی و مقاومت خوردگی</a></li><li class="toc-item h3"><a href="#مقایسه-pvd-و-سرامیک">مقایسه PVD و سرامیک</a></li><li class="toc-item h3"><a href="#راهنمای-استعلام-قیمت-pvd-و-ثبت-سفارش-برای-پروژههای-لوکس-تهرا">راهنمای استعلام قیمت PVD و ثبت سفارش برای پروژه‌های لوکس (تهران و کرج)</a></li><li class="toc-item h3"><a href="#راهنما-و-خدمات-مرتبط">راهنما و خدمات مرتبط</a></li><li class="toc-item h3"><a href="#قدمهای-بعدی">قدم‌های بعدی</a></li><li class="toc-item h3"><a href="#لینکهای-مرتبط">لینک‌های مرتبط</a></li></ol></nav>
+<div class="article-hero zoom-wrap">
+<picture><source srcset="../../assets/img/blog-nickel-chrome.webp" type="image/webp"/><img alt="مجموعه پوشش‌دهی کاویان" class="k-img" data-i18n-alt="alt_brand" decoding="async" fetchpriority="high" height="675" loading="eager" src="../../assets/img/blog-nickel-chrome.jpg" width="1200"/></picture>
+</div>
+</header>
+<div class="article-body"><section class="takeaways" id="takeaways"><h2 id="section-1"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_take_h2">جمع‌بندی سریع</span></h2>
+<div class="v80-related-gs card u-mt-1">
+<div class="v80-related-gs__head">
+<strong><span data-i18n="v80_related_guides_services_title">راهنماها و خدمات مرتبط</span></strong>
+</div>
+<div class="v80-related-gs__grid">
+<a class="v80-related-gs__item" href="../../guides/nickel-chrome-plating/">
+<span class="badge"><span data-i18n="v80_related_badge_guide">راهنما</span></span>
+<div class="v80-related-gs__title"><span data-i18n="v80_link_guide_nickelchrome">راهنمای مرتبط</span></div>
+<div class="muted"><span data-i18n="v80_desc_guide_nickelchrome">توضیح کوتاه</span></div>
+</a>
+<a class="v80-related-gs__item" href="../../services/nickel-chrome-plating/">
+<span class="badge"><span data-i18n="v80_related_badge_service">خدمات</span></span>
+<div class="v80-related-gs__title"><span data-i18n="v80_link_service_nickelchrome">خدمت مرتبط</span></div>
+<div class="muted"><span data-i18n="v80_desc_service_nickelchrome">توضیح کوتاه</span></div>
+</a>
+</div>
+</div>
+<p class="muted"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_take_lead">اگر قصد تولید سری یا فینیش لوکس دارید، پیشنهاد می‌کنیم قبل از تولید نهایی نمونه‌سازی انجام شود.</span></p><ul class="bullets"><li><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_take_b1">آبکاری نیکل/کروم برای ظاهر کلاسیک کروم و برخی نیازهای مقاومتی رایج است.</span></li><li><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_take_b2">ماندگاری به حمام، زیرسازی و شرایط محیطی وابسته است؛ استاندارد کیفیت تعریف کنید.</span></li><li><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_take_b3">برای رنگ‌های لوکس (رزگلد/دودی/هفت‌رنگ) معمولاً PVD گزینه اصلی است.</span></li></ul></section><section><h2 id="section-2"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s1_h2">نیکل-کروم چیست؟</span></h2><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s1_p1">معمولاً یک لایه نیکل (برای یکنواختی و مقاومت) و سپس یک لایه کروم (برای ظاهر و مقاومت سطحی) روی فلز اعمال می‌شود.</span></p><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s1_p2">برای قطعات دکوراتیو و برخی قطعات صنعتی به‌کار می‌رود.</span></p></section><section><h2 id="section-3"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s2_h2">مزایا و محدودیت‌ها</span></h2><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s2_p1">ظاهر براق کلاسیک و یکنواختی خوب از مزایا است؛ اما کیفیت نهایی به آماده‌سازی و کنترل حمام‌ها وابسته است.</span></p><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s2_p2">در برخی پروژه‌ها، محدودیت‌های زیست‌محیطی و فرآیندهای شیمیایی سخت‌تر از PVD است.</span></p></section><section><h2 id="section-4"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s3_h2">مقایسه سریع با PVD</span></h2><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s3_p1">PVD لایه نازک در خلأ است و برای رنگ‌های خاص (طلایی، رزگلد، دودی، هفت‌رنگ) و افکت‌های لوکس عالی است.</span></p><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s3_p2">نیکل-کروم برای ظاهر کلاسیک کرومی و برخی کاربردهای سنتی هنوز انتخاب رایج است.</span></p></section><section><h2 id="section-5"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s4_h2">چه زمانی کدام را انتخاب کنیم؟</span></h2><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s4_p1">اگر هدف رنگ‌های خاص و هماهنگی با دکور لوکس است، PVD معمولاً گزینه اصلی است.</span></p><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_s4_p2">اگر ظاهر کرومی کلاسیک و سازگاری با قطعات/فرآیندهای سنتی مهم است، نیکل-کروم منطقی است.</span></p></section><section id="faq"><h2 id="section-6"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_h2">سوالات متداول</span></h2><div class="faq-mini"><h2 class="v58-faq-title" id="سوالات-متداول"><span data-i18n="v58_faq_title">سوالات متداول</span></h2><details class="faq-item"><summary><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_q1">آیا PVD جای نیکل-کروم را می‌گیرد؟</span></summary><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_a1">در همه موارد نه. انتخاب به ظاهر، کاربری، هزینه و الزامات پروژه بستگی دارد.</span></p></details><details class="faq-item"><summary><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_q2">برای شیرآلات لوکس کدام بهتر است؟</span></summary><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_a2">برای رنگ‌های خاص و افکت‌های لوکس، PVD بسیار محبوب است؛ برای کروم کلاسیک، نیکل-کروم رایج است.</span></p></details><details class="faq-item v58-faq-extra"><summary><span data-i18n="v58_faq_nickel_chrome_q7">کروم تزئینی با کروم سخت چه تفاوتی دارد؟</span></summary><p><span data-i18n="v58_faq_nickel_chrome_a7">کروم تزئینی معمولاً نازک‌تر و برای ظاهر و مقاومت خوردگی است؛ کروم سخت ضخیم‌تر و برای سایش/اصطکاک و کاربردهای صنعتی استفاده می‌شود.</span></p></details><details class="faq-item v58-faq-extra"><summary><span data-i18n="v58_faq_nickel_chrome_q8">چه زمانی آبکاری بهتر از PVD است؟</span></summary><p><span data-i18n="v58_faq_nickel_chrome_a8">برای قطعاتی که نیاز به ضخامت بالاتر، پر کردن خلل‌وفرج، یا خواص عملکردی خاص دارند (مثل برخی قطعات صنعتی)، آبکاری می‌تواند مناسب‌تر باشد. برای فینیش‌های لوکس با ضخامت کم، PVD مزیت دارد.</span></p></details></div><details class="faq-item"><summary><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_q3">آیا آبکاری همیشه ضدزنگ‌تر است؟</span></summary><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_a3">نه لزوماً. دوام به زیرسازی، کنترل فرآیند و شرایط محیطی وابسته است. در پروژه‌های حساس، تست نمونه پیشنهاد می‌شود.</span></p></details><details class="faq-item"><summary><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_q4">برای قطعات تزئینی در فضای داخلی کدام بهتر است؟</span></summary><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_a4">اگر رنگ‌های لوکس و افکت متالیک می‌خواهید، PVD معمولاً مناسب‌تر است. برای کروم کلاسیک، آبکاری گزینه رایج است.</span></p></details><details class="faq-item"><summary><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_q5">آیا نیکل‌کروم همیشه براق است؟</span></summary><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_a5">نه؛ با کنترل زیرسازی و لایه‌ها می‌توان ظاهرهای متفاوت ایجاد کرد، ولی براق‌بودن رایج‌تر است.</span></p></details><details class="faq-item"><summary><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_q6">آیا نمونه‌سازی لازم است؟</span></summary><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_faq_a6">برای پروژه‌های لوکس یا تیراژ، نمونه‌سازی باعث کاهش ریسک اختلاف رنگ و عیب می‌شود.</span></p></details></section>
+<section><h2 id="section-7"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_x1_h2">آبکاری نیکل-کروم چه زمانی انتخاب خوبی است؟</span></h2><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_x1_p1">برای ظاهر کلاسیک کروم/نیکل و برخی نیازهای مقاومتی، آبکاری سنتی هنوز گزینه رایجی است.</span></p><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_x1_p2">اما کنترل کیفیت حمام، زیرسازی و شرایط محیطی نقش مستقیم در ماندگاری دارد؛ به همین دلیل نمونه‌سازی و تعیین استاندارد کیفیت مهم است.</span></p><ol class="steps"><li><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_x1_li1">اگر ظاهر «کروم کلاسیک» می‌خواهید، آبکاری گزینه مستقیم‌تری است.</span></li><li><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_x1_li2">برای رنگ‌های لوکس (طلایی/رزگلد/دودی) معمولاً PVD گزینه اصلی است.</span></li><li><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_x1_li3">برای قطعات پرتماس یا در معرض شوینده، تعیین محافظ/نگهداری درست اهمیت دارد.</span></li></ol></section><div class="article-cta card">
+<h3 id="برای-انتخاب-پوشش-و-رنگ-مشاوره-میخواهید؟"><span data-i18n="cta_blog_title">برای انتخاب پوشش و رنگ مشاوره می‌خواهید؟</span></h3>
+<p><span data-i18n="cta_blog_desc">مشخصات قطعه را ارسال کنید تا بهترین مسیر پوشش‌دهی، زمان و هزینه را دقیق‌تر اعلام کنیم.</span></p>
+<div class="chips">
+<a class="chip" href="../../services/decorative-pvd/"><span data-i18n="decorPvdTitle">PVD دکوراتیو (لوکس)</span></a>
+<a class="chip" href="../../services/pvd-coating/"><span data-i18n="pvdTitle">پوشش PVD</span></a>
+<a class="chip" href="../../contact/"><span data-i18n="cta_blog_contact">استعلام و مشاوره</span></a>
+</div>
+</div>
+<section id="selection"><h2 id="section-8"><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_h2">چطور بین آبکاری و PVD انتخاب کنیم؟</span></h2><p><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_p1">اگر ظاهر کلاسیک کروم/نیکل می‌خواهید، آبکاری انتخاب مستقیم‌تری است؛ اگر رنگ‌های لوکس مثل رزگلد/دودی/هفت‌رنگ می‌خواهید، PVD معمولاً گزینه اصلی است.</span></p><div class="table-wrap"><table class="k-table"><thead><tr><th><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_th1">هدف</span></th><th><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_th2">پیشنهاد رایج</span></th><th><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_th3">یادداشت</span></th></tr></thead><tbody><tr><td><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_r1_c1">کروم کلاسیک</span></td><td><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_r1_c2">آبکاری نیکل/کروم</span></td><td><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_r1_c3">به کنترل حمام حساس است</span></td></tr><tr><td><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_r2_c1">رنگ لوکس</span></td><td><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_r2_c2">PVD</span></td><td><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_r2_c3">نمونه مرجع رنگ نگهداری شود</span></td></tr><tr><td><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_r3_c1">تیراژ خیلی بالا</span></td><td><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_r3_c2">بسته به مسیر</span></td><td><span data-i18n="t_blog_traditional_plating_nickel_chrome_index_html_selection_r3_c3">اقتصاد و تکرارپذیری مهم است</span></td></tr></tbody></table></div></section><section class="section related" id="related"><div class="container"><h2 id="section-9"><span data-i18n="t_related_title">مقالات مرتبط</span></h2><div class="posts-grid"><a class="post-card" href="../../blog/surface-preparation/"><div class="post-card-inner"><h3 id="آمادهسازی-سطح-قبل-از-پوششدهی-pvd-و-سرامیک"><span data-i18n="t_blog_surface_preparation_index_html_h1">آماده‌سازی سطح قبل از پوشش‌دهی (PVD و سرامیک)</span></h3><div class="tag-chips"><span class="tag-chip">LUX</span><span class="tag-chip">IND</span></div></div></a><a class="post-card" href="../../blog/quality-tests/"><div class="post-card-inner"><h3 id="کنترل-کیفیت-پوششها-ضخامت،-چسبندگی-و-مقاومت-خوردگی"><span data-i18n="t_blog_quality_tests_index_html_h1">کنترل کیفیت پوشش‌ها: ضخامت، چسبندگی و مقاومت خوردگی</span></h3><div class="tag-chips"><span class="tag-chip">LUX</span><span class="tag-chip">IND</span></div></div></a><a class="post-card" href="../../blog/pvd-vs-ceramic/"><div class="post-card-inner"><h3 id="مقایسه-pvd-و-سرامیک"><span data-i18n="t_blog_pvd_vs_ceramic_index_html_h1">مقایسه PVD و سرامیک</span></h3><div class="tag-chips"><span class="tag-chip">LUX</span><span class="tag-chip">IND</span><span class="tag-chip">PVD</span></div></div></a><a class="post-card" href="../../blog/pvd-quote-guide/"><div class="post-card-inner"><h3 id="راهنمای-استعلام-قیمت-pvd-و-ثبت-سفارش-برای-پروژههای-لوکس-تهرا"><span data-i18n="t_blog_pvd_quote_guide_h1">راهنمای استعلام قیمت PVD و ثبت سفارش برای پروژه‌های لوکس (تهران و کرج)</span></h3><div class="tag-chips"><span class="tag-chip">LUX</span><span class="tag-chip">IND</span><span class="tag-chip">PVD</span></div></div></a></div><h3 data-i18n="t_related_resources_title" id="راهنما-و-خدمات-مرتبط">راهنما و خدمات مرتبط</h3><div class="posts-grid related-resources"><a class="post-card" href="../../guides/nickel-chrome-plating/"><div class="post-card-inner"><h4><span data-i18n="t_guides_nickel_chrome_plating_index_html_h1">راهنمای آبکاری نیکل کروم (Nickel-Chrome Plating)</span></h4></div></a><a class="post-card" href="../../services/nickel-chrome-plating/"><div class="post-card-inner"><h4><span data-i18n="t_services_nickel_chrome_plating_index_html_h1">آبکاری نیکل کروم (Nickel-Chrome Plating)</span></h4></div></a></div><h3 class="next-steps-title" id="قدمهای-بعدی"><span data-i18n="t_next_steps_title">قدم‌های بعدی</span></h3><div class="next-steps-grid"><a class="step-card" href="../../hub/?tag=plating"><div class="step-ic">📚</div><div class="step-t"><div class="step-title"><span data-i18n="t_next_to_hub">مرکز دانش مرتبط</span></div><div class="step-desc"><span data-i18n="t_next_to_hub_desc">بیشتر بخوانید و سریع به موضوعات مشابه برسید.</span></div></div>
+</a><a class="step-card" href="../../compare/pvd-vs-plating/"><div class="step-ic">⚖️</div><div class="step-t"><div class="step-title"><span data-i18n="t_next_to_compare">مقایسه پیشنهادی</span></div><div class="step-desc"><span data-i18n="t_next_to_compare_desc">برای انتخاب بهتر بین روش‌ها، مقایسه‌ها را ببینید.</span></div></div>
+</a><a class="step-card" href="../../tools/pricing/"><div class="step-ic">🧮</div><div class="step-t"><div class="step-title"><span data-i18n="t_next_to_pricing">محاسبه‌گر قیمت</span></div><div class="step-desc"><span data-i18n="t_next_to_pricing_desc">ابعاد و جنس را وارد کنید و هزینه تقریبی را ببینید.</span></div></div>
+</a><a class="step-card" href="../../contact/"><div class="step-ic">✉️</div><div class="step-t"><div class="step-title"><span data-i18n="t_next_to_contact">مشاوره و سفارش</span></div><div class="step-desc"><span data-i18n="t_next_to_contact_desc">برای قیمت نهایی و زمان‌بندی با ما در تماس باشید.</span></div></div>
+</a></div></div></section></div>
+</div>
+</div>
+</section>
+<section class="section fade-in" id="relblock_pvd-coating">
+<div class="container">
+<div class="cards">
+<div class="card">
+<h3 id="لینکهای-مرتبط"><span data-i18n="t_rel_pvd-coating_title">لینک‌های مرتبط</span></h3>
+<p><span data-i18n="t_rel_pvd-coating_desc">برای ادامه مطالعه یا ثبت سفارش، از لینک‌های زیر استفاده کنید.</span></p>
+<div class="related-links-grid"><a class="related-link-card" href="../../services/pvd-coating/"><div class="related-link-title"><span data-i18n="t_rel_pvd-coating_chip_1">خدمات پوشش PVD</span></div><div class="related-link-btn"><span data-i18n="t_related_link_cta">مشاهده</span></div></a><a class="related-link-card" href="../../tehran/pvd-coating/"><div class="related-link-title"><span data-i18n="t_rel_pvd-coating_chip_2">پوشش PVD در تهران</span></div><div class="related-link-btn"><span data-i18n="t_related_link_cta">مشاهده</span></div></a><a class="related-link-card" href="../../karaj/pvd-coating/"><div class="related-link-title"><span data-i18n="t_rel_pvd-coating_chip_3">پوشش PVD در کرج</span></div><div class="related-link-btn"><span data-i18n="t_related_link_cta">مشاهده</span></div></a></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<a aria-label="مجموعه پوشش‌دهی کاویان" class="logo footer-logo" data-i18n-aria="t600" href="../../"><img alt="مجموعه پوشش‌دهی کاویان" class="logo-img" data-i18n-alt="t163" decoding="async" fetchpriority="low" height="44" loading="lazy" src="../../assets/img/logo.svg" width="44"/><span class="logo-text" data-i18n="t600">مجموعه پوشش‌دهی کاویان</span></a>
+<p class="muted-paragraph"><span data-i18n="t140">
+                        ارائه‌دهنده خدمات لایه‌نشانی PVD با کیفیت بالا و تنوع رنگی فراوان برای صنایع مختلف
+                    </span></p>
+<div class="social-row">
+<a aria-label="Instagram" class="social-icon" href="https://instagram.com/kavico.ir" rel="noopener noreferrer" target="_blank">📷</a>
+<a aria-label="WhatsApp" class="social-icon" href="https://wa.me/989125460799" rel="noopener noreferrer" target="_blank">💬</a>
+<a aria-label="Call" class="social-icon" href="tel:09125460799">📞</a>
+</div>
+</div>
+<div>
+<h4 class="footer-title"><span data-i18n="t141">دسترسی سریع</span></h4>
+<div class="footer-links">
+<a class="link-muted" href="../../services/"><span data-i18n="t142">خدمات ما</span></a><a href="../../compare/"><span data-i18n="footer_compare">مقایسه‌ها</span></a>
+<a class="link-muted" href="../../portfolio/"><span data-i18n="t143">نمونه کارها</span></a>
+<a class="link-muted" href="../../about/"><span data-i18n="t144">درباره ما</span></a>
+<a class="link-muted" href="../../faq/"><span data-i18n="t145">سوالات متداول</span></a><a href="../../tools/"><span data-i18n="footer_tools">ابزارها</span></a>
+<a class="link-muted" href="../../contact/"><span data-i18n="t146">تماس با ما</span></a>
+<a href="../../hub/"><span data-i18n="footer_hub">مرکز دانش</span></a></div>
+</div>
+<div>
+<h4 class="footer-title"><span data-i18n="t147">تماس با ما</span></h4>
+<div class="footer-contact">
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t148">📱 موبایل:</span></div>
+<a class="footer-contact-link" href="tel:09125460799">
+<span><span data-i18n="t149">۰۹۱۲۵۴۶۰۷۹۹</span></span>
+</a>
+</div>
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t150">☎️ تلفن ثابت:</span></div>
+<div class="footer-phones footer-indent stack-sm">
+<a class="link-smooth" href="tel:02165121432">
+<span><span data-i18n="t153">۰۲۱-۶۵۱۲۱۴۳۲</span></span>
+</a>
+</div>
+</div>
+<div class="footer-row-start"><span>✉️</span><a class="link-smooth" href="mailto:kaviancoating@gmail.com"><span data-i18n="t398">kaviancoating@gmail.com</span></a></div>
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t502">⏰ ساعات کاری:</span></div>
+<div class="footer-hours">
+<span data-i18n="t503">شنبه تا چهارشنبه: ۷ تا ۱۷</span>
+<span data-i18n="t504">پنجشنبه: ۷ تا ۱۳</span>
+</div>
+</div>
+<div class="footer-row-start">
+<span>📍</span>
+<span class="lh-18"><span data-i18n="t154">تهران، شهریار، اندیشه، بلوار ولایت، خیابان اطلس شرقی، پلاک ۶۴۹</span></span>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="muted"><span data-i18n="t155">
+                    © ۱۴۰۴ مجموعه پوشش‌دهی کاویان. تمامی حقوق محفوظ است.
+                </span></div>
+<div class="muted"><span data-i18n="t156">
+                    طراحی و توسعه توسط </span><a class="footer-devlink" href="https://github.com/amirlotfifar1994-dot/" rel="noopener noreferrer" target="_blank"><span data-i18n="t157">امیر لطفی‌فر</span></a>
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>

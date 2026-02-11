@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html data-enh="v2" data-root="../" data-theme="dark" dir="rtl" lang="fa">
+<head><link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
+<meta charset="utf-8"/>
+
+<script>
+/* Early theme/lang apply to prevent FOUC and keep toggles consistent across subpages */
+(function(){
+  try{
+    var html=document.documentElement;
+    var root=(html.getAttribute('data-root')||'').trim();
+    function normTheme(t){t=String(t||'').toLowerCase(); return (t==='nebula'||t==='light'||t==='dark')?t:'dark';}
+    function normLang(l){l=String(l||'').toLowerCase(); return (l.indexOf('en')===0)?'en':'fa';}
+    var qs=location.search||'';
+    var qTheme=(qs.match(/[?&]theme=([^&]+)/i)||[])[1];
+    var qLang=(qs.match(/[?&]lang=([^&]+)/i)||[])[1];
+    var t=qTheme?decodeURIComponent(qTheme):null;
+    var l=qLang?decodeURIComponent(qLang):null;
+    try{
+      if(!t) t=localStorage.getItem('kavico:theme')||localStorage.getItem('theme');
+      if(!l) l=localStorage.getItem('kavico:lang')||localStorage.getItem('lang');
+    }catch(_e){}
+    t=normTheme(t||html.getAttribute('data-theme')||'dark');
+    l=normLang(l||html.getAttribute('lang')||'fa');
+    html.setAttribute('data-theme', t);
+    html.setAttribute('lang', l);
+    html.setAttribute('dir', (l==='fa')?'rtl':'ltr');
+
+    function ensureLink(id, href){
+      if(!href) return;
+      if(document.getElementById(id)) return;
+      var ln=document.createElement('link');
+      ln.rel='stylesheet';
+      ln.id=id;
+      ln.href=href;
+      (document.head||html).appendChild(ln);
+    }
+    if(t==='nebula'){
+      ensureLink('kavico-theme-nebula', root+'assets/css/themes/theme-nebula.css?v=255');
+      ensureLink('kavico-theme-nebula-bridge', root+'assets/css/themes/theme-nebula-bridge.v1.css?v=255');
+    }
+    if(l==='fa'){
+      ensureLink('kavico-rtl', root+'assets/css/core/rtl.v1.css?v=255');
+    }
+    // Theme-color for mobile UI
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(!meta){ meta=document.createElement('meta'); meta.name='theme-color'; (document.head||html).appendChild(meta); }
+    meta.content=(t==='light')?'#fbfaf8':(t==='nebula'?'#070a1a':'#0b0f18');
+  }catch(e){}
+})();
+</script>
+<meta content="width=device-width, initial-scale=1, maximum-scale=5" name="viewport"/>
+<title data-i18n-title="t_title_faq">سوالات متداول پوشش‌دهی | مجموعه پوشش‌دهی کاویان</title>
+<meta content="پاسخ‌های کوتاه و دقیق درباره آبکاری PVD: ماندگاری، نگهداری، هزینه، رنگ‌ها و کاربردها. برای جزئیات بیشتر به مرکز دانش و مقالات کاویان مراجعه کنید." name="description"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<meta content="مجموعه پوشش‌دهی کاویان" name="application-name"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/>
+<meta content="PVD, پی وی دی, کوتینگ PVD, لایه نشانی, چینی بهداشتی, ظروف چینی, طلاکاری صنعتی, پوشش طلایی, رزگلد, دودی, نقره‌ای, کاویان, تهران, شهریار, اندیشه, کوتینگ چینی, طلاکاری روشویی, کوتینگ توالت فرنگی, پوشش دهی فلزات, TiN, CrN, یراق آلات, شیرآلات" name="keywords"/>
+<meta content="مجموعه پوشش‌دهی کاویان" name="author"/>
+<meta content="Persian" name="language"/>
+<!-- Open Graph -->
+<meta content="سوالات متداول پوشش‌دهی | مجموعه پوشش‌دهی کاویان" property="og:title"/>
+<meta content="پاسخ‌های کوتاه و دقیق درباره آبکاری PVD: ماندگاری، نگهداری، هزینه، رنگ‌ها و کاربردها. برای جزئیات بیشتر به مرکز دانش و مقالات کاویان مراجعه کنید." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://kavico.ir/faq/" property="og:url"/>
+<meta content="fa_IR" property="og:locale"/>
+<meta content="مجموعه پوشش‌دهی کاویان" property="og:site_name"/>
+<meta content="https://kavico.ir/og-image.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="مجموعه پوشش‌دهی کاویان - لایه‌نشانی PVD" property="og:image:alt"/>
+<!-- Twitter Card -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="سوالات متداول پوشش‌دهی | مجموعه پوشش‌دهی کاویان" name="twitter:title"/>
+<meta content="پاسخ‌های کوتاه و دقیق درباره آبکاری PVD: ماندگاری، نگهداری، هزینه، رنگ‌ها و کاربردها. برای جزئیات بیشتر به مرکز دانش و مقالات کاویان مراجعه کنید." name="twitter:description"/>
+<meta content="https://kavico.ir/twitter-image.jpg" name="twitter:image"/>
+<!-- Additional Meta -->
+<meta content="#070b14" name="theme-color"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="مجموعه پوشش‌دهی کاویان" name="apple-mobile-web-app-title"/>
+<meta content="telephone=yes" name="format-detection"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<link href="https://kavico.ir/faq/" rel="canonical"/>
+<link href="https://kavico.ir/faq/" hreflang="fa-IR" rel="alternate"/>
+<link href="https://kavico.ir/faq/" hreflang="x-default" rel="alternate"/><link href="https://kavico.ir" rel="shortlink"/>
+<!-- Favicons -->
+<link href="../favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="../favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="../site.webmanifest?v=255" rel="manifest"/>
+<!-- Schema.org Structured Data -->
+<link as="image" href="../assets/img/logo.svg" rel="preload" type="image/svg+xml"/>
+<meta content="https://kavico.ir/faq/" name="twitter:url"/><meta content="strict-origin-when-cross-origin" name="referrer"/><meta content="dark light" name="color-scheme"/><meta content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-QFXa2B4VCDx3vIg0qm+cMh3Ka6kIiPkq5HZ43EKXkcw=' 'sha256-fOhpq1902bvFRyEBxrdNRQr1ECDRx67DhxZVFdh6e2o='; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self'; media-src 'self'; frame-src 'self' https:; manifest-src 'self';" http-equiv="Content-Security-Policy"/><script src="../assets/js/boot.js?v=255"></script><meta content="nosniff" http-equiv="X-Content-Type-Options"/>
+<meta content="geolocation=(), microphone=(), camera=()" http-equiv="Permissions-Policy"/><meta content="en_US" property="og:locale:alternate"/>
+<script defer="" src="../assets/js/kavico-utils.js?v=255"></script>
+<script defer="" src="../assets/js/init-theme.js?v=255"></script>
+<script defer="" src="../assets/js/theme-images.js?v=255"></script>
+<script defer="defer" src="../assets/js/i18n.embed.v1.js?v=255"></script><script defer="" src="../assets/js/app.min.js?v=255"></script><script defer="" src="../assets/js/nav-mobile-fix.v6.js?v=255"></script><script defer="True" src="../assets/js/schema-sync.v117.js?v=255"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://kavico.ir/#website","url":"https://kavico.ir/","name":"کاویان","description":"پوشش PVD صنعتی و دکوراتیو (Decorative) و سخت‌کاری (Hard) برای صنایع مختلف","publisher":{"@id":"https://kavico.ir/#organization"},"inLanguage":["fa-IR","en"],"alternateName":["Kavian Coating Group","Kavian"],"hasPart":[]},{"@type":"LocalBusiness","@id":"https://kavico.ir/#organization","name":"مجموعه پوشش‌دهی کاویان","alternateName":["Kavian Coating Group","Kavian"],"url":"https://kavico.ir/","telephone":"+989125460799","email":"kaviancoating@gmail.com","address":{"@type":"PostalAddress","addressCountry":"IR","streetAddress":"اندیشه، بلوار ولایت، خیابان اطلس شرقی، پلاک ۶۴۹","addressLocality":"اندیشه","addressRegion":"تهران"},"geo":{"@type":"GeoCoordinates","latitude":35.692132,"longitude":50.997906},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Saturday","https://schema.org/Sunday","https://schema.org/Monday","https://schema.org/Tuesday","https://schema.org/Wednesday"],"opens":"07:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Thursday"],"opens":"07:00","closes":"13:00"}],"areaServed":["IR",{"@type":"City","name":"تهران"},{"@type":"City","name":"کرج"}],"priceRange":"$$","parentOrganization":{"@id":"https://kavico.ir/#organization"},"logo":{"@type":"ImageObject","url":"https://kavico.ir/logo.png","width":512,"height":512},"sameAs":["https://instagram.com/kavico.ir","https://wa.me/989125460799"],"contactPoint":[{"@type":"ContactPoint","telephone":"+989125460799","contactType":"sales","availableLanguage":["fa","en"],"areaServed":"IR"}],"image":["https://kavico.ir/og-image.jpg"],"hasMap":"https://www.google.com/maps/search/?api=1&query=35.692132,50.997906"},{"@type":"BreadcrumbList","@id":"https://kavico.ir/faq/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://kavico.ir/"},{"@type":"ListItem","position":2,"name":"سوالات متداول","item":"https://kavico.ir/faq/"}],"inLanguage":"fa-IR"},{"@type":"FAQPage","@id":"https://kavico.ir/faq/#faq","mainEntity":[{"@type":"Question","name":"خدمات ▾","acceptedAnswer":{"@type":"Answer","text":"همه خدمات پوشش PVD آبکاری نیکل کروم پرداخت‌کاری PVD دکوراتیو و لوکس PVD شیرآلات و یراق"}},{"@type":"Question","name":"منابع ▾","acceptedAnswer":{"@type":"Answer","text":"مقالات نمونه کارها سوالات متداول فرآیند کار کنترل کیفیت راهنمای انتخاب پوشش"}}],"mainEntityOfPage":{"@id":"https://kavico.ir/faq/#webpage"}},{"@type":"WebPage","@id":"https://kavico.ir/faq/#webpage","url":"https://kavico.ir/faq/","name":"سوالات متداول | PVD و کوتینگ چینی بهداشتی | مجموعه پوشش‌دهی کاویان","description":"پاسخ‌های کوتاه و دقیق درباره آبکاری PVD: ماندگاری، نگهداری، هزینه، رنگ‌ها و کاربردها. برای جزئیات بیشتر به مرکز دانش و مقالات کاویان مراجعه کنید.","isPartOf":{"@id":"https://kavico.ir/#website"},"about":{"@id":"https://kavico.ir/#organization"},"inLanguage":"fa-IR","breadcrumb":{"@id":"https://kavico.ir/faq/#breadcrumb"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://kavico.ir/og-image.jpg"},"dateModified":"2026-01-27","datePublished":"2026-01-27"}]}</script>
+<link href="../assets/css/fonts/fonts-online.css?v=255" rel="stylesheet"/><link href="../assets/css/core/design-tokens.v2.css?v=255" rel="stylesheet"/><link href="../assets/css/fonts/fonts-local.css?v=255" rel="stylesheet"/><link href="../assets/css/core/base.css?v=255" rel="stylesheet"/><link href="../assets/css/core/enhancements.v2.css?v=255" rel="stylesheet"/><link href="../assets/css/core/overrides.v60.css?v=255" rel="stylesheet"/><link href="../assets/css/pages/pricing-pro.v1.css?v=255" rel="stylesheet"/></head>
+<body class="light-theme page-faq ui-polish" data-page="faq">
+<a class="skip-link" data-i18n="skip_to_content" href="#main">پرش به محتوا</a>
+<header class="header" id="header">
+<div class="container">
+<div class="header-content"><div class="header-brand"><a aria-label="مجموعه پوشش‌دهی کاویان" class="logo" data-i18n-aria="t163" href="../"><img alt="مجموعه پوشش‌دهی کاویان" class="logo-img" data-i18n-alt="t163" decoding="sync" fetchpriority="high" height="40" loading="eager" src="../assets/img/logo.svg" width="40"/><span class="brand-name logo-text logo-short" data-i18n="t566">کاویان</span></a><div class="header-actions">
+<button aria-label="تغییر تم" class="theme-toggle" id="themeToggle" type="button">
+<svg class="theme-icon dark" viewbox="0 0 24 24">
+<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+</svg>
+<svg class="theme-icon light" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="5"></circle>
+<line x1="12" x2="12" y1="1" y2="3"></line>
+<line x1="12" x2="12" y1="21" y2="23"></line>
+<line x1="4.22" x2="5.64" y1="4.22" y2="5.64"></line>
+<line x1="18.36" x2="19.78" y1="18.36" y2="19.78"></line>
+<line x1="1" x2="3" y1="12" y2="12"></line>
+<line x1="21" x2="23" y1="12" y2="12"></line>
+<line x1="4.22" x2="5.64" y1="19.78" y2="18.36"></line>
+<line x1="18.36" x2="19.78" y1="5.64" y2="4.22"></line>
+</svg>
+</button><button aria-label="Language" class="lang-toggle" id="langToggle" type="button">EN</button>
+<!-- contact link moved to menu --></div></div>
+<div class="header-menu">
+<button aria-controls="navMenu" aria-expanded="false" aria-label="باز کردن منو" class="menu-btn" id="menuBtn" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+<nav aria-label="منوی اصلی" class="nav" id="nav" role="navigation"><div id="navMenu">
+<a href="../"><span data-i18n="t003">خانه</span></a>
+<a class="nav-shop" href="../shop/"><span aria-hidden="true" class="shop-icon">🛍️</span><span data-i18n="t_shop_nav">فروشگاه</span></a>
+<details class="nav-dd">
+<summary><span data-i18n="t004">خدمات</span><span aria-hidden="true" class="nav-caret">▾</span></summary>
+<div class="nav-dd-menu">
+<a href="../services/"><span data-i18n="t506">همه خدمات</span></a>
+<a href="../services/pvd-coating/"><span data-i18n="pvdTitle">پوشش PVD</span></a>
+<a href="../services/nickel-chrome-plating/"><span data-i18n="nickelChromeTitle">آبکاری نیکل کروم</span></a>
+<a href="../services/polishing/"><span data-i18n="polishingTitle">پرداخت‌کاری</span></a>
+<a href="../services/decorative-pvd/"><span data-i18n="t_services_chip_decor">PVD دکوراتیو و لوکس</span></a>
+<a href="../services/pvd-faucets/"><span data-i18n="t_services_chip_faucets">PVD شیرآلات و یراق</span></a>
+</div>
+</details>
+<details class="nav-dd">
+<summary><span data-i18n="t505">منابع</span><span aria-hidden="true" class="nav-caret">▾</span></summary>
+<div class="nav-dd-menu">
+<a href="../blog/"><span data-i18n="t192">مقالات</span></a>
+<a href="../portfolio/"><span data-i18n="t005">نمونه کارها</span></a>
+<a href="../faq/"><span data-i18n="t006">سوالات متداول</span></a>
+<a href="../process/"><span data-i18n="t191">فرآیند کار</span></a>
+<a href="../quality/"><span data-i18n="t014">کنترل کیفیت</span></a>
+<a href="../guide/"><span data-i18n="t194">راهنمای انتخاب پوشش</span></a>
+</div>
+</details>
+<a href="../about/"><span data-i18n="t025">درباره ما</span></a>
+<a href="../contact/"><span data-i18n="t146">تماس با ما</span></a>
+</div></nav>
+<div aria-hidden="true" class="nav-backdrop"></div></div>
+</div>
+</header>
+<nav aria-label="Breadcrumb" class="breadcrumbs">
+<div class="container">
+<div class="bc-wrap">
+<a class="bc-link" href="../"><span data-i18n="t_crumb_1_faq_index">خانه</span></a><span class="bc-sep">/</span><a class="bc-link" href="../faq/"><span data-i18n="t_crumb_2_faq_index">سوالات متداول</span></a>
+</div>
+</div>
+</nav>
+<main id="main">
+<section class="section fade-in" id="pvd-info">
+<section class="page-hero section fade-in" id="faq">
+<div class="container">
+<h1 class="section-title"><span data-i18n="t120">سوالات متداول</span></h1>
+<div class="faq-toolbar" data-faq-toolbar="">
+<div class="faq-search">
+</div>
+<div aria-label="FAQ filters" class="filterbar filterbar-sm">
+<button class="chip is-active" data-fcat="all" type="button"><span data-i18n="ux_filter_all">همه</span></button>
+<button class="chip" data-fcat="pvd" type="button"><span data-i18n="faq_pvdgen_cat">PVD</span></button>
+<button class="chip" data-fcat="time" type="button"><span data-i18n="ux_faq_cat_time">زمان</span></button>
+<button class="chip" data-fcat="quality" type="button"><span data-i18n="ux_faq_cat_quality">کیفیت</span></button>
+<button class="chip" data-fcat="pricing" type="button"><span data-i18n="ux_faq_cat_pricing">هزینه</span></button>
+</div>
+</div>
+</div>
+<!-- Hero Section: Image + First 3 FAQs -->
+<div class="faq-hero-section">
+<div class="container">
+<div class="faq-hero-grid">
+<div class="faq-hero-image">
+<div class="section-img zoom-wrap"><picture><source srcset="../assets/img/faq.webp" type="image/webp"/><img alt="پرسش‌های متداول درباره خدمات" class="img-zoom" decoding="async" fetchpriority="high" height="700" loading="eager" src="../assets/img/faq.jpg" width="1100"/></picture></div>
+</div>
+<div class="faq-hero-items">
+<div class="faq-item" data-cat="pvd">
+<button class="faq-q"><span data-i18n="faq_pvdgen_q1">PVD چیست و چه مفهومی دارد؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_pvdgen_a1">PVD مخفف عبارت <em>Physical Vapor Deposition</em> (رسوب فیزیکی بخار) است. در این روش که در محفظه‌ای با خلأ بالا انجام می‌شود، ماده پوشش‌دهنده (که می‌تواند فلزی یا سرامیکی باشد) از حالت جامد به بخار تبدیل شده و روی سطح قطعه مورد نظر رسوب می‌کند و یک لایه نازک محافظ را تشکیل می‌دهد. این فناوری امکان ایجاد پوشش‌های بسیار نازک و در عین حال مقاوم را فراهم می‌کند. PVD یکی از روش‌های پیشرفته پوشش‌دهی به شمار می‌رود که در صنایع مختلف برای بهبود خواص سطحی قطعات – از افزایش سختی و مقاومت به سایش گرفته تا بهبود ظاهر تزئینی – به کار گرفته می‌شود.</span></div>
+</div>
+<div class="faq-item" data-cat="pvd">
+<button class="faq-q"><span data-i18n="faq_pvdgen_q2">آیا PVD نام یک نوع پوشش مشخص است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_pvdgen_a2">خیر، PVD یک نوع ماده پوشش مشخص نیست بلکه بیانگر شیوهٔ پوشش‌دهی است. با استفاده از فرآیند PVD می‌توان لایه‌هایی از مواد گوناگون را روی سطوح نشاند. برای مثال، پوشش‌های رایجی که با PVD اعمال می‌شوند عبارت‌اند از: نیترید تیتانیوم (TiN) با رنگ طلایی، نیترید زیرکونیوم (ZrN) با رنگ طلایی مایل به زرد، کربونیترید تیتانیوم (TiCN) با طیف رنگی مسی یا خاکستری، کروم نیترید (CrN) با رنگ نقره‌ای مات، پوشش DLC (کربن شبه‌الماس) با رنگ مشکی یا دودی. همهٔ این پوشش‌ها به روش PVD ایجاد می‌شوند.</span></div>
+</div>
+<div class="faq-item" data-cat="pvd">
+<button class="faq-q"><span data-i18n="faq_pvdgen_q3">فرآیند پوشش‌دهی PVD چگونه انجام می‌شود؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_pvdgen_a3">فرایند PVD معمولاً در یک محفظهٔ خلأ و طی چند مرحلهٔ اصلی صورت می‌گیرد:<br/><ol><li><strong>آماده‌سازی سطح:</strong> قطعه باید کاملاً تمیز و عاری از هرگونه چربی، زنگ‌زدگی یا آلودگی باشد. گاهی برای بهبود چسبندگی، سطح قطعه را پولیش یا سندبلاست می‌کنند و سپس شست‌وشوی دقیق انجام می‌شود.</li><li><strong>تبخیر مادهٔ پوششی:</strong> مادهٔ پوشش‌دهنده (معمولاً فلزاتی مانند تیتانیوم، زیرکونیوم، کروم و غیره) توسط یک منبع انرژی در داخل خلأ بخار می‌شود. این منبع انرژی می‌تواند تبخیر حرارتی (با گرم کردن شدید ماده) یا تبخیر توسط قوس الکتریکی، لیزر یا پرتوی الکترونی باشد که اتم‌های مادهٔ پوششی را جدا کرده و به فاز بخار درمی‌آورد.</li><li><strong>انتقال و رسوب بخار:</strong> اتم‌های بخار شده در فضای خلأ به سمت قطعات چیدمان‌شده حرکت می‌کنند. در برخی فرایندها، همزمان گازهای واکنشی (مثل نیتروژن یا استیلن بسته به نوع پوشش) نیز به محفظه تزریق می‌شوند تا با فلز تبخیرشده واکنش داده و ترکیب مورد نظر (مثلاً نیترید یا کاربید فلز) را روی سطح تشکیل دهند. حاصل این مرحله نشست اتم‌های بخار روی سطح قطعه و ایجاد یک لایهٔ نازک یکنواخت است.</li><li><strong>خنک‌سازی و تکمیل:</strong> پس از رسیدن پوشش به ضخامت دلخواه، منبع انرژی خاموش شده و قطعه پوشش‌داده‌شده به تدریج سرد می‌شود. در صورت نیاز، عملیات تکمیلی مانند عملیات حرارتی سبک برای تثبیت ساختار پوشش یا پوشش محافظ تکمیلی انجام می‌گیرد. سپس قطعه از محفظه خارج شده و آمادهٔ استفاده است.</li></ol></span></div>
+</div>
+</div>
+<div class="faq-item" data-cat="pvd">
+<button class="faq-q"><span data-i18n="faq_pvdgen_q4">چه فناوری‌ها یا روش‌هایی برای اعمال پوشش PVD وجود دارد؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_pvdgen_a4">پوشش‌دهی PVD با روش‌های مختلفی قابل انجام است که همگی از اصول پایه یکسان (تبخیر فیزیکی در خلأ) بهره می‌برند اما در جزئیات تفاوت دارند. مهم‌ترین فناوری‌های PVD عبارت‌اند از:<ul><li><strong>تبخیر حرارتی (Thermal Evaporation):</strong> در این روش مادهٔ هدف را با استفاده از منبع حرارتی (مانند فیلامان مقاومتی یا پرتوی الکترونی) تبخیر می‌کنند تا اتم‌های آن جدا شده و روی قطعه بنشینند. روش تبخیر حرارتی برای پوشش‌دهی فلزات نجیب (مثل طلا) یا آلومینیوم روی قطعات تزیینی و همچنین آینه‌کاری در خلأ به کار می‌رود.</li><li><strong>تبخیر توسط قوس کاتدی (Arc PVD):</strong> در این تکنیک از یک قوس الکتریکی پرفشار برای تبخیر موضعی مادهٔ هدف استفاده می‌شود. قوس کاتدی چگالی بخار بسیار بالایی ایجاد می‌کند و ذرات بخار غالباً یونیزه هستند که منجر به پوشش‌های بسیار چسبنده و متراکم می‌شود. این روش برای ایجاد پوشش‌های نیتریدی سخت (مانند TiN, ZrN) روی ابزارهای برش و قالب‌ها بسیار متداول است.</li><li><strong>کندوپاش مگنترون (Magnetron Sputtering):</strong> در روش اسپاترینگ، مادهٔ پوششی به شکل هدف (Target) در معرض یون‌های گاز پلاسما (معمولاً آرگون) قرار می‌گیرد. یون‌های پرانرژی به سطح ماده برخورد کرده و اتم‌های آن را جدا می‌کنند. اتم‌های جداشده سپس روی قطعه رسوب می‌کنند. با استفاده از میدان‌های مغناطیسی (مگنترون) راندمان کندوپاش و یکنواختی پوشش افزایش می‌یابد. این فناوری برای لایه‌نشانی طیف وسیعی از مواد از فلزات گرفته تا اکسیدها و ترکیبات پیشرفته استفاده می‌شود.</li><li><strong>روش‌های ترکیبی و پیشرفته:</strong> علاوه بر سه روش اصلی فوق، فناوری‌های نوین‌تری نیز برای PVD توسعه یافته‌اند. از جمله روش پاشش لیزری (Pulsed Laser Deposition) که در آن لیزر پرقدرت، ماده را تبخیر می‌کند؛ یا روش‌های یونی-شیمیایی که ترکیبی از PVD و واکنش‌های شیمیایی کنترل‌شده هستند. انتخاب روش مناسب بستگی به جنس پوشش مورد نظر, ابعاد قطعه و کاربرد نهایی دارد.</li></ul></span></div>
+</div>
+<div class="faq-item" data-cat="time">
+<button class="faq-q">
+<span><span data-i18n="t121">زمان انجام کار چقدر است؟</span></span>
+<span>▼</span>
+</button>
+<div class="faq-a"><span data-i18n="t122">بسته به نوع قطعه و پوشش، زمان تحویل متفاوت است. پس از بررسی، زمان دقیق اعلام می‌شود.</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- All FAQs (starting from 6th item) -->
+<div class="container">
+<div class="faq" data-faq-list="">
+<div class="faq-item" data-cat="quality">
+<button class="faq-q">
+<span><span data-i18n="t123">آیا پوشش PVD ضد خش است؟</span></span>
+<span>▼</span>
+</button>
+<div class="faq-a"><span data-i18n="t124">PVD مقاومت سایشی را افزایش می‌دهد، اما ضد خش مطلق نیست. نوع پوشش مهم است.</span></div>
+</div>
+<div class="faq-item" data-cat="general">
+<button class="faq-q"><span data-i18n="faq_gen_q1">PVD چیست و دقیقاً چه کاری انجام می‌دهد؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_gen_a1">PVD مخفف Physical Vapor Deposition (رسوب فیزیکی بخار) است. در یک محفظه خلأ، مادهٔ پوشش (مثل تیتانیوم/کروم/زیرکونیوم و…) به صورت بخار یا یون در می‌آید و به شکل یک لایهٔ بسیار نازک و یکنواخت روی سطح قطعه می‌نشیند. نتیجه: ظاهر فلزی لوکس + افزایش مقاومت سطح (بسته به سیستم پوشش و آماده‌سازی).</span></div>
+</div>
+<div class="faq-item" data-cat="general">
+<button class="faq-q"><span data-i18n="faq_gen_q2">پوشش PVD چه تفاوتی با آبکاری سنتی دارد؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_gen_a2">آبکاری معمولاً «تر» و شیمیایی است (محلول و جریان الکتریکی)، اما PVD «خشک» و در خلأ انجام می‌شود. PVD معمولاً لایه‌ای نازک‌تر، متراکم‌تر و مقاوم‌تر در برابر سایش/خراش ایجاد می‌کند و از نظر زیست‌محیطی تمیزتر است.</span></div>
+</div>
+<div class="faq-item" data-cat="quality">
+<button class="faq-q"><span data-i18n="faq_gen_q3">آیا PVD «ضدخش» است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_gen_a3">نه. هیچ پوششی «ضدخش مطلق» نیست. PVD مقاومت به خراش و سایش را خیلی بهتر می‌کند، اما اگر جسم سخت‌تر (مثل ماسه/سنگ/ابزار فلزی تیز) روی آن کشیده شود، ممکن است خط بیفتد.</span></div>
+</div>
+<div class="faq-item" data-cat="process">
+<button class="faq-q"><span data-i18n="faq_gen_q4">ضخامت پوشش PVD چقدر است و آیا ابعاد قطعه را تغییر می‌دهد؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_gen_a4">معمولاً چند میکرون (مثلاً حدود ۱ تا ۵ میکرون) است. این ضخامت برای بیشتر قطعات باعث تغییر محسوس در ابعاد نمی‌شود، ولی اگر قطعه تلرانس خیلی حساس دارد، باید از ابتدا در طراحی لحاظ شود.</span></div>
+</div>
+<div class="faq-item" data-cat="general">
+<button class="faq-q"><span data-i18n="faq_gen_q5">چه رنگ‌هایی قابل اجراست؟ طلایی/رزگلد/دودی/نقره‌ای چطور ساخته می‌شود؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_gen_a5">رنگ‌ها با ترکیب مادهٔ هدف (Target) و گازهای واکنشی و کنترل پارامترهای فرآیند (مثل فشار، جریان، نسبت گازها و… ) به دست می‌آیند. برای رسیدن به رنگ «همان چیزی که شما در ذهن دارید»، معمولاً نمونه‌سازی و داشتن نمونه مرجع رنگ ضروری است.</span></div>
+</div>
+<div class="faq-item" data-cat="applications">
+<button class="faq-q"><span data-i18n="faq_gen_q6">PVD برای چه کاربردهایی مناسب‌تر است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_gen_a6">دو دسته کاربرد اصلی دارد: ۱) تزئینی/لوکس (شیرآلات، یراق، دکور، چینی بهداشتی و ظروف) ۲) صنعتی (افزایش مقاومت سایشی، کاهش اصطکاک، طول عمر ابزار و قطعات).</span></div>
+</div>
+<div class="faq-item" data-cat="process">
+<button class="faq-q"><span data-i18n="faq_proc_q1">مراحل انجام کار در مجموعه شما چیست؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_proc_a1">مشاوره و بررسی قطعه (جنس، کاربرد، رنگ/فینیش، تیراژ) ⇒ زیرسازی و آماده‌سازی سطح ⇒ فیکسچر و چیدمان در دستگاه ⇒ اجرای پوشش PVD ⇒ کنترل کیفیت ⇒ بسته‌بندی و تحویل</span></div>
+</div>
+<div class="faq-item" data-cat="process">
+<button class="faq-q"><span data-i18n="faq_proc_q2">چرا آماده‌سازی سطح اینقدر مهم است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_proc_a2">چون PVD مثل رنگ نیست که خط و خش را پنهان کند. هر چیزی روی سطح باشد، بعد از پوشش هم دیده می‌شود. علاوه بر ظاهر، تمیزی سطح مستقیم روی چسبندگی و دوام تاثیر می‌گذارد.</span></div>
+</div>
+<div class="faq-item" data-cat="process">
+<button class="faq-q"><span data-i18n="faq_proc_q3">آیا برای قطعات پیچیده، سوراخ‌دار یا گوشه‌دار پوشش یکنواخت می‌شود؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_proc_a3">PVD تا حدی «خط دید» است؛ یعنی نواحی خیلی پنهان یا سوراخ‌های عمیق سخت‌تر پوشش یکنواخت می‌گیرند. با طراحی فیکسچر، چرخش قطعه و چیدمان درست می‌شود خیلی بهترش کرد.</span></div>
+</div>
+<div class="faq-item" data-cat="process">
+<button class="faq-q"><span data-i18n="faq_proc_q4">آیا قبل از تولید تیراژ، نمونه‌سازی انجام می‌دهید؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_proc_a4">برای پروژه‌های لوکس و رنگ‌های حساس (مثل رزگلد و برخی دودی‌ها) نمونه‌سازی بهترین راه کاهش ریسک است. نمونه‌سازی کمک می‌کند رنگ، براقیت/ماتی، چسبندگی و مسیر زیرسازی قبل از تولید سری تایید شود.</span></div>
+</div>
+<div class="faq-item" data-cat="materials">
+<button class="faq-q"><span data-i18n="faq_mat_q1">روی چه فلزاتی PVD جواب می‌دهد؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_mat_a1">بیشتر فلزات قابل پوشش‌اند، به شرط آماده‌سازی درست و سازگاری مسیر پوشش با جنس قطعه: استنلس استیل، برنج و آلیاژهای مس، آلومینیوم، زاماک/روی، فولاد و آهن.</span></div>
+</div>
+<div class="faq-item" data-cat="materials">
+<button class="faq-q"><span data-i18n="faq_mat_q2">آیا روی پلاستیک هم PVD انجام می‌شود؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_mat_a2">امکان‌پذیر است، ولی مستقیم روی هر پلاستیکی نه. معمولاً قطعه نیاز به مسیر آماده‌سازی ویژه (فعال‌سازی سطح، پرایمر/لایه میانی) دارد. ABS معمولاً راحت‌تر از PP پوشش می‌گیرد.</span></div>
+</div>
+<div class="faq-item" data-cat="materials">
+<button class="faq-q"><span data-i18n="faq_mat_q3">آیا روی شیشه/کریستال/سرامیک هم پوشش می‌دهید؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_mat_a3">بله، اما مسیر زیرسازی و چسبندگی روی مواد غیرفلزی حساس‌تر است. برای این پروژه‌ها نمونه‌سازی و کنترل دقیق بسته‌بندی ضروری است.</span></div>
+</div>
+<div class="faq-item" data-cat="applications">
+<button class="faq-q"><span data-i18n="faq_app_q1">PVD برای شیرآلات و یراق‌آلات ساختمانی مناسب است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_app_a1">اگر دنبال ظاهر فلزی لوکس با دوام بالاتر از رنگ و بسیاری از آبکاری‌ها هستید، بله. شرایط مصرف (رطوبت، مواد شوینده، لمس زیاد) را از ابتدا بگویید تا مسیر پوشش درست انتخاب شود.</span></div>
+</div>
+<div class="faq-item" data-cat="applications">
+<button class="faq-q"><span data-i18n="faq_app_q2">PVD روی چینی بهداشتی و ظروف چینی چطور انجام می‌شود؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_app_a2">معمولاً مسیر کار شامل آماده‌سازی سطح، در صورت نیاز اجرای طرح (ترنسفر)، تثبیت، و سپس پوشش PVD است. برای نتیجه لوکس و یکنواخت، کیفیت سطح و کنترل گرد و غبار در بسته‌بندی خیلی مهم است.</span></div>
+</div>
+<div class="faq-item" data-cat="applications">
+<button class="faq-q"><span data-i18n="faq_app_q3">برای ابزار و قطعات صنعتی هم پوشش می‌دهید؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_app_a3">بله، اما نوع پوشش صنعتی با تزئینی یکی نیست. در صنعتی معمولاً تمرکز روی سختی، کاهش اصطکاک و مقاومت به سایش/حرارت است. باید شرایط کاری مشخص باشد تا پوشش مناسب انتخاب شود.</span></div>
+</div>
+<div class="faq-item" data-cat="quality">
+<button class="faq-q"><span data-i18n="faq_qual_q1">کیفیت پوشش را چطور ارزیابی می‌کنید؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_qual_a1">بسته به پروژه ترکیبی از کنترل ظاهری و تست‌های فنی انجام می‌شود. کنترل یکنواختی رنگ و فینیش، بررسی چسبندگی، کنترل ضخامت، و در پروژه‌های خاص تست سایش/خوردگی/محیطی.</span></div>
+</div>
+<div class="faq-item" data-cat="quality">
+<button class="faq-q"><span data-i18n="faq_qual_q2">آیا رنگ PVD با زمان تغییر می‌کند یا می‌پرد؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_qual_a2">اگر مسیر پوشش درست انتخاب شود و قطعه در استفاده عادی باشد، تغییر رنگ شدید نباید رخ دهد. استفاده از شوینده‌های خیلی قوی، سایش شدید، زیرسازی ضعیف یا حرارت بالاتر از حد می‌تواند مشکل بسازند.</span></div>
+</div>
+<div class="faq-item" data-cat="care">
+<button class="faq-q"><span data-i18n="faq_care_q1">آیا اثر انگشت روی PVD می‌ماند؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_care_a1">روی برخی فینیش‌ها (خصوصاً تیره و براق) اثر انگشت بیشتر دیده می‌شود. انتخاب فینیش مات/برس‌خورده برای کاهش اثر کمک می‌کند.</span></div>
+</div>
+<div class="faq-item" data-cat="quality">
+<button class="faq-q"><span data-i18n="faq_qual_q3">آیا گواهی یا گزارش تست هم ارائه می‌دهید؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_qual_a3">اگر پروژه نیاز داشته باشد، می‌شود گزارش کنترل کیفیت و نتایج تست‌های توافق‌شده را ارائه کرد. از اول باید مشخص شود چه معیارهایی برای شما مهم است.</span></div>
+</div>
+<div class="faq-item" data-cat="pricing">
+<button class="faq-q"><span data-i18n="faq_price_q1">برای استعلام قیمت چه اطلاعاتی لازم است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_price_a1">عکس واضح قطعه + ابعاد، جنس قطعه، رنگ و فینیش، تعداد (تیراژ)، شرایط مصرف (فضای مرطوب؟ تماس با شوینده؟)، و اگر نمونه رنگ دارید، ارسال نمونه مرجع.</span></div>
+</div>
+<div class="faq-item" data-cat="pricing">
+<button class="faq-q"><span data-i18n="faq_price_q2">زمان تحویل معمولاً چقدر است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_price_a2">به تیراژ، جنس قطعه و مسیر زیرسازی بستگی دارد. برای زمان دقیق باید مشخصات و تعداد را بدانیم.</span></div>
+</div>
+<div class="faq-item" data-cat="pricing">
+<button class="faq-q"><span data-i18n="faq_price_q3">حداقل تعداد سفارش دارید؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_price_a3">از نظر فنی حتی یک قطعه هم می‌شود پوشش داد، ولی سفارش‌های دسته‌ای به‌صرفه‌تند.</span></div>
+</div>
+<div class="faq-item" data-cat="pricing">
+<button class="faq-q"><span data-i18n="faq_price_q4">آیا می‌توانیم رنگ را دقیقاً مثل نمونه شما دربیاریم؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_price_a4">اگر نمونه مرجع دارید، امکان نزدیک شدن خیلی زیاد وجود دارد. مسیر استاندارد: نمونه‌سازی + تایید + قفل کردن پارامترها + کنترل بچ به بچ.</span></div>
+</div>
+<div class="faq-item" data-cat="care">
+<button class="faq-q"><span data-i18n="faq_care_q2">چطور قطعه PVD را تمیز کنیم که آسیب نبیند؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_care_a2">ملایم تمیز کن، خشن برخورد نکن: دستمال نرم + آب ولرم + شوینده ملایم، اجتناب از اسکاج زبر و شوینده‌های قوی و سفیدکننده‌ها.</span></div>
+</div>
+<div class="faq-item" data-cat="care">
+<button class="faq-q"><span data-i18n="faq_care_q3">اگر پوشش آسیب دید، قابل ترمیم است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_care_a3">ترمیم نقطه‌ای معمولاً نتیجه لوکس نمی‌دهد. راه حرفه‌ای: برداشتن پوشش قدیمی، آماده‌سازی مجدد و اجرای دوباره پوشش است.</span></div>
+</div>
+<div class="faq-item" data-cat="compare">
+<button class="faq-q"><span data-i18n="faq_comp_q1">PVD بهتر است یا رنگ پودری؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_comp_a1">اگر ظاهر فلزی واقعی و مقاومت خراش بالاتر می‌خواهید، PVD معمولاً برنده است. اگر رنگ‌های متنوع و هزینه پایین‌تر می‌خواهید، پودر گزینه منطقی‌تری است.</span></div>
+</div>
+<div class="faq-item" data-cat="compare">
+<button class="faq-q"><span data-i18n="faq_comp_q2">PVD بهتر است یا آنودایز؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_comp_a2">آنودایز مخصوص آلومینیوم است. اما اگر رنگ‌های فلزی خاص مثل طلایی/رزگلد/دودی می‌خواهید، PVD معمولاً انتخاب جذاب‌تری است.</span></div>
+</div>
+<div class="faq-item" data-cat="compare">
+<button class="faq-q"><span data-i18n="faq_comp_q3">PVD و پوشش سرامیک چه فرقی دارند؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_comp_a3">پوشش‌های سرامیکی معمولاً برای مقاومت حرارتی/شیمیایی/سایشی خاص طراحی می‌شوند. PVD می‌تواند هم تزئینی باشد هم عملکردی.</span></div>
+</div>
+<div class="faq-item" data-cat="general">
+<button class="faq-q"><span data-i18n="faq_gen_q7">چرا گاهی روی قطعات لکه، سایه یا ناهماهنگی رنگ دیده می‌شود؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_gen_a7">سطح، چیدمان، و پارامترهای فرآیند. اختلاف پولیش/زیرسازی، اثر خط دید در هندسه‌های پیچیده، و اختلاف بچ می‌تواند تاثیر بگذارد. نمونه‌سازی و قفل کردن مسیر تولید ضروری است.</span></div>
+</div>
+<div class="faq-item" data-cat="quality">
+<button class="faq-q"><span data-i18n="faq_qual_q4">آیا PVD برای فضای بیرونی (آفتاب و باران) مناسب است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_qual_a4">برای بسیاری پروژه‌ها بله، اما سیستم پوشش و زیرسازی مناسب «فضای بیرونی» باید انتخاب شود. اگر قطعه بیرون نصب می‌شود، حتماً قبل از سفارش اطلاع دهید.</span></div>
+</div>
+<div class="faq-item" data-cat="quality">
+<button class="faq-q"><span data-i18n="faq_qual_q5">آیا تست مه‌نمکی (Salt Spray) انجام می‌دهید؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_qual_a5">اگر پروژه صنعتی/ساحلی/مرطوب باشد، می‌شود تست‌های خوردگی انجام داد. عدد ساعت تست باید با استاندارد و شرایط واقعی مصرف همخوانی داشته باشد.</span></div>
+</div>
+<div class="faq-item" data-cat="process">
+<button class="faq-q"><span data-i18n="faq_proc_q5">برای نتیجه براق یا مات چه چیزی تعیین‌کننده است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_proc_a5">۹۰٪ ماجرا زیرسازی است. پولیش آینه‌ای ⇒ براق و لوکس، برس‌کاری ⇒ مات برس‌خورده، سندبلاست ⇒ مات صنعتی.</span></div>
+</div>
+<div class="faq-item" data-cat="materials">
+<button class="faq-q"><span data-i18n="faq_mat_q4">آیا روی قطعات با آبکاری/رنگ قدیمی هم می‌شود PVD زد؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_mat_a4">معمولاً باید پوشش قبلی برداشته شود و سطح به حالت استاندارد برسد، وگرنه چسبندگی و ظاهر تضمین‌پذیر نیست.</span></div>
+</div>
+<div class="faq-item" data-cat="pricing">
+<button class="faq-q"><span data-i18n="faq_price_q5">هزینه نهایی بیشتر به چه چیزی حساس است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_price_a5">سطح (متر مربع واقعی)، مسیر زیرسازی، و تیراژ. قطعه کوچک ولی تیراژ کم ⇒ هزینه راه‌اندازی محسوس است.</span></div>
+</div>
+<div class="faq-item" data-cat="pricing">
+<button class="faq-q"><span data-i18n="faq_price_q6">آیا امکان ارسال از شهرهای دیگر و تحویل با باربری/پست هست؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_price_a6">بله. برای قطعات لوکس، بسته‌بندی تک‌تک با فوم و جداکننده پیشنهاد می‌شود.</span></div>
+</div>
+<div class="faq-item" data-cat="care">
+<button class="faq-q"><span data-i18n="faq_care_q4">آیا می‌توان قطعات PVD را با ماشین ظرفشویی شست؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_care_a4">برای ظروف یا قطعات تزئینی، شست‌وشوی دستی با شوینده ملایم توصیه می‌شود. شوینده‌های قوی و دمای بالا می‌تواند ظاهر را خراب کند.</span></div>
+</div>
+<div class="faq-item" data-cat="care">
+<button class="faq-q"><span data-i18n="faq_care_q5">برای جلوگیری از لکه آب و رسوب روی شیرآلات PVD چه کنیم؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_care_a5">بعد از هر بار استفاده، خشک‌کردن سریع با دستمال نرم بهترین کار است. رسوب‌گیرهای اسیدی قوی می‌تواند آسیب بزنند.</span></div>
+</div>
+<div class="faq-item" data-cat="compare">
+<button class="faq-q"><span data-i18n="faq_comp_q4">چه زمانی آبکاری نیکل-کروم منطقی‌تر از PVD است؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_comp_a4">وقتی دنبال ضخامت بالاتر، هزینه پایین‌تر در تیراژ زیاد باشید. ولی اگر ظاهر لوکس خاص و دوام بهتر مدنظر باشد، PVD معمولاً ارزشش را دارد.</span></div>
+</div>
+<div class="faq-item" data-cat="general">
+<button class="faq-q"><span data-i18n="faq_gen_q8">PVD روی چه چیزهایی «اصلاً» توصیه نمی‌شود؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_gen_a8">وقتی قطعه قرار است دائماً با مواد بسیار خورنده/اسیدی، سایش شدید یا دمای بالاتر از طراحی کار کند. باید سراغ سیستم‌های پوششی خاص‌تر رفت.</span></div>
+</div>
+<div class="faq-item" data-cat="pricing">
+<button class="faq-q"><span data-i18n="faq_price_q7">اگر قطعه شما خط و خش داشته باشد، آیا قبل از PVD برطرف می‌کنید؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_price_a7">هر خطی بعد از PVD واضح‌تر دیده می‌شود. اصلاح خط و خش (پولیش/پرداخت) ممکن است انجام شود، اما هزینه و زمان را بالا می‌برد.</span></div>
+</div>
+<div class="faq-item" data-cat="quality">
+<button class="faq-q"><span data-i18n="faq_qual_q6">آیا امکان اختلاف رنگ بین دو سری تولید وجود دارد؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_qual_a6">بله، اگر کنترل نشود. راه کنترل: نمونه مرجع، ثبت پارامترها، و کنترل نور/شرایط ارزیابی.</span></div>
+</div>
+<div class="faq-item" data-cat="process">
+<button class="faq-q"><span data-i18n="faq_proc_q6">چرا روی برخی قطعات پلاستیکی «پوسته شدن» دیده می‌شود؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_proc_a6">بیشتر به خاطر آماده‌سازی ناقص یا خروج گاز است. مسیر درست شامل فعال‌سازی سطح، پرایمر مناسب، و کنترل شرایط پخت/خشک‌کردن است.</span></div>
+</div>
+<div class="faq-item" data-cat="quality">
+<button class="faq-q"><span data-i18n="faq_qual_q7">گارانتی یا ضمانت کیفیت دارید؟</span><span>▼</span></button>
+<div class="faq-a"><span data-i18n="faq_qual_a7">ضمانت واقعی یعنی تعریف معیار. اگر از ابتدا معیار کیفیت (ظاهر، چسبندگی، تست‌ها، شرایط مصرف) مشخص شود، نتیجه قابل ارزیابی و قابل تعهد است.</span></div>
+</div>
+<div class="faq-item" data-cat="pricing">
+<button class="faq-q"><span><span data-i18n="t125">هزینه چگونه محاسبه می‌شود؟</span></span>
+<span>▼</span>
+</button>
+<div class="faq-a"><span data-i18n="t126">بر اساس نوع ماده، اندازه، رنگ و تیراژ. برای قیمت دقیق تماس بگیرید.</span></div>
+</div>
+</div>
+</div>
+</section>
+<section class="section fade-in">
+<div class="container">
+<div class="frame">
+<div class="frame-head">
+<h2 class="section-title sm"><span data-i18n="ux_faq_more_title">پاسخ را پیدا نکردید؟</span></h2>
+</div>
+<div class="panel-actions">
+<a class="btn btn-primary" href="../contact/"><span data-i18n="ux_cta_contact">مشاوره سریع</span></a>
+<a class="btn btn-ghost" href="../guide/"><span data-i18n="t194">راهنمای انتخاب پوشش</span></a>
+</div>
+</div>
+</div>
+</section>
+</section></main>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<a aria-label="مجموعه پوشش‌دهی کاویان" class="logo footer-logo" data-i18n-aria="t600" href="../"><img alt="مجموعه پوشش‌دهی کاویان" class="logo-img" data-i18n-alt="t163" decoding="async" fetchpriority="low" height="44" loading="lazy" src="../assets/img/logo.svg" width="44"/><span class="logo-text" data-i18n="t600">مجموعه پوشش‌دهی کاویان</span></a>
+<p class="muted-paragraph"><span data-i18n="t140">
+                        ارائه‌دهنده خدمات لایه‌نشانی PVD با کیفیت بالا و تنوع رنگی فراوان برای صنایع مختلف
+                    </span></p>
+<div class="social-row">
+<a aria-label="Instagram" class="social-icon" href="https://instagram.com/kavico.ir" rel="noopener noreferrer" target="_blank">📷</a>
+<a aria-label="WhatsApp" class="social-icon" href="https://wa.me/989125460799" rel="noopener noreferrer" target="_blank">💬</a>
+<a aria-label="Call" class="social-icon" href="tel:09125460799">📞</a>
+</div>
+</div>
+<div>
+<h4 class="footer-title"><span data-i18n="t141">دسترسی سریع</span></h4>
+<div class="footer-links">
+<a class="link-muted" href="../services/"><span data-i18n="t142">خدمات ما</span></a><a href="../compare/"><span data-i18n="footer_compare">مقایسه‌ها</span></a>
+<a class="link-muted" href="../portfolio/"><span data-i18n="t143">نمونه کارها</span></a>
+<a class="link-muted" href="../about/"><span data-i18n="t144">درباره ما</span></a>
+<a class="link-muted" href="../faq/"><span data-i18n="t145">سوالات متداول</span></a><a href="../tools/"><span data-i18n="footer_tools">ابزارها</span></a>
+<a class="link-muted" href="../contact/"><span data-i18n="t146">تماس با ما</span></a>
+<a href="../hub/"><span data-i18n="footer_hub">مرکز دانش</span></a></div>
+</div>
+<div>
+<h4 class="footer-title"><span data-i18n="t147">تماس با ما</span></h4>
+<div class="footer-contact">
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t148">📱 موبایل:</span></div>
+<a class="footer-contact-link" href="tel:09125460799">
+<span><span data-i18n="t149">۰۹۱۲۵۴۶۰۷۹۹</span></span>
+</a>
+</div>
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t150">☎️ تلفن ثابت:</span></div>
+<div class="footer-phones footer-indent stack-sm">
+<a class="link-smooth" href="tel:02165121432">
+<span><span data-i18n="t153">۰۲۱-۶۵۱۲۱۴۳۲</span></span>
+</a>
+</div>
+</div>
+<div class="footer-row-start"><span>✉️</span><a class="link-smooth" href="mailto:kaviancoating@gmail.com"><span data-i18n="t398">kaviancoating@gmail.com</span></a></div>
+<div class="stack-sm">
+<div class="footer-label"><span data-i18n="t502">⏰ ساعات کاری:</span></div>
+<div class="footer-hours">
+<span data-i18n="t503">شنبه تا چهارشنبه: ۷ تا ۱۷</span>
+<span data-i18n="t504">پنجشنبه: ۷ تا ۱۳</span>
+</div>
+</div>
+<div class="footer-row-start">
+<span>📍</span>
+<span class="lh-18"><span data-i18n="t154">تهران، شهریار، اندیشه، بلوار ولایت، خیابان اطلس شرقی، پلاک ۶۴۹</span></span>
+</div>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="muted"><span data-i18n="t155">
+                    © ۱۴۰۴ مجموعه پوشش‌دهی کاویان. تمامی حقوق محفوظ است.
+                </span></div>
+<div class="muted"><span data-i18n="t156">
+                    طراحی و توسعه توسط </span><a class="footer-devlink" href="https://github.com/amirlotfifar1994-dot/" rel="noopener noreferrer" target="_blank"><span data-i18n="t157">امیر لطفی‌فر</span></a>
+</div>
+</div>
+</div>
+</footer>
+</body>
+</html>

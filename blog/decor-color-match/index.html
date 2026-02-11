@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<script>
+/* Early theme/lang apply to prevent FOUC and keep toggles consistent across subpages */
+(function(){
+  try{
+    var html=document.documentElement;
+    var root=(html.getAttribute('data-root')||'').trim();
+    function normTheme(t){t=String(t||'').toLowerCase(); return (t==='nebula'||t==='light'||t==='dark')?t:'dark';}
+    function normLang(l){l=String(l||'').toLowerCase(); return (l.indexOf('en')===0)?'en':'fa';}
+    var qs=location.search||'';
+    var qTheme=(qs.match(/[?&]theme=([^&]+)/i)||[])[1];
+    var qLang=(qs.match(/[?&]lang=([^&]+)/i)||[])[1];
+    var t=qTheme?decodeURIComponent(qTheme):null;
+    var l=qLang?decodeURIComponent(qLang):null;
+    try{
+      if(!t) t=localStorage.getItem('kavico:theme')||localStorage.getItem('theme');
+      if(!l) l=localStorage.getItem('kavico:lang')||localStorage.getItem('lang');
+    }catch(_e){}
+    t=normTheme(t||html.getAttribute('data-theme')||'dark');
+    l=normLang(l||html.getAttribute('lang')||'fa');
+    html.setAttribute('data-theme', t);
+    html.setAttribute('lang', l);
+    html.setAttribute('dir', (l==='fa')?'rtl':'ltr');
+
+    function ensureLink(id, href){
+      if(!href) return;
+      if(document.getElementById(id)) return;
+      var ln=document.createElement('link');
+      ln.rel='stylesheet';
+      ln.id=id;
+      ln.href=href;
+      (document.head||html).appendChild(ln);
+    }
+    if(t==='nebula'){
+      ensureLink('kavico-theme-nebula', root+'assets/css/themes/theme-nebula.css?v=255');
+      ensureLink('kavico-theme-nebula-bridge', root+'assets/css/themes/theme-nebula-bridge.v1.css?v=255');
+    }
+    if(l==='fa'){
+      ensureLink('kavico-rtl', root+'assets/css/core/rtl.v1.css?v=255');
+    }
+    // Theme-color for mobile UI
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(!meta){ meta=document.createElement('meta'); meta.name='theme-color'; (document.head||html).appendChild(meta); }
+    meta.content=(t==='light')?'#fbfaf8':(t==='nebula'?'#070a1a':'#0b0f18');
+  }catch(e){}
+})();
+</script>
+<style>html,body{margin:0;padding:0;height:100%;background:#0b0f18}</style>
+<script>
+(function(){
+  var t="decor-color-match.html";
+  try{
+    var q=location.search||"";
+    var h=location.hash||"";
+    // keep existing query if target already has one
+    if(t.indexOf("?")>-1){ q = q ? "&"+q.replace(/^\?/,"") : ""; }
+    location.replace(t + q + h);
+  }catch(e){ location.replace(t); }
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=decor-color-match.html"></noscript>
+</head>
+<body></body>
+</html>

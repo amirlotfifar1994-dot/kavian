@@ -1,0 +1,123 @@
+/* home-modern.v2.css - home page modern UI + typography (scoped) */
+/* Version: 2.0 | Generated: 2026-01-30 */
+
+.page-home{
+  --home-max: 1100px;
+  --home-gap: clamp(14px, 2.2vw, 22px);
+}
+
+.page-home :where(h1,h2,h3){
+  font-synthesis: none;
+  text-wrap: balance;
+}
+
+.page-home h1{
+  font-family: var(--font-display, var(--font-sans, system-ui));
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.page-home h2{
+  font-family: var(--font-display, var(--font-sans, system-ui));
+  letter-spacing: -0.01em;
+  line-height: 1.28;
+}
+
+.page-home .lead,
+.page-home .subtitle{
+  color: rgba(255,255,255,.85);
+  line-height: 1.85;
+}
+
+/* Hero background polish */
+.page-home #hero.hero{
+  position: relative;
+  overflow: clip;
+  background:
+    radial-gradient(900px 420px at 10% 10%, rgba(255,255,255,.10), rgba(255,255,255,0) 60%),
+    radial-gradient(700px 360px at 90% 0%, rgba(255,255,255,.08), rgba(255,255,255,0) 55%),
+    linear-gradient(180deg, rgba(0,0,0,.02), rgba(0,0,0,.18));
+}
+
+.page-home #hero.hero::after{
+  content:"";
+  position:absolute;
+  inset:-1px;
+  background:
+    radial-gradient(900px 520px at 70% 10%, rgba(245,158,11,.18), rgba(245,158,11,0) 58%),
+    radial-gradient(800px 480px at 15% 55%, rgba(59,130,246,.14), rgba(59,130,246,0) 62%);
+  pointer-events:none;
+  mix-blend-mode: screen;
+  opacity:.9;
+}
+
+/* Quick-start (Windows-friendly grid) */
+.page-home #start .start-grid{
+  display:grid;
+  grid-template-columns: minmax(240px, 0.95fr) minmax(0, 2.05fr);
+  gap: var(--home-gap);
+  margin-top: 16px;
+  align-items:start;
+}
+
+.page-home #start .start-left{
+  max-width: 42ch;
+}
+
+.page-home #start .start-cards{
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: var(--home-gap);
+}
+
+@media (max-width: 1120px){
+  .page-home #start .start-cards{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+
+@media (max-width:900px){
+  .page-home #start .start-grid{ grid-template-columns: 1fr; }
+  .page-home #start .start-left{ max-width: none; }
+  .page-home #start .start-cards{ grid-template-columns: 1fr; }
+}
+
+.page-home #start .start-card{
+  border-radius: 20px;
+  border: 1px solid var(--border-moderate);
+  background: var(--bg-surface-2);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(14px) saturate(1.18);
+  -webkit-backdrop-filter: blur(14px) saturate(1.18);
+  padding: 18px 18px 16px;
+  min-height: 100%;
+}
+
+.page-home #start .start-card h3{
+  font-family: var(--font-display, var(--font-sans, system-ui));
+  line-height: 1.35;
+  margin: 0 0 8px;
+  color: var(--text-primary);
+}
+
+.page-home #start .start-card p{
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.85;
+}
+
+/* Make CTAs feel ecommerce */
+.page-home .cta-row{
+  display:flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.page-home .cta-row .btn{
+  border-radius: 999px;
+}
+
+/* tighten section spacing on mobile */
+@media (max-width: 600px){
+  .page-home section.section{ padding-top: 36px; padding-bottom: 36px; }
+}

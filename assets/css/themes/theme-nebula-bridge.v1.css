@@ -1,0 +1,244 @@
+/* ==========================================================================
+   KAVICO - NEBULA THEME BRIDGE (v2)
+   Purpose:
+   - Map KAVICO semantic tokens to Nebula palette when [data-theme="nebula"].
+   - Patch a few component behaviors (theme toggle icon, header z-index).
+   Notes:
+   - Load AFTER theme-nebula.css so these overrides win.
+   ========================================================================== */
+
+[data-theme="nebula"]{
+  /* Legacy base variables (base.css uses these for many components) */
+  --bg: var(--bg-page);
+  --text: var(--text-primary);
+  --muted: var(--text-secondary);
+  --text-muted: var(--text-secondary);
+  --surface-1: var(--bg-surface-1);
+  --surface-2: var(--bg-surface-2);
+  --surface-3: var(--bg-surface-3);
+  --header-bg: var(--bg-surface-glass);
+  --border-1: var(--border-subtle);
+  --border-2: var(--border-moderate);
+  --card-bg: var(--bg-surface-2);
+  --card-border: var(--border-moderate);
+
+  /* Semantic tokens (align with design-tokens.v2.css semantic set) */
+  --bg-page: var(--nebula-bg-deep);
+  --bg-page-overlay: rgba(10, 1, 24, 0.92);
+
+  --bg-surface-1: rgba(45, 25, 85, 0.42);
+  --bg-surface-2: rgba(37, 20, 66, 0.62);
+  --bg-surface-3: rgba(60, 35, 110, 0.25);
+  --bg-surface-glass: rgba(60, 35, 110, 0.22);
+
+  --text-primary: var(--nebula-text-primary);
+  --text-secondary: var(--nebula-text-secondary);
+  --text-tertiary: var(--nebula-text-muted);
+  --text-inverse: #0b1020;
+  --text-disabled: rgba(209, 213, 219, 0.45);
+
+  --border-subtle: rgba(167, 139, 250, 0.18);
+  --border-moderate: rgba(167, 139, 250, 0.26);
+  --border-strong: rgba(167, 139, 250, 0.42);
+  --border-emphasis: rgba(236, 72, 153, 0.55);
+
+  --color-primary: var(--nebula-violet);
+  --color-primary-hover: var(--nebula-purple);
+  --color-primary-active: #7c3aed; /* deeper purple */
+
+  --shadow-xs: 0 1px 2px rgba(139, 92, 246, 0.12);
+  --shadow-sm: var(--nebula-shadow-sm);
+  --shadow-md: var(--nebula-shadow-md);
+  --shadow-lg: var(--nebula-shadow-lg);
+  --shadow-xl: 0 20px 60px rgba(139, 92, 246, 0.38);
+
+  --shadow-primary: 0 10px 30px rgba(139, 92, 246, 0.25);
+  --shadow-primary-lg: 0 18px 54px rgba(139, 92, 246, 0.35);
+
+  --glass-bg: rgba(60, 35, 110, 0.18);
+  --glass-border: rgba(167, 139, 250, 0.20);
+  --glass-blur: 12px;
+  --glass-shadow: 0 10px 36px rgba(0,0,0,0.35);
+
+  --state-hover-bg: rgba(167, 139, 250, 0.10);
+  --state-active-bg: rgba(236, 72, 153, 0.14);
+  --state-disabled-bg: rgba(60, 35, 110, 0.18);
+  --state-focus-ring: 0 0 0 4px rgba(167, 139, 250, 0.22);
+}
+
+/* Ensure header/menu layering stays correct on mobile */
+[data-theme="nebula"] .appHeader{ z-index: 10050; }
+
+/* Theme toggle: show Nebula icon when theme=nebula */
+[data-theme="nebula"] .theme-toggle .theme-icon{ display:none !important; }
+[data-theme="nebula"] .theme-toggle{
+  position: relative;
+  color: var(--nebula-text-primary);
+}
+[data-theme="nebula"] .theme-toggle::before{
+  content: "🌌";
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* Make shop/product key surfaces use semantic tokens for better consistency */
+[data-theme="nebula"] .shopWrap,
+[data-theme="nebula"] .productWrap,
+[data-theme="nebula"] .shopGrid,
+[data-theme="nebula"] .product-grid{
+  background: transparent;
+}
+
+/* --- Nebula: align enhancement surfaces (kui-*) to dark glass --- */
+html[data-enh="v2"][data-theme="nebula"]{
+  --kui-surface: rgba(45, 25, 85, 0.38);
+  --kui-surface-2: rgba(37, 20, 66, 0.56);
+  --kui-border: rgba(167, 139, 250, 0.18);
+  --kui-text: var(--text-primary);
+  --kui-muted: var(--text-secondary);
+  --kui-glow-accent: 0 0 26px rgba(167, 139, 250, 0.38);
+}
+html[data-enh="v2"][data-theme="nebula"] .kui-glass{
+  background: rgba(60, 35, 110, 0.22);
+  border-color: rgba(167, 139, 250, 0.20);
+}
+
+/* Nebula MUST stay dark: override default white-glass even when data-enh isn't present */
+[data-theme="nebula"] .kui-glass{
+  background: rgba(12, 8, 26, 0.58);
+  border-color: rgba(167, 139, 250, 0.18);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+[data-theme="nebula"] .kui-glass.kui-hover:hover{
+  background: rgba(12, 8, 26, 0.66);
+  border-color: rgba(167, 139, 250, 0.28);
+}
+/* Ensure brand accent isn't forced to gold inside Nebula */
+[data-theme="nebula"]{
+  --accent: var(--color-primary);
+  --accent-light: #c4b5fd;
+}
+
+/* --- Nebula: force core surfaces/tokens to stay DARK (fix "whitish" panels) --- */
+:root[data-theme="nebula"],
+html[data-theme="nebula"]{
+  /* base semantic surfaces used across base.css */
+  --bg-surface-0: rgba(10, 1, 24, 0.92);
+  --bg-surface-1: rgba(37, 20, 66, 0.72);
+  --bg-surface-2: rgba(45, 25, 85, 0.58);
+  --bg-surface-3: rgba(60, 35, 110, 0.40);
+
+  --surface-0: var(--bg-surface-0);
+  --surface-1: var(--bg-surface-1);
+  --surface-2: var(--bg-surface-2);
+  --surface-3: var(--bg-surface-3);
+
+  --border: rgba(167, 139, 250, 0.18);
+
+  /* legacy tokens used by base.css (cards/nav/header) */
+  --border-1: rgba(167, 139, 250, 0.12);
+  --border-2: rgba(167, 139, 250, 0.22);
+  --card-bg: var(--bg-surface-2);
+  --card-border: var(--border-2);
+  --header-bg: rgba(10, 1, 24, 0.66);
+  --nav-hover-bg: rgba(167, 139, 250, 0.10);
+  --nav-hover-border: rgba(167, 139, 250, 0.20);
+  --shadow-sm: 0 8px 22px rgba(0,0,0,0.28);
+  --shadow-md: 0 18px 40px rgba(0,0,0,0.35);
+  --shadow-lg: 0 28px 70px rgba(0,0,0,0.45);
+
+  /* UI layer used by overrides.v60.css (ui-*) */
+  --ui-surface-1: rgba(37, 20, 66, 0.78);
+  --ui-surface-2: rgba(45, 25, 85, 0.62);
+  --ui-border: rgba(167, 139, 250, 0.18);
+  --ui-border-w: 1px;
+  --ui-radius-xl: 18px;
+
+  /* enhancement layer (kui-*) */
+  --kui-surface: rgba(45, 25, 85, 0.38);
+  --kui-surface-2: rgba(37, 20, 66, 0.56);
+  --kui-border: rgba(167, 139, 250, 0.18);
+  --kui-text: var(--text-primary);
+  --kui-muted: var(--text-secondary);
+  --kui-glow-accent: 0 0 26px rgba(167, 139, 250, 0.38);
+
+  color-scheme: dark;
+}
+
+/* Ensure glass utilities never drift to near-white in Nebula */
+[data-theme="nebula"] .kui-glass,
+[data-theme="nebula"] .kui-panel,
+[data-theme="nebula"] .kui-card{
+  background: rgba(37, 20, 66, 0.68) !important;
+  border-color: rgba(167, 139, 250, 0.18) !important;
+}
+
+/* Home hero / highlight sections: remove pale (near-white) glows in Nebula */
+html[data-theme="nebula"] .hero::before{
+  background: radial-gradient(800px 320px at 75% 0%, rgba(167,139,250,0.10), transparent 65%),
+              radial-gradient(700px 380px at 15% 100%, rgba(124,58,237,0.12), transparent 70%) !important;
+}
+html[data-theme="nebula"] .hero::after{
+  background: linear-gradient(to bottom, rgba(0,0,0,0.10), rgba(0,0,0,0.45)) !important;
+}
+
+/* The "Transfer" callout must stay dark (avoid beige blocks) */
+html[data-theme="nebula"] .callout-amber{
+  background: rgba(179, 107, 0, 0.10) !important;
+  border-color: rgba(255, 177, 66, 0.24) !important;
+  color: rgba(241, 245, 249, 0.92) !important;
+}
+html[data-theme="nebula"] .callout-amber .callout-desc,
+html[data-theme="nebula"] .callout-amber p{ color: rgba(241, 245, 249, 0.82) !important; }
+
+/* Compare overlays: soften white tints */
+html[data-theme="nebula"] .comparePreview::after,
+html[data-theme="nebula"] .compareOverlay{
+  background-image:
+    radial-gradient(1000px 480px at 15% 0%, rgba(167,139,250,0.10), transparent 60%),
+    radial-gradient(1000px 520px at 85% 100%, rgba(124,58,237,0.12), transparent 65%) !important;
+}
+
+
+/* --------------------------------------------------------------------------
+   Critical: Nebula must behave like a "dark" theme for UI surfaces.
+   Many components use --ui-surface-* tokens defined for light/dark only.
+   -------------------------------------------------------------------------- */
+html[data-theme="nebula"]{
+  --ui-surface-1: rgba(16, 10, 34, 0.62);
+  --ui-surface-2: rgba(22, 13, 46, 0.72);
+  --ui-border: rgba(167, 139, 250, 0.18);
+  --ui-border-strong: rgba(167, 139, 250, 0.30);
+  --ui-focus: rgba(167, 139, 250, 0.35);
+
+  /* KUI glass tokens used by .enh-glass / .kui-glass */
+  --kui-glass-alpha: 0.34;
+  --kui-glass-blur: 14px;
+  --kui-glass-saturation: 140%;
+  --kui-border: rgba(167, 139, 250, 0.18);
+}
+
+/* Remove "whitish" panels in Nebula */
+html[data-theme="nebula"] .enh-glass,
+html[data-theme="nebula"] .kui-glass{
+  background: rgba(14, 9, 30, 0.62) !important;
+  border-color: rgba(167, 139, 250, 0.20) !important;
+}
+
+/* Comparison table + big glass wrappers: ensure dark surfaces */
+html[data-theme="nebula"] .compareTableWrap,
+html[data-theme="nebula"] .comparePickers,
+html[data-theme="nebula"] .articlesDots{
+  background: rgba(14, 9, 30, 0.58) !important;
+  border-color: rgba(167, 139, 250, 0.20) !important;
+}
+
+/* Form controls in Nebula */
+html[data-theme="nebula"] select,
+html[data-theme="nebula"] input,
+html[data-theme="nebula"] textarea{
+  background: rgba(10, 6, 24, 0.70) !important;
+  border-color: rgba(167, 139, 250, 0.22) !important;
+  color: var(--text-primary) !important;
+}
+html[data-theme="nebula"] option{ color: #0b1020; } /* native option list */
